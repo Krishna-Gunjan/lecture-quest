@@ -3,8 +3,10 @@
 A lecture video in, a 2D game out, where the rules of each level carry an idea from the lecture
 and every fact links back to the moment it was said.
 
+**Play it in your browser:** https://krishna-gunjan.github.io/lecture-quest/
+
 **Try it on five subjects:** `photosynthesis` (a garden), `rocks` (a mine), `space` (a space station),
-`acids` (a lab) and `printing` (an old library) are built in: open `?lecture=<id>`.
+`acids` (a lab) and `printing` (an old library) are built in: pick one on the menu, or open `?lecture=<id>`.
 
 - **Escape rooms (the default):** the lecture becomes a run of rooms set in a place that fits
   the topic, picked from the lecture's own words: a garden (plants, photosynthesis), a mine (rocks,
