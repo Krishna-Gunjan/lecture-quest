@@ -44,7 +44,17 @@ export class Overworld extends Phaser.Scene {
     const g = this.add.graphics();
     for (let i = 1; i < this.points.length; i++) {
       const a = this.points[i - 1], b = this.points[i];
-      chalkLine(g, a.x, a.y, b.x, b.y, i <= s.progress.node ? C.chalk : C.faint, 3, i * 7);
+      const color = i <= s.progress.node ? C.chalk : C.faint;
+      if (Math.abs(a.x - b.x) < 1) {
+        // A turn down to the next row: go round the outside, clear of the stop's title and chip
+        // (titles are 180 wide, centred on the stop).
+        const side = a.x > W / 2 ? 1 : -1, out = a.x + side * 108;
+        chalkLine(g, a.x + side * 28, a.y, out, a.y, color, 3, i * 7);
+        chalkLine(g, out, a.y, out, b.y, color, 3, i * 7 + 1);
+        chalkLine(g, out, b.y, b.x + side * 28, b.y, color, 3, i * 7 + 2);
+      } else {
+        chalkLine(g, a.x, a.y, b.x, b.y, color, 3, i * 7);
+      }
     }
 
     const shaky = shakyConcepts(s.progress);
@@ -220,7 +230,7 @@ export class Overworld extends Phaser.Scene {
 function layout(n: number): { x: number; y: number }[] {
   const perRow = Math.min(5, Math.max(2, Math.ceil(n / Math.ceil(n / 5))));
   const rows = Math.ceil(n / perRow);
-  const top = 190, bottom = H - 210;
+  const top = 190, bottom = H - 222;   // the last row's titles stay clear of the help text
   const pts: { x: number; y: number }[] = [];
   for (let i = 0; i < n; i++) {
     const row = Math.floor(i / perRow), col = i % perRow;

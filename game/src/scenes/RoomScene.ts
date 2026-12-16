@@ -65,6 +65,7 @@ export class RoomScene extends Phaser.Scene {
   private modal: Phaser.GameObjects.Container | null = null;
   private doorG!: Phaser.GameObjects.Graphics;
   private stuckFor = 0;
+  private lastPos = { x: 0, y: 0 };   // where the body was last frame, to tell walking from pushing
   private confirmReset = false;
   private escapeShown = false;
   /** Fixed while the room is open: stars only change in the games, which leave this scene. */
@@ -368,13 +369,16 @@ export class RoomScene extends Phaser.Scene {
       if (d < 6) this.arrive();
       else {
         vx = dx / d; vy = dy / d;
-        // walking into furniture: give up after a moment rather than push forever
-        this.stuckFor = b.speed < 20 && (b.blocked.none === false || b.touching.none === false) ? this.stuckFor + dtMs : 0;
+        // walking into furniture: give up after a moment rather than push forever. Measured by how
+        // far the body really moved: its speed reads the velocity asked for, even when blocked.
+        const moved = Math.hypot(this.body.x - this.lastPos.x, this.body.y - this.lastPos.y);
+        this.stuckFor = moved < 0.5 ? this.stuckFor + dtMs : 0;
         if (this.stuckFor > 350) this.arrive();
       }
     }
     const len = Math.hypot(vx, vy) || 1;
     b.setVelocity((vx / len) * SPEED, (vy / len) * SPEED);
+    this.lastPos = { x: this.body.x, y: this.body.y };
 
     // the student stands on the body and walks the way it is going; Pip flies behind its shoulder
     this.hero.setPosition(this.body.x, this.body.y + FEET);

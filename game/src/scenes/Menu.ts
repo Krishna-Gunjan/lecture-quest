@@ -14,10 +14,12 @@ export class Menu extends Phaser.Scene {
     board(this);
     text(this, W / 2, 110, 'Lecture Quest', 64, C.chalk, { hand: true }).setOrigin(0.5);
     text(this, W / 2, 180, 'A lecture, turned into a game you can only win by understanding it.', 20, C.dim).setOrigin(0.5);
-    new Hero(this, 240, 628, { scale: 1.45, size: 'large' });
-    new Pip(this, 338, 526, { scale: 1.9, size: 'large' });
-    lookButton(this, 290, 668, data);
-    drawMuddle(this, 1040, 570, 1.4);
+    // The cast stands in a column of its own left of the lecture list, the Muddle right of it,
+    // so nothing overlaps however many lectures there are (the list is 560 wide, 360..920).
+    new Hero(this, 170, 600, { scale: 1.45, size: 'large' });
+    new Pip(this, 262, 500, { scale: 1.9, size: 'large' });
+    lookButton(this, 200, 668, data);
+    drawMuddle(this, 1110, 560, 1.4);
     if (data.error) text(this, W / 2, 230, data.error, 16, C.pink, { width: 900, align: 'center' }).setOrigin(0.5, 0);
     const list = data.lectures ?? [];
     if (!list.length) {
@@ -31,7 +33,7 @@ export class Menu extends Phaser.Scene {
       const mins = Math.max(1, Math.round(l.duration / 60));
       button(this, W / 2, 340 + i * 64, `${l.title}   ·   ${l.levels} levels   ·   ${mins} min`, () => {
         location.search = `?lecture=${encodeURIComponent(l.id)}`;
-      }, { width: 620, size: 18, key: i === 0 ? 'ENTER' : undefined });
+      }, { width: 560, size: 18, key: i === 0 ? 'ENTER' : undefined });
     });
   }
 }
