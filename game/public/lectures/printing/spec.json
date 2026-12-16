@@ -1,0 +1,1886 @@
+{
+ "version": 1,
+ "lecture": {
+  "id": "printing",
+  "title": "The printing press",
+  "duration": 219.6,
+  "video": "video.mp4",
+  "attribution": "Original sample lecture made for Lecture Quest"
+ },
+ "concepts": [
+  {
+   "id": "c0-0",
+   "name": "Timeline of Printing Press History",
+   "type": "timeline",
+   "summary": "Key dates in the history of the printing press from Gutenberg to the first newspaper.",
+   "evidence": [
+    {
+     "t0": 22.66,
+     "t1": 32.92,
+     "quote": "In about 1450, Johannes Gutenberg was printing with movable metal type in Mainz, in Germany.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 29.92,
+     "t1": 37.42,
+     "quote": "By 1455, the Gutenberg Bible was finished.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 49.22,
+     "t1": 64.49,
+     "quote": "in 1605, the first printed newspaper appeared, in Strasbourg.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c0-1",
+   "name": "Steps of How the Press Worked",
+   "type": "procedure",
+   "summary": "The five mechanical steps used to create a printed sheet.",
+   "evidence": [
+    {
+     "t0": 66.42,
+     "t1": 72.42,
+     "quote": "First, metal letters are set in a frame",
+     "source": "speech",
+     "score": 0.875
+    },
+    {
+     "t0": 70.69,
+     "t1": 76.81,
+     "quote": "Second, ink is spread over the type.",
+     "source": "speech",
+     "score": 0.857
+    },
+    {
+     "t0": 74.75,
+     "t1": 80.75,
+     "quote": "of damp paper is laid on top.",
+     "source": "speech",
+     "score": 0.857
+    },
+    {
+     "t0": 61.3,
+     "t1": 84.3,
+     "quote": "4. The screw press pushes paper onto the type",
+     "source": "slide",
+     "score": 0.889
+    },
+    {
+     "t0": 82.05,
+     "t1": 93.02,
+     "quote": "Fifth, the printed sheet is hung up to dry,",
+     "source": "speech",
+     "score": 0.889
+    }
+   ]
+  },
+  {
+   "id": "c1-0",
+   "name": "Printing Press Steps",
+   "type": "procedure",
+   "summary": "The five sequential steps of operating a printing press.",
+   "evidence": [
+    {
+     "t0": 66.53,
+     "t1": 73.69,
+     "quote": "First, metal letters are set in a frame to make the page.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 77.57,
+     "t1": 85.05,
+     "quote": "Fourth, the screw press pushes the paper down onto the type.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c1-1",
+   "name": "Effects of Printing Growth",
+   "type": "system",
+   "summary": "How changes in printing volume affect cost, readership, and labor.",
+   "evidence": [
+    {
+     "t0": 97.46,
+     "t1": 104.42,
+     "quote": "As more presses opened, books became cheaper.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 114.02,
+     "t1": 126.01,
+     "quote": "fewer scribes were needed to copy books by hand.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c2-0",
+   "name": "Key Terms",
+   "type": "definition",
+   "summary": "Definitions of four key terms related to early printing.",
+   "evidence": [
+    {
+     "t0": 125.01,
+     "t1": 132.69,
+     "quote": "Moveable type means single letters that can be set and rearranged for each page.",
+     "source": "speech",
+     "score": 0.929
+    },
+    {
+     "t0": 129.69,
+     "t1": 136.21,
+     "quote": "A scribe was a person who copied books by hand.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 133.21,
+     "t1": 140.41,
+     "quote": "A pamphlet is a short, cheap printed booklet.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 137.41,
+     "t1": 151.4,
+     "quote": "Literacy is the ability to read and write.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c1-3",
+   "name": "Shift from Hand to Machine",
+   "type": "argument",
+   "summary": "The claim that printing replaced manual copying and spread ideas faster.",
+   "evidence": [
+    {
+     "t0": 110.02,
+     "t1": 126.01,
+     "quote": "And as printing grew, fewer scribes were needed to copy books by hand.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c2-1",
+   "name": "Claims About Impact",
+   "type": "argument",
+   "summary": "Three specific claims about how printing changed society with their reasons.",
+   "evidence": [
+    {
+     "t0": 155.24,
+     "t1": 164.92,
+     "quote": "Print helped the reformation spread, because Luther's pamphlets could be printed quickly and sold cheaply.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 161.92,
+     "t1": 172.76,
+     "quote": "Print made texts more reliable, because every copy of a printed page was the same, while scribes added new errors.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 169.76,
+     "t1": 186.44,
+     "quote": "But print did not change every life at once, because most people in Europe still could not read.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c3-0",
+   "name": "History of Printing Origins",
+   "type": "timeline",
+   "summary": "The chronological order of printing inventions from China to Europe.",
+   "evidence": [
+    {
+     "t0": 186.52,
+     "t1": 192.52,
+     "quote": "Gutenberg did not invent printing.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 189.52,
+     "t1": 197.16,
+     "quote": "Printing from carved wooden blocks began in China centuries earlier.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 194.16,
+     "t1": 204.64,
+     "quote": "Moveable type was not first made in Europe either, in China, by Shen made movable type from clay around 1040.",
+     "source": "speech",
+     "score": 0.95
+    },
+    {
+     "t0": 201.64,
+     "t1": 209.36,
+     "quote": "Gutenberg's big change was combining metal movable type with a press.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "id": "L1",
+   "concept_id": "c0-0",
+   "title": "Timeline of Printing Press History",
+   "brief": "Set the stones on the river in time order.",
+   "data": {
+    "mechanic": "timeline",
+    "events": [
+     {
+      "label": "Gutenberg's press in Mainz",
+      "when": "About 1450"
+     },
+     {
+      "label": "The Gutenberg Bible is finished",
+      "when": "1455"
+     },
+     {
+      "label": "William Caxton prints in England",
+      "when": "1476"
+     },
+     {
+      "label": "Luther's theses spread in print",
+      "when": "1517"
+     },
+     {
+      "label": "First printed newspaper appears in Strasbourg",
+      "when": "1605"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 22.66,
+     "t1": 32.92,
+     "quote": "In about 1450, Johannes Gutenberg was printing with movable metal type in Mainz, in Germany.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 29.92,
+     "t1": 37.42,
+     "quote": "By 1455, the Gutenberg Bible was finished.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 49.22,
+     "t1": 64.49,
+     "quote": "in 1605, the first printed newspaper appeared, in Strasbourg.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L2",
+   "concept_id": "c0-1",
+   "title": "Steps of How the Press Worked",
+   "brief": "Build the bridge: lay the steps in the order they happen.",
+   "data": {
+    "mechanic": "sequence",
+    "steps": [
+     "1. Metal letters are set in a frame",
+     "2. Ink is spread over the type",
+     "3. Damp paper is laid on top",
+     "4. The screw press pushes paper onto type",
+     "5. Printed sheet is hung up to dry"
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 66.42,
+     "t1": 72.42,
+     "quote": "First, metal letters are set in a frame",
+     "source": "speech",
+     "score": 0.875
+    },
+    {
+     "t0": 70.69,
+     "t1": 76.81,
+     "quote": "Second, ink is spread over the type.",
+     "source": "speech",
+     "score": 0.857
+    },
+    {
+     "t0": 74.75,
+     "t1": 80.75,
+     "quote": "of damp paper is laid on top.",
+     "source": "speech",
+     "score": 0.857
+    },
+    {
+     "t0": 61.3,
+     "t1": 84.3,
+     "quote": "4. The screw press pushes paper onto the type",
+     "source": "slide",
+     "score": 0.889
+    },
+    {
+     "t0": 82.05,
+     "t1": 93.02,
+     "quote": "Fifth, the printed sheet is hung up to dry,",
+     "source": "speech",
+     "score": 0.889
+    }
+   ]
+  },
+  {
+   "id": "L3",
+   "concept_id": "c1-0",
+   "title": "Printing Press Steps",
+   "brief": "Build the bridge: lay the steps in the order they happen.",
+   "data": {
+    "mechanic": "sequence",
+    "steps": [
+     "Metal letters are set in a frame",
+     "Ink is spread over the type",
+     "Damp paper is laid on top",
+     "The screw press pushes paper onto the type",
+     "The printed sheet is hung up to dry"
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 66.53,
+     "t1": 73.69,
+     "quote": "First, metal letters are set in a frame to make the page.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 77.57,
+     "t1": 85.05,
+     "quote": "Fourth, the screw press pushes the paper down onto the type.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L4",
+   "concept_id": "c1-1",
+   "title": "Effects of Printing Growth",
+   "brief": "Wire each cause to its effect, and say whether it pushes it up or down.",
+   "data": {
+    "mechanic": "causal",
+    "links": [
+     {
+      "cause": "More presses open",
+      "effect": "Books become cheaper",
+      "direction": "increases"
+     },
+     {
+      "cause": "Books become cheaper",
+      "effect": "More people read",
+      "direction": "increases"
+     },
+     {
+      "cause": "Copying means faster",
+      "effect": "Ideas spread further",
+      "direction": "increases"
+     },
+     {
+      "cause": "Printing grows",
+      "effect": "Scribes needed",
+      "direction": "decreases"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 97.46,
+     "t1": 104.42,
+     "quote": "As more presses opened, books became cheaper.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 114.02,
+     "t1": 126.01,
+     "quote": "fewer scribes were needed to copy books by hand.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L5",
+   "concept_id": "c2-0",
+   "title": "Key Terms",
+   "brief": "Each door opens for the meaning of its term.",
+   "data": {
+    "mechanic": "match",
+    "pairs": [
+     {
+      "term": "Movable type",
+      "meaning": "single letters that can be set and rearranged"
+     },
+     {
+      "term": "Scribe",
+      "meaning": "a person who copied books by hand"
+     },
+     {
+      "term": "Pamphlet",
+      "meaning": "a short, cheap printed booklet"
+     },
+     {
+      "term": "Literacy",
+      "meaning": "the ability to read and write"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 125.01,
+     "t1": 132.69,
+     "quote": "Moveable type means single letters that can be set and rearranged for each page.",
+     "source": "speech",
+     "score": 0.929
+    },
+    {
+     "t0": 129.69,
+     "t1": 136.21,
+     "quote": "A scribe was a person who copied books by hand.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 133.21,
+     "t1": 140.41,
+     "quote": "A pamphlet is a short, cheap printed booklet.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 137.41,
+     "t1": 151.4,
+     "quote": "Literacy is the ability to read and write.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L6",
+   "concept_id": "c1-3",
+   "title": "Shift from Hand to Machine",
+   "brief": "Answer each claim with the reason the lecture gives.",
+   "data": {
+    "mechanic": "debate",
+    "claims": [
+     {
+      "claim": "Printing reduced the need for scribes.",
+      "support": "And as printing grew, fewer scribes were needed to copy books by hand."
+     },
+     {
+      "claim": "Copying allowed ideas to spread further and faster.",
+      "support": "After copying meant ideas spread further and faster than ever before."
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 110.02,
+     "t1": 126.01,
+     "quote": "And as printing grew, fewer scribes were needed to copy books by hand.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L7",
+   "concept_id": "c2-1",
+   "title": "Claims About Impact",
+   "brief": "Answer each claim with the reason the lecture gives.",
+   "data": {
+    "mechanic": "debate",
+    "claims": [
+     {
+      "claim": "Print helped the Reformation spread",
+      "support": "Luther's pamphlets printed quickly and sold cheaply."
+     },
+     {
+      "claim": "Print made texts more reliable",
+      "support": "Every copy was the same; scribes added errors."
+     },
+     {
+      "claim": "Print did not change every life at once",
+      "support": "Most Europeans still could not read."
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 155.24,
+     "t1": 164.92,
+     "quote": "Print helped the reformation spread, because Luther's pamphlets could be printed quickly and sold cheaply.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 161.92,
+     "t1": 172.76,
+     "quote": "Print made texts more reliable, because every copy of a printed page was the same, while scribes added new errors.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 169.76,
+     "t1": 186.44,
+     "quote": "But print did not change every life at once, because most people in Europe still could not read.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L8",
+   "concept_id": "c3-0",
+   "title": "History of Printing Origins",
+   "brief": "Set the stones on the river in time order.",
+   "data": {
+    "mechanic": "timeline",
+    "events": [
+     {
+      "label": "Carved wooden block printing",
+      "when": "Centuries before 1440"
+     },
+     {
+      "label": "Bi Sheng's clay movable type",
+      "when": "Around 1040 in China"
+     },
+     {
+      "label": "Gutenberg's metal type and press",
+      "when": "Mid-15th century in Europe"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 186.52,
+     "t1": 192.52,
+     "quote": "Gutenberg did not invent printing.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 189.52,
+     "t1": 197.16,
+     "quote": "Printing from carved wooden blocks began in China centuries earlier.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 194.16,
+     "t1": 204.64,
+     "quote": "Moveable type was not first made in Europe either, in China, by Shen made movable type from clay around 1040.",
+     "source": "speech",
+     "score": 0.95
+    },
+    {
+     "t0": 201.64,
+     "t1": 209.36,
+     "quote": "Gutenberg's big change was combining metal movable type with a press.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "probes": [
+  {
+   "id": "P1",
+   "concept_id": "c0-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Printing began in Europe immediately.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "William Caxton invented the printing press in England.",
+     "correct": false,
+     "why": "Caxton imported and expanded the technology later, but did not invent it."
+    },
+    {
+     "text": "Johannes Gutenberg started using movable metal type in Mainz, Germany, around 1450.",
+     "correct": true,
+     "why": "Caxton imported and expanded the technology later, but did not invent it."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 22.66,
+     "t1": 32.92,
+     "quote": "In about 1450, Johannes Gutenberg was printing with movable metal type in Mainz, in Germany.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 29.92,
+     "t1": 37.42,
+     "quote": "By 1455, the Gutenberg Bible was finished.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 49.22,
+     "t1": 64.49,
+     "quote": "in 1605, the first printed newspaper appeared, in Strasbourg.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P2",
+   "concept_id": "c0-1",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "The paper was dried before being pressed onto the type.",
+     "correct": false,
+     "why": "The sheet dries only after the pressing step."
+    },
+    {
+     "text": "Damp paper is laid on top, then the press pushes it.",
+     "correct": true,
+     "why": "The sheet dries only after the pressing step."
+    },
+    {
+     "text": "Printing began in Europe immediately.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 66.42,
+     "t1": 72.42,
+     "quote": "First, metal letters are set in a frame",
+     "source": "speech",
+     "score": 0.875
+    },
+    {
+     "t0": 70.69,
+     "t1": 76.81,
+     "quote": "Second, ink is spread over the type.",
+     "source": "speech",
+     "score": 0.857
+    },
+    {
+     "t0": 74.75,
+     "t1": 80.75,
+     "quote": "of damp paper is laid on top.",
+     "source": "speech",
+     "score": 0.857
+    },
+    {
+     "t0": 61.3,
+     "t1": 84.3,
+     "quote": "4. The screw press pushes paper onto the type",
+     "source": "slide",
+     "score": 0.889
+    },
+    {
+     "t0": 82.05,
+     "t1": 93.02,
+     "quote": "Fifth, the printed sheet is hung up to dry,",
+     "source": "speech",
+     "score": 0.889
+    }
+   ]
+  },
+  {
+   "id": "P3",
+   "concept_id": "c1-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Printing made scribes more important.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "A screw press pushes the paper down onto the type.",
+     "correct": true,
+     "why": "The lecture specifies that 'the screw press pushes the paper down'."
+    },
+    {
+     "text": "The press uses a lever to push the paper.",
+     "correct": false,
+     "why": "The lecture specifies that 'the screw press pushes the paper down'."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 66.53,
+     "t1": 73.69,
+     "quote": "First, metal letters are set in a frame to make the page.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 77.57,
+     "t1": 85.05,
+     "quote": "Fourth, the screw press pushes the paper down onto the type.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P4",
+   "concept_id": "c1-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Movable type was invented by Gutenberg.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Dry paper is used for printing.",
+     "correct": false,
+     "why": "The excerpt states 'a sheet of damp paper is laid on top'."
+    },
+    {
+     "text": "A sheet of damp paper is laid on top.",
+     "correct": true,
+     "why": "The excerpt states 'a sheet of damp paper is laid on top'."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 66.53,
+     "t1": 73.69,
+     "quote": "First, metal letters are set in a frame to make the page.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 77.57,
+     "t1": 85.05,
+     "quote": "Fourth, the screw press pushes the paper down onto the type.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P5",
+   "concept_id": "c1-1",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "More presses make books more expensive.",
+     "correct": false,
+     "why": "Increased production volume lowers the cost per book."
+    },
+    {
+     "text": "As more presses opened, books became cheaper.",
+     "correct": true,
+     "why": "Increased production volume lowers the cost per book."
+    },
+    {
+     "text": "Movable type was first made in Europe by Gutenberg.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 97.46,
+     "t1": 104.42,
+     "quote": "As more presses opened, books became cheaper.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 114.02,
+     "t1": 126.01,
+     "quote": "fewer scribes were needed to copy books by hand.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P6",
+   "concept_id": "c2-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Movable type was invented by Gutenberg.",
+     "correct": false,
+     "why": "The slide text states: 'Common mistakes Movable type was first made by Bi Sheng'."
+    },
+    {
+     "text": "Dry paper is used for printing.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Gutenberg's big change was metal type and the press, but movable type existed earlier (invented by Bi Sheng).",
+     "correct": true,
+     "why": "The slide text states: 'Common mistakes Movable type was first made by Bi Sheng'."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 125.01,
+     "t1": 132.69,
+     "quote": "Moveable type means single letters that can be set and rearranged for each page.",
+     "source": "speech",
+     "score": 0.929
+    },
+    {
+     "t0": 129.69,
+     "t1": 136.21,
+     "quote": "A scribe was a person who copied books by hand.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 133.21,
+     "t1": 140.41,
+     "quote": "A pamphlet is a short, cheap printed booklet.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 137.41,
+     "t1": 151.4,
+     "quote": "Literacy is the ability to read and write.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P7",
+   "concept_id": "c2-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "More presses make books more expensive.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Printing began in China centuries earlier.",
+     "correct": true,
+     "why": "The slide text states: 'Common mistakes Printing began in China, centuries earlier'. The excerpt clarifies that printing started in China long before Gutenberg."
+    },
+    {
+     "text": "Printing began in Europe immediately.",
+     "correct": false,
+     "why": "The slide text states: 'Common mistakes Printing began in China, centuries earlier'. The excerpt clarifies that printing started in China long before Gutenberg."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 125.01,
+     "t1": 132.69,
+     "quote": "Moveable type means single letters that can be set and rearranged for each page.",
+     "source": "speech",
+     "score": 0.929
+    },
+    {
+     "t0": 129.69,
+     "t1": 136.21,
+     "quote": "A scribe was a person who copied books by hand.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 133.21,
+     "t1": 140.41,
+     "quote": "A pamphlet is a short, cheap printed booklet.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 137.41,
+     "t1": 151.4,
+     "quote": "Literacy is the ability to read and write.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P8",
+   "concept_id": "c1-3",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Printing made scribes more important.",
+     "correct": false,
+     "why": "The excerpt states that printing growth directly reduced the number of scribes required."
+    },
+    {
+     "text": "Fewer scribes were needed to copy books by hand.",
+     "correct": true,
+     "why": "The excerpt states that printing growth directly reduced the number of scribes required."
+    },
+    {
+     "text": "Printing immediately made everyone literate.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 110.02,
+     "t1": 126.01,
+     "quote": "And as printing grew, fewer scribes were needed to copy books by hand.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P9",
+   "concept_id": "c2-1",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Printing immediately made everyone literate.",
+     "correct": false,
+     "why": "The lecture states that print did not change every life at once due to low literacy."
+    },
+    {
+     "text": "Movable type was invented by Gutenberg.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Most people in Europe still could not read.",
+     "correct": true,
+     "why": "The lecture states that print did not change every life at once due to low literacy."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 155.24,
+     "t1": 164.92,
+     "quote": "Print helped the reformation spread, because Luther's pamphlets could be printed quickly and sold cheaply.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 161.92,
+     "t1": 172.76,
+     "quote": "Print made texts more reliable, because every copy of a printed page was the same, while scribes added new errors.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 169.76,
+     "t1": 186.44,
+     "quote": "But print did not change every life at once, because most people in Europe still could not read.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P10",
+   "concept_id": "c3-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Printing began centuries earlier with carved wooden blocks in China.",
+     "correct": true,
+     "why": "The excerpt states that Gutenberg did not invent printing."
+    },
+    {
+     "text": "Gutenberg invented the very first form of printing.",
+     "correct": false,
+     "why": "The excerpt states that Gutenberg did not invent printing."
+    },
+    {
+     "text": "Movable type is a single block for the whole page.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 186.52,
+     "t1": 192.52,
+     "quote": "Gutenberg did not invent printing.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 189.52,
+     "t1": 197.16,
+     "quote": "Printing from carved wooden blocks began in China centuries earlier.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 194.16,
+     "t1": 204.64,
+     "quote": "Moveable type was not first made in Europe either, in China, by Shen made movable type from clay around 1040.",
+     "source": "speech",
+     "score": 0.95
+    },
+    {
+     "t0": 201.64,
+     "t1": 209.36,
+     "quote": "Gutenberg's big change was combining metal movable type with a press.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P11",
+   "concept_id": "c3-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Movable type was first made in China by Bi Sheng around 1040.",
+     "correct": true,
+     "why": "The lecture clarifies that movable type originated in China, not Europe."
+    },
+    {
+     "text": "Movable type was invented by Gutenberg.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Movable type was first made in Europe by Gutenberg.",
+     "correct": false,
+     "why": "The lecture clarifies that movable type originated in China, not Europe."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 186.52,
+     "t1": 192.52,
+     "quote": "Gutenberg did not invent printing.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 189.52,
+     "t1": 197.16,
+     "quote": "Printing from carved wooden blocks began in China centuries earlier.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 194.16,
+     "t1": 204.64,
+     "quote": "Moveable type was not first made in Europe either, in China, by Shen made movable type from clay around 1040.",
+     "source": "speech",
+     "score": 0.95
+    },
+    {
+     "t0": 201.64,
+     "t1": 209.36,
+     "quote": "Gutenberg's big change was combining metal movable type with a press.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "companion": [
+  {
+   "id": "B3",
+   "concept_id": "c0-1",
+   "line": "The paper was dried before being pressed onto the type.",
+   "is_true": false,
+   "explanation": "The sheet dries only after the pressing step. Damp paper is laid on top, then the press pushes it.",
+   "evidence": [
+    {
+     "t0": 66.42,
+     "t1": 72.42,
+     "quote": "First, metal letters are set in a frame",
+     "source": "speech",
+     "score": 0.875
+    },
+    {
+     "t0": 70.69,
+     "t1": 76.81,
+     "quote": "Second, ink is spread over the type.",
+     "source": "speech",
+     "score": 0.857
+    },
+    {
+     "t0": 74.75,
+     "t1": 80.75,
+     "quote": "of damp paper is laid on top.",
+     "source": "speech",
+     "score": 0.857
+    },
+    {
+     "t0": 61.3,
+     "t1": 84.3,
+     "quote": "4. The screw press pushes paper onto the type",
+     "source": "slide",
+     "score": 0.889
+    },
+    {
+     "t0": 82.05,
+     "t1": 93.02,
+     "quote": "Fifth, the printed sheet is hung up to dry,",
+     "source": "speech",
+     "score": 0.889
+    }
+   ]
+  },
+  {
+   "id": "B15",
+   "concept_id": "c3-0",
+   "line": "Gutenberg invented the very first form of printing.",
+   "is_true": false,
+   "explanation": "The excerpt states that Gutenberg did not invent printing. Printing began centuries earlier with carved wooden blocks in China.",
+   "evidence": [
+    {
+     "t0": 186.52,
+     "t1": 192.52,
+     "quote": "Gutenberg did not invent printing.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 189.52,
+     "t1": 197.16,
+     "quote": "Printing from carved wooden blocks began in China centuries earlier.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 194.16,
+     "t1": 204.64,
+     "quote": "Moveable type was not first made in Europe either, in China, by Shen made movable type from clay around 1040.",
+     "source": "speech",
+     "score": 0.95
+    },
+    {
+     "t0": 201.64,
+     "t1": 209.36,
+     "quote": "Gutenberg's big change was combining metal movable type with a press.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B7",
+   "concept_id": "c1-1",
+   "line": "More presses make books more expensive.",
+   "is_true": false,
+   "explanation": "Increased production volume lowers the cost per book. As more presses opened, books became cheaper.",
+   "evidence": [
+    {
+     "t0": 97.46,
+     "t1": 104.42,
+     "quote": "As more presses opened, books became cheaper.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 114.02,
+     "t1": 126.01,
+     "quote": "fewer scribes were needed to copy books by hand.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B4",
+   "concept_id": "c0-1",
+   "line": "Metal letters are set, ink is spread, damp paper is laid on top.",
+   "is_true": true,
+   "explanation": "The five mechanical steps used to create a printed sheet.",
+   "evidence": [
+    {
+     "t0": 66.42,
+     "t1": 72.42,
+     "quote": "First, metal letters are set in a frame",
+     "source": "speech",
+     "score": 0.875
+    },
+    {
+     "t0": 70.69,
+     "t1": 76.81,
+     "quote": "Second, ink is spread over the type.",
+     "source": "speech",
+     "score": 0.857
+    },
+    {
+     "t0": 74.75,
+     "t1": 80.75,
+     "quote": "of damp paper is laid on top.",
+     "source": "speech",
+     "score": 0.857
+    },
+    {
+     "t0": 61.3,
+     "t1": 84.3,
+     "quote": "4. The screw press pushes paper onto the type",
+     "source": "slide",
+     "score": 0.889
+    },
+    {
+     "t0": 82.05,
+     "t1": 93.02,
+     "quote": "Fifth, the printed sheet is hung up to dry,",
+     "source": "speech",
+     "score": 0.889
+    }
+   ]
+  },
+  {
+   "id": "B14",
+   "concept_id": "c2-1",
+   "line": "Print helped the reformation spread, because Luther's pamphlets could be printed quickly and sold cheaply.",
+   "is_true": true,
+   "explanation": "Three specific claims about how printing changed society with their reasons.",
+   "evidence": [
+    {
+     "t0": 155.24,
+     "t1": 164.92,
+     "quote": "Print helped the reformation spread, because Luther's pamphlets could be printed quickly and sold cheaply.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 161.92,
+     "t1": 172.76,
+     "quote": "Print made texts more reliable, because every copy of a printed page was the same, while scribes added new errors.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 169.76,
+     "t1": 186.44,
+     "quote": "But print did not change every life at once, because most people in Europe still could not read.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "concept_id": "c0-0",
+   "line": "William Caxton invented the printing press in England.",
+   "is_true": false,
+   "explanation": "Caxton imported and expanded the technology later, but did not invent it. Johannes Gutenberg started using movable metal type in Mainz, Germany, around 1450.",
+   "evidence": [
+    {
+     "t0": 22.66,
+     "t1": 32.92,
+     "quote": "In about 1450, Johannes Gutenberg was printing with movable metal type in Mainz, in Germany.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 29.92,
+     "t1": 37.42,
+     "quote": "By 1455, the Gutenberg Bible was finished.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 49.22,
+     "t1": 64.49,
+     "quote": "in 1605, the first printed newspaper appeared, in Strasbourg.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B12",
+   "concept_id": "c1-3",
+   "line": "After copying meant ideas spread further and faster than ever before.",
+   "is_true": true,
+   "explanation": "The claim that printing replaced manual copying and spread ideas faster.",
+   "evidence": [
+    {
+     "t0": 110.02,
+     "t1": 126.01,
+     "quote": "And as printing grew, fewer scribes were needed to copy books by hand.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B13",
+   "concept_id": "c2-1",
+   "line": "Printing immediately made everyone literate.",
+   "is_true": false,
+   "explanation": "The lecture states that print did not change every life at once due to low literacy. Most people in Europe still could not read.",
+   "evidence": [
+    {
+     "t0": 155.24,
+     "t1": 164.92,
+     "quote": "Print helped the reformation spread, because Luther's pamphlets could be printed quickly and sold cheaply.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 161.92,
+     "t1": 172.76,
+     "quote": "Print made texts more reliable, because every copy of a printed page was the same, while scribes added new errors.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 169.76,
+     "t1": 186.44,
+     "quote": "But print did not change every life at once, because most people in Europe still could not read.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B11",
+   "concept_id": "c1-3",
+   "line": "Printing made scribes more important.",
+   "is_true": false,
+   "explanation": "The excerpt states that printing growth directly reduced the number of scribes required. Fewer scribes were needed to copy books by hand.",
+   "evidence": [
+    {
+     "t0": 110.02,
+     "t1": 126.01,
+     "quote": "And as printing grew, fewer scribes were needed to copy books by hand.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B6",
+   "concept_id": "c1-0",
+   "line": "First, metal letters are set in a frame to make the page.",
+   "is_true": true,
+   "explanation": "The five sequential steps of operating a printing press.",
+   "evidence": [
+    {
+     "t0": 66.53,
+     "t1": 73.69,
+     "quote": "First, metal letters are set in a frame to make the page.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 77.57,
+     "t1": 85.05,
+     "quote": "Fourth, the screw press pushes the paper down onto the type.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B16",
+   "concept_id": "c3-0",
+   "line": "Printing from carved wooden blocks began in China centuries earlier than Gutenberg.",
+   "is_true": true,
+   "explanation": "The chronological order of printing inventions from China to Europe.",
+   "evidence": [
+    {
+     "t0": 186.52,
+     "t1": 192.52,
+     "quote": "Gutenberg did not invent printing.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 189.52,
+     "t1": 197.16,
+     "quote": "Printing from carved wooden blocks began in China centuries earlier.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 194.16,
+     "t1": 204.64,
+     "quote": "Moveable type was not first made in Europe either, in China, by Shen made movable type from clay around 1040.",
+     "source": "speech",
+     "score": 0.95
+    },
+    {
+     "t0": 201.64,
+     "t1": 209.36,
+     "quote": "Gutenberg's big change was combining metal movable type with a press.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B9",
+   "concept_id": "c2-0",
+   "line": "Movable type was invented by Gutenberg.",
+   "is_true": false,
+   "explanation": "The slide text states: 'Common mistakes Movable type was first made by Bi Sheng'. Gutenberg's big change was metal type and the press, but movable type existed earlier (invented by Bi Sheng).",
+   "evidence": [
+    {
+     "t0": 125.01,
+     "t1": 132.69,
+     "quote": "Moveable type means single letters that can be set and rearranged for each page.",
+     "source": "speech",
+     "score": 0.929
+    },
+    {
+     "t0": 129.69,
+     "t1": 136.21,
+     "quote": "A scribe was a person who copied books by hand.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 133.21,
+     "t1": 140.41,
+     "quote": "A pamphlet is a short, cheap printed booklet.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 137.41,
+     "t1": 151.4,
+     "quote": "Literacy is the ability to read and write.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B5",
+   "concept_id": "c1-0",
+   "line": "The press uses a lever to push the paper.",
+   "is_true": false,
+   "explanation": "The lecture specifies that 'the screw press pushes the paper down'. A screw press pushes the paper down onto the type.",
+   "evidence": [
+    {
+     "t0": 66.53,
+     "t1": 73.69,
+     "quote": "First, metal letters are set in a frame to make the page.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 77.57,
+     "t1": 85.05,
+     "quote": "Fourth, the screw press pushes the paper down onto the type.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B10",
+   "concept_id": "c2-0",
+   "line": "Movable type means single letters that can be set and rearranged for each page.",
+   "is_true": true,
+   "explanation": "Definitions of four key terms related to early printing.",
+   "evidence": [
+    {
+     "t0": 125.01,
+     "t1": 132.69,
+     "quote": "Moveable type means single letters that can be set and rearranged for each page.",
+     "source": "speech",
+     "score": 0.929
+    },
+    {
+     "t0": 129.69,
+     "t1": 136.21,
+     "quote": "A scribe was a person who copied books by hand.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 133.21,
+     "t1": 140.41,
+     "quote": "A pamphlet is a short, cheap printed booklet.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 137.41,
+     "t1": 151.4,
+     "quote": "Literacy is the ability to read and write.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "concept_id": "c0-0",
+   "line": "In about 1450, Johannes Gutenberg was printing with movable metal type in Mainz, in Germany.",
+   "is_true": true,
+   "explanation": "Key dates in the history of the printing press from Gutenberg to the first newspaper.",
+   "evidence": [
+    {
+     "t0": 22.66,
+     "t1": 32.92,
+     "quote": "In about 1450, Johannes Gutenberg was printing with movable metal type in Mainz, in Germany.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 29.92,
+     "t1": 37.42,
+     "quote": "By 1455, the Gutenberg Bible was finished.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 49.22,
+     "t1": 64.49,
+     "quote": "in 1605, the first printed newspaper appeared, in Strasbourg.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B8",
+   "concept_id": "c1-1",
+   "line": "As more presses opened, books became cheaper.",
+   "is_true": true,
+   "explanation": "How changes in printing volume affect cost, readership, and labor.",
+   "evidence": [
+    {
+     "t0": 97.46,
+     "t1": 104.42,
+     "quote": "As more presses opened, books became cheaper.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 114.02,
+     "t1": 126.01,
+     "quote": "fewer scribes were needed to copy books by hand.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "boss": {
+  "name": "The Muddle",
+  "attacks": [
+   {
+    "id": "A1",
+    "concept_id": "c0-0",
+    "attack": "William Caxton invented the printing press in England.",
+    "options": [
+     {
+      "text": "Movable type was first made in China by Bi Sheng around 1040.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "The paper was dried before being pressed onto the type.",
+      "correct": false,
+      "why": "That is another misconception."
+     },
+     {
+      "text": "Johannes Gutenberg started using movable metal type in Mainz, Germany, around 1450.",
+      "correct": true,
+      "why": "Caxton imported and expanded the technology later, but did not invent it."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 22.66,
+      "t1": 32.92,
+      "quote": "In about 1450, Johannes Gutenberg was printing with movable metal type in Mainz, in Germany.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 29.92,
+      "t1": 37.42,
+      "quote": "By 1455, the Gutenberg Bible was finished.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 49.22,
+      "t1": 64.49,
+      "quote": "in 1605, the first printed newspaper appeared, in Strasbourg.",
+      "source": "speech",
+      "score": 1.0
+     }
+    ]
+   },
+   {
+    "id": "A2",
+    "concept_id": "c0-1",
+    "attack": "The paper was dried before being pressed onto the type.",
+    "options": [
+     {
+      "text": "Most people in Europe still could not read.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "More presses make books more expensive.",
+      "correct": false,
+      "why": "That is another misconception."
+     },
+     {
+      "text": "Damp paper is laid on top, then the press pushes it.",
+      "correct": true,
+      "why": "The sheet dries only after the pressing step."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 66.42,
+      "t1": 72.42,
+      "quote": "First, metal letters are set in a frame",
+      "source": "speech",
+      "score": 0.875
+     },
+     {
+      "t0": 70.69,
+      "t1": 76.81,
+      "quote": "Second, ink is spread over the type.",
+      "source": "speech",
+      "score": 0.857
+     },
+     {
+      "t0": 74.75,
+      "t1": 80.75,
+      "quote": "of damp paper is laid on top.",
+      "source": "speech",
+      "score": 0.857
+     },
+     {
+      "t0": 61.3,
+      "t1": 84.3,
+      "quote": "4. The screw press pushes paper onto the type",
+      "source": "slide",
+      "score": 0.889
+     },
+     {
+      "t0": 82.05,
+      "t1": 93.02,
+      "quote": "Fifth, the printed sheet is hung up to dry,",
+      "source": "speech",
+      "score": 0.889
+     }
+    ]
+   },
+   {
+    "id": "A3",
+    "concept_id": "c1-0",
+    "attack": "The press uses a lever to push the paper.",
+    "options": [
+     {
+      "text": "Johannes Gutenberg started using movable metal type in Mainz, Germany, around 1450.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "Movable type was first made in Europe by Gutenberg.",
+      "correct": false,
+      "why": "That is another misconception."
+     },
+     {
+      "text": "A screw press pushes the paper down onto the type.",
+      "correct": true,
+      "why": "The lecture specifies that 'the screw press pushes the paper down'."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 66.53,
+      "t1": 73.69,
+      "quote": "First, metal letters are set in a frame to make the page.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 77.57,
+      "t1": 85.05,
+      "quote": "Fourth, the screw press pushes the paper down onto the type.",
+      "source": "speech",
+      "score": 1.0
+     }
+    ]
+   },
+   {
+    "id": "A4",
+    "concept_id": "c1-1",
+    "attack": "More presses make books more expensive.",
+    "options": [
+     {
+      "text": "Gutenberg invented the very first form of printing.",
+      "correct": false,
+      "why": "That is another misconception."
+     },
+     {
+      "text": "As more presses opened, books became cheaper.",
+      "correct": true,
+      "why": "Increased production volume lowers the cost per book."
+     },
+     {
+      "text": "Printing began centuries earlier with carved wooden blocks in China.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 97.46,
+      "t1": 104.42,
+      "quote": "As more presses opened, books became cheaper.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 114.02,
+      "t1": 126.01,
+      "quote": "fewer scribes were needed to copy books by hand.",
+      "source": "speech",
+      "score": 1.0
+     }
+    ]
+   },
+   {
+    "id": "A5",
+    "concept_id": "c2-0",
+    "attack": "Movable type was invented by Gutenberg.",
+    "options": [
+     {
+      "text": "Gutenberg's big change was metal type and the press, but movable type existed earlier (invented by Bi Sheng).",
+      "correct": true,
+      "why": "The slide text states: 'Common mistakes Movable type was first made by Bi Sheng'."
+     },
+     {
+      "text": "Movable type was first made in China by Bi Sheng around 1040.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "The paper was dried before being pressed onto the type.",
+      "correct": false,
+      "why": "That is another misconception."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 125.01,
+      "t1": 132.69,
+      "quote": "Moveable type means single letters that can be set and rearranged for each page.",
+      "source": "speech",
+      "score": 0.929
+     },
+     {
+      "t0": 129.69,
+      "t1": 136.21,
+      "quote": "A scribe was a person who copied books by hand.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 133.21,
+      "t1": 140.41,
+      "quote": "A pamphlet is a short, cheap printed booklet.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 137.41,
+      "t1": 151.4,
+      "quote": "Literacy is the ability to read and write.",
+      "source": "speech",
+      "score": 1.0
+     }
+    ]
+   },
+   {
+    "id": "A6",
+    "concept_id": "c1-3",
+    "attack": "Printing made scribes more important.",
+    "options": [
+     {
+      "text": "Damp paper is laid on top, then the press pushes it.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "Fewer scribes were needed to copy books by hand.",
+      "correct": true,
+      "why": "The excerpt states that printing growth directly reduced the number of scribes required."
+     },
+     {
+      "text": "Gutenberg invented the very first form of printing.",
+      "correct": false,
+      "why": "That is another misconception."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 110.02,
+      "t1": 126.01,
+      "quote": "And as printing grew, fewer scribes were needed to copy books by hand.",
+      "source": "speech",
+      "score": 1.0
+     }
+    ]
+   }
+  ]
+ },
+ "report": {
+  "concepts_extracted": 9,
+  "concepts_kept": 8,
+  "evidence_matched": 25,
+  "evidence_total": 25,
+  "corrected_by": "qwen3.5:4b (local)",
+  "corrections": 9,
+  "removed": 0,
+  "stage_seconds": {
+   "ingest": 1.1,
+   "transcribe": 48.5,
+   "ocr": 43.6,
+   "extract": 122.1,
+   "correct": 116.8
+  }
+ }
+}

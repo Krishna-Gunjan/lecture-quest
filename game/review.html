@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%231f2b2a%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%229%22 fill=%22none%22 stroke=%22%23f2d16b%22 stroke-width=%223%22/%3E%3C/svg%3E">
+<title>Review · Lecture Quest</title>
+<style>
+  :root { --board: #1f2b2a; --deep: #18211f; --chalk: #e8ece2; --dim: #8fa39b; --faint: #3d4d48;
+          --yellow: #f2d16b; --green: #9ad37a; --pink: #f29bb2; --cyan: #7fd3e0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--deep); color: var(--chalk); font: 16px/1.55 "Segoe UI", system-ui, sans-serif; }
+  header { position: sticky; top: 0; z-index: 2; display: grid; grid-template-columns: 1fr 420px; gap: 24px;
+           padding: 20px 32px; background: var(--deep); border-bottom: 1px solid var(--faint); }
+  h1 { margin: 0 0 4px; font: 400 32px "Segoe Print", cursive; }
+  h2 { font: 400 22px "Segoe Print", cursive; margin: 40px 0 12px; color: var(--yellow); }
+  h3 { margin: 0 0 6px; font-size: 18px; }
+  main { padding: 8px 32px 60px; max-width: 1100px; }
+  video { width: 100%; background: #000; }
+  .meta { color: var(--dim); font-size: 14px; }
+  .stats { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 10px; font-size: 14px; }
+  .stats b { color: var(--chalk); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .warn { color: var(--pink); }
+  article { border: 1px solid var(--faint); background: var(--board); padding: 16px 18px; margin: 12px 0; }
+  .tag { display: inline-block; font-size: 12px; padding: 1px 8px; border: 1px solid var(--dim); color: var(--dim); margin-left: 8px; vertical-align: 2px; }
+  .tag.fixed { border-color: var(--yellow); color: var(--yellow); }
+  .tag.unchecked { border-color: var(--pink); color: var(--pink); }
+  ol, ul { margin: 6px 0; padding-left: 22px; }
+  .ev { display: flex; gap: 10px; align-items: baseline; margin: 6px 0; color: var(--cyan); font-size: 15px; }
+  .ev button { flex: none; font: 13px inherit; font-variant-numeric: tabular-nums; color: var(--cyan); background: transparent;
+               border: 1px solid var(--cyan); padding: 2px 8px; cursor: pointer; }
+  .ev button:hover, .ev button:focus-visible { color: var(--chalk); border-color: var(--chalk); outline: none; }
+  .right { color: var(--green); } .wrong { color: var(--pink); }
+  .changes { color: var(--yellow); font-size: 14px; }
+  a { color: var(--yellow); }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1 id="title">Review</h1>
+    <div class="meta" id="sub">Every fact in the game, with the lecture moment it came from. Check it before students play.</div>
+    <div class="stats" id="stats"></div>
+  </div>
+  <video id="video" controls preload="metadata"></video>
+</header>
+<main id="main"><p class="meta">Loading…</p></main>
+<script type="module" src="./src/review.ts"></script>
+</body>
+</html>

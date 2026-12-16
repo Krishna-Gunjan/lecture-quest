@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%231f2b2a%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%229%22 fill=%22none%22 stroke=%22%23f2d16b%22 stroke-width=%223%22/%3E%3C/svg%3E">
+<title>Lecture Quest · make a game from a lecture</title>
+<style>
+  :root { --board: #1f2b2a; --deep: #18211f; --chalk: #e8ece2; --dim: #8fa39b; --faint: #3d4d48;
+          --yellow: #f2d16b; --green: #9ad37a; --pink: #f29bb2; --cyan: #7fd3e0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: var(--deep); color: var(--chalk);
+         font: 17px/1.55 "Segoe UI", system-ui, sans-serif; display: grid; place-items: start center; }
+  main { width: min(760px, 92vw); margin: 7vh 0; padding: 36px 40px; background: var(--board); border: 1px solid var(--faint); }
+  h1 { margin: 0; font: 400 44px "Segoe Print", cursive; }
+  .lede { color: var(--dim); margin: 6px 0 28px; }
+  label { display: block; margin: 18px 0 6px; color: var(--dim); font-size: 15px; }
+  input[type=text] { width: 100%; padding: 10px 12px; font: inherit; color: var(--chalk); background: var(--deep);
+                     border: 1px solid var(--faint); }
+  input[type=text]:focus-visible { outline: 2px solid var(--yellow); outline-offset: 1px; }
+  .drop { display: grid; place-items: center; gap: 4px; padding: 34px 16px; border: 2px dashed var(--faint); text-align: center;
+          color: var(--dim); cursor: pointer; }
+  .drop.over, .drop:focus-within { border-color: var(--yellow); color: var(--chalk); }
+  .drop strong { color: var(--chalk); font-weight: 600; }
+  .drop input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+  input[type=checkbox] { accent-color: var(--yellow); width: 18px; height: 18px; }
+  .check { display: flex; gap: 10px; align-items: center; margin-top: 16px; color: var(--dim); font-size: 15px; }
+  button { margin-top: 26px; font: 22px "Segoe Print", cursive; color: var(--yellow); background: transparent;
+           border: 2px solid var(--yellow); padding: 8px 26px; cursor: pointer; }
+  button:hover:enabled, button:focus-visible { color: var(--chalk); border-color: var(--chalk); outline: none; }
+  button:disabled { color: var(--faint); border-color: var(--faint); cursor: default; }
+  ol { list-style: none; margin: 28px 0 0; padding: 0; }
+  li { display: grid; grid-template-columns: 110px 1fr; gap: 12px; padding: 7px 0; border-top: 1px solid var(--faint); font-size: 15px; }
+  li .st { color: var(--cyan); font-variant-numeric: tabular-nums; }
+  li.done .st { color: var(--green); }
+  .bar { height: 3px; background: var(--faint); margin-top: 18px; }
+  .bar i { display: block; height: 100%; width: 0; background: var(--yellow); transition: width 0.3s ease-out; }
+  .result { margin-top: 24px; }
+  .result a { color: var(--yellow); font: 22px "Segoe Print", cursive; margin-right: 24px; }
+  .error { color: var(--pink); }
+  @media (prefers-reduced-motion: reduce) { .bar i { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Lecture Quest</h1>
+  <p class="lede">Drop in a lecture video. You get back a game whose rules carry its ideas, where every fact links to the moment it was said.</p>
+  <form id="form">
+    <div class="drop" id="drop">
+      <strong>Choose a lecture video</strong>
+      <span id="fname">or drop it here (mp4, webm, mov, mkv)</span>
+      <input type="file" id="file" name="file" accept="video/*" required aria-label="Lecture video">
+    </div>
+    <label for="title">Title</label>
+    <input type="text" id="title" name="title" placeholder="From the file name if left empty">
+    <label for="attribution">Credit and licence (shown in the game)</label>
+    <input type="text" id="attribution" name="attribution" placeholder="e.g. MIT OpenCourseWare, CC BY-NC-SA">
+    <div class="check"><input type="checkbox" id="check" name="check" checked><label for="check" style="margin:0">Check every fact a second time with the local model (slower, more accurate)</label></div>
+    <button type="submit" id="go">Make the game</button>
+  </form>
+  <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+  <ol id="log" aria-live="polite"></ol>
+  <div class="result" id="result"></div>
+</main>
+<script>
+  const STAGES = ['queue', 'ingest', 'transcribe', 'ocr', 'chunk', 'extract', 'correct', 'design'];
+  const $ = (id) => document.getElementById(id);
+  const drop = $('drop'), file = $('file');
+  drop.addEventListener('click', () => file.click());
+  drop.addEventListener('dragover', (e) => { e.preventDefault(); drop.classList.add('over'); });
+  drop.addEventListener('dragleave', () => drop.classList.remove('over'));
+  drop.addEventListener('drop', (e) => { e.preventDefault(); drop.classList.remove('over'); file.files = e.dataTransfer.files; show(); });
+  file.addEventListener('change', show);
+  function show() { $('fname').textContent = file.files[0] ? file.files[0].name : 'or drop it here'; }
+
+  const rows = {};
+  function row(stage, msg, done) {
+    let li = rows[stage];
+    if (!li) {
+      li = document.createElement('li');
+      li.innerHTML = '<span class="st"></span><span class="msg"></span>';
+      li.querySelector('.st').textContent = stage;
+      $('log').append(li); rows[stage] = li;
+    }
+    li.querySelector('.msg').textContent = msg;
+    li.classList.toggle('done', done);
+  }
+
+  $('form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!file.files[0]) return;
+    $('go').disabled = true; $('result').textContent = '';
+    const body = new FormData();
+    body.append('file', file.files[0]);
+    body.append('title', $('title').value);
+    body.append('attribution', $('attribution').value);
+    body.append('check', $('check').checked ? 'true' : 'false');
+    row('upload', 'Sending the video…', false);
+    const r = await fetch('/api/jobs', { method: 'POST', body });
+    if (!r.ok) { row('upload', (await r.json()).detail || 'Upload failed', false); $('go').disabled = false; return; }
+    row('upload', 'Received', true);
+    const { job } = await r.json();
+    const es = new EventSource(`/api/jobs/${job}/events`);
+    es.onmessage = (m) => {
+      const ev = JSON.parse(m.data);
+      row(ev.stage, ev.msg, ev.frac >= 1);
+      const k = Math.max(0, STAGES.indexOf(ev.stage));
+      $('bar').style.width = `${Math.round(((k + ev.frac) / STAGES.length) * 100)}%`;
+    };
+    es.addEventListener('end', (m) => {
+      es.close();
+      $('go').disabled = false;
+      const end = JSON.parse(m.data);
+      if (end.status === 'done') {
+        $('bar').style.width = '100%';
+        const r = end.result, rep = r.report;
+        $('result').innerHTML = '';
+        const play = Object.assign(document.createElement('a'), { href: r.play, textContent: 'Play it' });
+        const review = Object.assign(document.createElement('a'), { href: r.review, textContent: 'Review the facts' });
+        const p = document.createElement('p');
+        p.textContent = `${r.levels} levels. ${rep.evidence_matched} of ${rep.evidence_total} quotes found in the lecture. ` +
+          (rep.corrected_by ? `Checked by ${rep.corrected_by}: ${rep.corrections} fixed, ${rep.removed} removed.` : 'Not checked a second time.');
+        $('result').append(play, review, p);
+      } else {
+        $('result').innerHTML = '';
+        $('result').append(Object.assign(document.createElement('p'), { className: 'error', textContent: end.error || 'It failed.' }));
+      }
+    });
+  });
+</script>
+</body>
+</html>

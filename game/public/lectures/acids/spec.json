@@ -1,0 +1,2559 @@
+{
+ "version": 1,
+ "lecture": {
+  "id": "acids",
+  "title": "Acids and bases",
+  "duration": 160.1,
+  "video": "video.mp4",
+  "attribution": "Original sample lecture made for Lecture Quest"
+ },
+ "concepts": [
+  {
+   "id": "c0-0",
+   "name": "Acid, Base, and Neutral",
+   "type": "classification",
+   "summary": "Substances sorted into acidic, neutral, or basic groups based on pH.",
+   "evidence": [
+    {
+     "t0": 18.25,
+     "t1": 24.85,
+     "quote": "An acid is a substance with a pH below 7.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 21.85,
+     "t1": 28.49,
+     "quote": "A base is a substance with a pH above 7.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 50.32,
+     "t1": 57.68,
+     "quote": "Pure water and salt water are neutral, with a pH of 7.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 54.68,
+     "t1": 69.19,
+     "quote": "Soap, baking soda, and bleach are basic.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c0-1",
+   "name": "Neutralization Reaction",
+   "type": "procedure",
+   "summary": "The steps of the reaction between an acid and a base.",
+   "evidence": [
+    {
+     "t0": 30.17,
+     "t1": 46.04,
+     "quote": "Neutralization is the reaction of an acid with a base, which makes a salt and water.",
+     "source": "speech",
+     "score": 0.938
+    }
+   ]
+  },
+  {
+   "id": "c0-2",
+   "name": "pH Scale Direction",
+   "type": "system",
+   "summary": "How adding substances changes the pH level.",
+   "evidence": [
+    {
+     "t0": 66.0,
+     "t1": 89.0,
+     "quote": "Add acid: pH goes down",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 66.0,
+     "t1": 89.0,
+     "quote": "Add base: pH goes up",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 66.0,
+     "t1": 89.0,
+     "quote": "Stronger acid: lower pH",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c0-3",
+   "name": "Key Terms Defined",
+   "type": "definition",
+   "summary": "Definitions for four key chemistry terms used in the lecture.",
+   "evidence": [
+    {
+     "t0": 18.55,
+     "t1": 24.55,
+     "quote": "acid is a substance with a pH below",
+     "source": "speech",
+     "score": 0.875
+    },
+    {
+     "t0": 22.17,
+     "t1": 28.17,
+     "quote": "base is a substance with a pH above",
+     "source": "speech",
+     "score": 0.875
+    },
+    {
+     "t0": 16.2,
+     "t1": 39.2,
+     "quote": "Indicator: a dye that changes colour with pH",
+     "source": "slide",
+     "score": 0.875
+    },
+    {
+     "t0": 16.2,
+     "t1": 39.2,
+     "quote": "Neutralisation: acid and base make salt and water",
+     "source": "slide",
+     "score": 0.875
+    }
+   ]
+  },
+  {
+   "id": "c1-0",
+   "name": "pH Shift Rules",
+   "type": "system",
+   "summary": "How adding substances changes pH levels.",
+   "evidence": [
+    {
+     "t0": 68.67,
+     "t1": 75.39,
+     "quote": "Adding acid to a solution makes the pH go down.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 75.27,
+     "t1": 83.43,
+     "quote": "Adding water to an acid dilutes it, so its pH rises towards 7.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c1-1",
+   "name": "Indicator Test Steps",
+   "type": "procedure",
+   "summary": "The correct order to test a substance with an indicator.",
+   "evidence": [
+    {
+     "t0": 95.49,
+     "t1": 102.73,
+     "quote": "First, pour a small sample into a test tube.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 99.73,
+     "t1": 106.57,
+     "quote": "Second, add a few drops of universal indicator.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 106.61,
+     "t1": 113.41,
+     "quote": "Fourth, match the color to the pH chart.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 124.94,
+     "t1": 130.94,
+     "quote": "think every acid is dangerous.",
+     "source": "speech",
+     "score": 0.8
+    },
+    {
+     "t0": 141.36,
+     "t1": 147.36,
+     "quote": "pH of 7 means neutral, not",
+     "source": "speech",
+     "score": 0.833
+    }
+   ]
+  },
+  {
+   "id": "c1-2",
+   "name": "Acid Strength vs pH",
+   "type": "comparison",
+   "summary": "Compare acid strength to its corresponding pH value.",
+   "evidence": [
+    {
+     "t0": 80.43,
+     "t1": 94.65,
+     "quote": "The stronger the acid, the lower its pH.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c2-0",
+   "name": "Acid Safety Misconceptions",
+   "type": "classification",
+   "summary": "Distinguishing between dangerous and safe acids/bases based on the lecture.",
+   "evidence": [
+    {
+     "t0": 124.23,
+     "t1": 130.67,
+     "quote": "Many people think every acid is dangerous.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 127.67,
+     "t1": 135.83,
+     "quote": "In fact we eat weak acids every day, like the citric acid in oranges.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 132.83,
+     "t1": 139.07,
+     "quote": "Another mistake is that only acids burn.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 136.07,
+     "t1": 143.75,
+     "quote": "Strong bases, like oven cleaner, can burn skin too.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 140.75,
+     "t1": 147.56,
+     "quote": "And a pH of 7 means neutral, not pure,",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c2-1",
+   "name": "Neutral pH Definition",
+   "type": "definition",
+   "summary": "Clarifying what a pH of 7 actually means regarding purity.",
+   "evidence": [
+    {
+     "t0": 140.75,
+     "t1": 147.56,
+     "quote": "And a pH of 7 means neutral, not pure,",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 144.11,
+     "t1": 150.11,
+     "quote": "salt water is neutral too.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c2-2",
+   "name": "Common Mistakes List",
+   "type": "sequence",
+   "summary": "Listing the specific misconceptions mentioned in the lecture.",
+   "evidence": [
+    {
+     "t0": 124.23,
+     "t1": 130.67,
+     "quote": "Many people think every acid is dangerous.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 127.64,
+     "t1": 133.64,
+     "quote": "In fact we eat weak acids every day,",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 132.83,
+     "t1": 139.07,
+     "quote": "Another mistake is that only acids burn.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 136.07,
+     "t1": 143.75,
+     "quote": "Strong bases, like oven cleaner, can burn skin too.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 140.75,
+     "t1": 147.56,
+     "quote": "And a pH of 7 means neutral, not pure,",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c2-3",
+   "name": "Acid and Base Properties",
+   "type": "comparison",
+   "summary": "Contrasting acid danger, base burn risk, and neutral pH definitions.",
+   "evidence": [
+    {
+     "t0": 127.64,
+     "t1": 133.64,
+     "quote": "In fact we eat weak acids every day,",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 136.07,
+     "t1": 143.75,
+     "quote": "Strong bases, like oven cleaner, can burn skin too.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "id": "L1",
+   "concept_id": "c0-0",
+   "title": "Acid, Base, and Neutral",
+   "brief": "Route each item through the right gate.",
+   "data": {
+    "mechanic": "sort",
+    "bins": [
+     "Acidic",
+     "Neutral",
+     "Basic"
+    ],
+    "items": [
+     {
+      "text": "Lemon juice",
+      "group": "Acidic"
+     },
+     {
+      "text": "Vinegar",
+      "group": "Acidic"
+     },
+     {
+      "text": "Stomach acid",
+      "group": "Acidic"
+     },
+     {
+      "text": "Pure water",
+      "group": "Neutral"
+     },
+     {
+      "text": "Salt water",
+      "group": "Neutral"
+     },
+     {
+      "text": "Soap",
+      "group": "Basic"
+     },
+     {
+      "text": "Baking soda",
+      "group": "Basic"
+     },
+     {
+      "text": "Bleach",
+      "group": "Basic"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 18.25,
+     "t1": 24.85,
+     "quote": "An acid is a substance with a pH below 7.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 21.85,
+     "t1": 28.49,
+     "quote": "A base is a substance with a pH above 7.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 50.32,
+     "t1": 57.68,
+     "quote": "Pure water and salt water are neutral, with a pH of 7.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 54.68,
+     "t1": 69.19,
+     "quote": "Soap, baking soda, and bleach are basic.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L2",
+   "concept_id": "c0-1",
+   "title": "Neutralization Reaction",
+   "brief": "Build the bridge: lay the steps in the order they happen.",
+   "data": {
+    "mechanic": "sequence",
+    "steps": [
+     "Mix an acid with a base together",
+     "A chemical reaction starts to occur",
+     "The mixture becomes neutralized",
+     "Salt is produced as a byproduct",
+     "Water is produced as a byproduct"
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 30.17,
+     "t1": 46.04,
+     "quote": "Neutralization is the reaction of an acid with a base, which makes a salt and water.",
+     "source": "speech",
+     "score": 0.938
+    }
+   ]
+  },
+  {
+   "id": "L3",
+   "concept_id": "c0-2",
+   "title": "pH Scale Direction",
+   "brief": "Wire each cause to its effect, and say whether it pushes it up or down.",
+   "data": {
+    "mechanic": "causal",
+    "links": [
+     {
+      "cause": "Add acid",
+      "effect": "pH goes down",
+      "direction": "decreases"
+     },
+     {
+      "cause": "Add base",
+      "effect": "pH goes up",
+      "direction": "increases"
+     },
+     {
+      "cause": "Stronger acid",
+      "effect": "lower pH",
+      "direction": "decreases"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 66.0,
+     "t1": 89.0,
+     "quote": "Add acid: pH goes down",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 66.0,
+     "t1": 89.0,
+     "quote": "Add base: pH goes up",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 66.0,
+     "t1": 89.0,
+     "quote": "Stronger acid: lower pH",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L4",
+   "concept_id": "c0-3",
+   "title": "Key Terms Defined",
+   "brief": "Each door opens for the meaning of its term.",
+   "data": {
+    "mechanic": "match",
+    "pairs": [
+     {
+      "term": "Acid",
+      "meaning": "A substance with a pH below 7"
+     },
+     {
+      "term": "Base",
+      "meaning": "A substance with a pH above 7"
+     },
+     {
+      "term": "Indicator",
+      "meaning": "A dye that changes colour with pH"
+     },
+     {
+      "term": "Neutralisation",
+      "meaning": "Acid and base make salt and water"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 18.55,
+     "t1": 24.55,
+     "quote": "acid is a substance with a pH below",
+     "source": "speech",
+     "score": 0.875
+    },
+    {
+     "t0": 22.17,
+     "t1": 28.17,
+     "quote": "base is a substance with a pH above",
+     "source": "speech",
+     "score": 0.875
+    },
+    {
+     "t0": 16.2,
+     "t1": 39.2,
+     "quote": "Indicator: a dye that changes colour with pH",
+     "source": "slide",
+     "score": 0.875
+    },
+    {
+     "t0": 16.2,
+     "t1": 39.2,
+     "quote": "Neutralisation: acid and base make salt and water",
+     "source": "slide",
+     "score": 0.875
+    }
+   ]
+  },
+  {
+   "id": "L5",
+   "concept_id": "c1-0",
+   "title": "pH Shift Rules",
+   "brief": "Wire each cause to its effect, and say whether it pushes it up or down.",
+   "data": {
+    "mechanic": "causal",
+    "links": [
+     {
+      "cause": "Add acid",
+      "effect": "pH goes down",
+      "direction": "decreases"
+     },
+     {
+      "cause": "Add base",
+      "effect": "pH goes up",
+      "direction": "increases"
+     },
+     {
+      "cause": "Add water to acid",
+      "effect": "pH rises towards 7",
+      "direction": "increases"
+     },
+     {
+      "cause": "Stronger acid",
+      "effect": "lower pH",
+      "direction": "decreases"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 68.67,
+     "t1": 75.39,
+     "quote": "Adding acid to a solution makes the pH go down.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 75.27,
+     "t1": 83.43,
+     "quote": "Adding water to an acid dilutes it, so its pH rises towards 7.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L6",
+   "concept_id": "c1-1",
+   "title": "Indicator Test Steps",
+   "brief": "Build the bridge: lay the steps in the order they happen.",
+   "data": {
+    "mechanic": "sequence",
+    "steps": [
+     "Pour a small sample into a test tube.",
+     "Add a few drops of universal indicator.",
+     "Watch the colour change.",
+     "Match the colour to the pH chart.",
+     "Record the pH."
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 95.49,
+     "t1": 102.73,
+     "quote": "First, pour a small sample into a test tube.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 99.73,
+     "t1": 106.57,
+     "quote": "Second, add a few drops of universal indicator.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 106.61,
+     "t1": 113.41,
+     "quote": "Fourth, match the color to the pH chart.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 124.94,
+     "t1": 130.94,
+     "quote": "think every acid is dangerous.",
+     "source": "speech",
+     "score": 0.8
+    },
+    {
+     "t0": 141.36,
+     "t1": 147.36,
+     "quote": "pH of 7 means neutral, not",
+     "source": "speech",
+     "score": 0.833
+    }
+   ]
+  },
+  {
+   "id": "L7",
+   "concept_id": "c2-0",
+   "title": "Acid Safety Misconceptions",
+   "brief": "Route each item through the right gate.",
+   "data": {
+    "mechanic": "sort",
+    "bins": [
+     "Common Misconceptions",
+     "Correct Facts"
+    ],
+    "items": [
+     {
+      "text": "All acids are dangerous",
+      "group": "Common Misconceptions"
+     },
+     {
+      "text": "Weak acids like citric acid are safe to eat",
+      "group": "Correct Facts"
+     },
+     {
+      "text": "Only acids can burn skin",
+      "group": "Common Misconceptions"
+     },
+     {
+      "text": "Strong bases like oven cleaner can burn",
+      "group": "Correct Facts"
+     },
+     {
+      "text": "pH 7 means the substance is pure water",
+      "group": "Common Misconceptions"
+     },
+     {
+      "text": "pH 7 means neutral, not necessarily pure",
+      "group": "Correct Facts"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 124.23,
+     "t1": 130.67,
+     "quote": "Many people think every acid is dangerous.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 127.67,
+     "t1": 135.83,
+     "quote": "In fact we eat weak acids every day, like the citric acid in oranges.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 132.83,
+     "t1": 139.07,
+     "quote": "Another mistake is that only acids burn.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 136.07,
+     "t1": 143.75,
+     "quote": "Strong bases, like oven cleaner, can burn skin too.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 140.75,
+     "t1": 147.56,
+     "quote": "And a pH of 7 means neutral, not pure,",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L8",
+   "concept_id": "c2-2",
+   "title": "Common Mistakes List",
+   "brief": "Build the bridge: lay the steps in the order they happen.",
+   "data": {
+    "mechanic": "sequence",
+    "steps": [
+     "Thinking every acid is dangerous",
+     "Believing only acids can burn",
+     "Assuming pH 7 means pure water"
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 124.23,
+     "t1": 130.67,
+     "quote": "Many people think every acid is dangerous.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 127.64,
+     "t1": 133.64,
+     "quote": "In fact we eat weak acids every day,",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 132.83,
+     "t1": 139.07,
+     "quote": "Another mistake is that only acids burn.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 136.07,
+     "t1": 143.75,
+     "quote": "Strong bases, like oven cleaner, can burn skin too.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 140.75,
+     "t1": 147.56,
+     "quote": "And a pH of 7 means neutral, not pure,",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "probes": [
+  {
+   "id": "P1",
+   "concept_id": "c0-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "A pH of 7 means the substance is pure water.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Pure water is acidic because it has no flavor.",
+     "correct": false,
+     "why": "The lecture states pure water and salt water are neutral."
+    },
+    {
+     "text": "Pure water is neutral with a pH of 7.",
+     "correct": true,
+     "why": "The lecture states pure water and salt water are neutral."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 18.25,
+     "t1": 24.85,
+     "quote": "An acid is a substance with a pH below 7.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 21.85,
+     "t1": 28.49,
+     "quote": "A base is a substance with a pH above 7.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 50.32,
+     "t1": 57.68,
+     "quote": "Pure water and salt water are neutral, with a pH of 7.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 54.68,
+     "t1": 69.19,
+     "quote": "Soap, baking soda, and bleach are basic.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P2",
+   "concept_id": "c0-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Soap is an acid because it feels slippery.",
+     "correct": false,
+     "why": "The lecture lists soap in the basic group."
+    },
+    {
+     "text": "Adding more acid makes the solution less acidic.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Soap is a base with a pH above 7.",
+     "correct": true,
+     "why": "The lecture lists soap in the basic group."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 18.25,
+     "t1": 24.85,
+     "quote": "An acid is a substance with a pH below 7.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 21.85,
+     "t1": 28.49,
+     "quote": "A base is a substance with a pH above 7.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 50.32,
+     "t1": 57.68,
+     "quote": "Pure water and salt water are neutral, with a pH of 7.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 54.68,
+     "t1": 69.19,
+     "quote": "Soap, baking soda, and bleach are basic.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P3",
+   "concept_id": "c0-1",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Soap is an acid because it feels slippery.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Mixing acid and base just creates a new liquid.",
+     "correct": false,
+     "why": "The lecture states neutralization specifically produces salt and water."
+    },
+    {
+     "text": "It causes neutralization, making salt and water.",
+     "correct": true,
+     "why": "The lecture states neutralization specifically produces salt and water."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 30.17,
+     "t1": 46.04,
+     "quote": "Neutralization is the reaction of an acid with a base, which makes a salt and water.",
+     "source": "speech",
+     "score": 0.938
+    }
+   ]
+  },
+  {
+   "id": "P4",
+   "concept_id": "c0-2",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "pH 7 means pure water.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Adding acid always lowers the pH number.",
+     "correct": true,
+     "why": "The slide text explicitly says 'Add acid: pH goes down'."
+    },
+    {
+     "text": "Adding more acid makes the solution less acidic.",
+     "correct": false,
+     "why": "The slide text explicitly says 'Add acid: pH goes down'."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 66.0,
+     "t1": 89.0,
+     "quote": "Add acid: pH goes down",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 66.0,
+     "t1": 89.0,
+     "quote": "Add base: pH goes up",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 66.0,
+     "t1": 89.0,
+     "quote": "Stronger acid: lower pH",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P5",
+   "concept_id": "c0-3",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "An indicator is a dye that changes colour with pH.",
+     "correct": true,
+     "why": "The lecture defines an indicator separately from acids and bases."
+    },
+    {
+     "text": "An indicator is a type of acid or base.",
+     "correct": false,
+     "why": "The lecture defines an indicator separately from acids and bases."
+    },
+    {
+     "text": "All acids are dangerous.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 18.55,
+     "t1": 24.55,
+     "quote": "acid is a substance with a pH below",
+     "source": "speech",
+     "score": 0.875
+    },
+    {
+     "t0": 22.17,
+     "t1": 28.17,
+     "quote": "base is a substance with a pH above",
+     "source": "speech",
+     "score": 0.875
+    },
+    {
+     "t0": 16.2,
+     "t1": 39.2,
+     "quote": "Indicator: a dye that changes colour with pH",
+     "source": "slide",
+     "score": 0.875
+    },
+    {
+     "t0": 16.2,
+     "t1": 39.2,
+     "quote": "Neutralisation: acid and base make salt and water",
+     "source": "slide",
+     "score": 0.875
+    }
+   ]
+  },
+  {
+   "id": "P6",
+   "concept_id": "c1-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Only acids can burn skin.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "pH 7 means neutral, not pure.",
+     "correct": true,
+     "why": "The slide clarifies that pH 7 indicates neutrality, not purity."
+    },
+    {
+     "text": "pH 7 means the substance is pure.",
+     "correct": false,
+     "why": "The slide clarifies that pH 7 indicates neutrality, not purity."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 68.67,
+     "t1": 75.39,
+     "quote": "Adding acid to a solution makes the pH go down.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 75.27,
+     "t1": 83.43,
+     "quote": "Adding water to an acid dilutes it, so its pH rises towards 7.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P7",
+   "concept_id": "c1-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "All acids are dangerous.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Only acids are dangerous or can burn.",
+     "correct": false,
+     "why": "The common mistakes section notes that bases can burn too."
+    },
+    {
+     "text": "Bases can also burn.",
+     "correct": true,
+     "why": "The common mistakes section notes that bases can burn too."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 68.67,
+     "t1": 75.39,
+     "quote": "Adding acid to a solution makes the pH go down.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 75.27,
+     "t1": 83.43,
+     "quote": "Adding water to an acid dilutes it, so its pH rises towards 7.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P8",
+   "concept_id": "c1-1",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "All acids are dangerous.",
+     "correct": false,
+     "why": "The slide explicitly states that not every acid is dangerous."
+    },
+    {
+     "text": "Bases are safe to touch.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Not every acid is dangerous.",
+     "correct": true,
+     "why": "The slide explicitly states that not every acid is dangerous."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 95.49,
+     "t1": 102.73,
+     "quote": "First, pour a small sample into a test tube.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 99.73,
+     "t1": 106.57,
+     "quote": "Second, add a few drops of universal indicator.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 106.61,
+     "t1": 113.41,
+     "quote": "Fourth, match the color to the pH chart.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 124.94,
+     "t1": 130.94,
+     "quote": "think every acid is dangerous.",
+     "source": "speech",
+     "score": 0.8
+    },
+    {
+     "t0": 141.36,
+     "t1": 147.36,
+     "quote": "pH of 7 means neutral, not",
+     "source": "speech",
+     "score": 0.833
+    }
+   ]
+  },
+  {
+   "id": "P9",
+   "concept_id": "c1-1",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "pH 7 means the solution is pure water.",
+     "correct": false,
+     "why": "The slide clarifies that pH 7 indicates neutrality, not purity."
+    },
+    {
+     "text": "Only acids can burn skin.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "pH 7 means the solution is neutral.",
+     "correct": true,
+     "why": "The slide clarifies that pH 7 indicates neutrality, not purity."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 95.49,
+     "t1": 102.73,
+     "quote": "First, pour a small sample into a test tube.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 99.73,
+     "t1": 106.57,
+     "quote": "Second, add a few drops of universal indicator.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 106.61,
+     "t1": 113.41,
+     "quote": "Fourth, match the color to the pH chart.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 124.94,
+     "t1": 130.94,
+     "quote": "think every acid is dangerous.",
+     "source": "speech",
+     "score": 0.8
+    },
+    {
+     "t0": 141.36,
+     "t1": 147.36,
+     "quote": "pH of 7 means neutral, not",
+     "source": "speech",
+     "score": 0.833
+    }
+   ]
+  },
+  {
+   "id": "P10",
+   "concept_id": "c1-2",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Stronger acid has lower pH.",
+     "correct": true,
+     "why": "The lecture states: 'The stronger the acid, the lower its pH'."
+    },
+    {
+     "text": "Stronger acid has higher pH.",
+     "correct": false,
+     "why": "The lecture states: 'The stronger the acid, the lower its pH'."
+    },
+    {
+     "text": "Pure water is the only thing with pH 7.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 80.43,
+     "t1": 94.65,
+     "quote": "The stronger the acid, the lower its pH.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P11",
+   "concept_id": "c2-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "All acids are dangerous.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "All acids are dangerous.",
+     "correct": false,
+     "why": "The lecture clarifies that not every acid is dangerous."
+    },
+    {
+     "text": "We eat weak acids daily, like citric acid in oranges.",
+     "correct": true,
+     "why": "The lecture clarifies that not every acid is dangerous."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 124.23,
+     "t1": 130.67,
+     "quote": "Many people think every acid is dangerous.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 127.67,
+     "t1": 135.83,
+     "quote": "In fact we eat weak acids every day, like the citric acid in oranges.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 132.83,
+     "t1": 139.07,
+     "quote": "Another mistake is that only acids burn.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 136.07,
+     "t1": 143.75,
+     "quote": "Strong bases, like oven cleaner, can burn skin too.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 140.75,
+     "t1": 147.56,
+     "quote": "And a pH of 7 means neutral, not pure,",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P12",
+   "concept_id": "c2-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Strong bases like oven cleaner can also burn skin.",
+     "correct": true,
+     "why": "The lecture states this is another common mistake."
+    },
+    {
+     "text": "Only acids can burn skin.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Only acids can burn skin.",
+     "correct": false,
+     "why": "The lecture states this is another common mistake."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 124.23,
+     "t1": 130.67,
+     "quote": "Many people think every acid is dangerous.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 127.67,
+     "t1": 135.83,
+     "quote": "In fact we eat weak acids every day, like the citric acid in oranges.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 132.83,
+     "t1": 139.07,
+     "quote": "Another mistake is that only acids burn.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 136.07,
+     "t1": 143.75,
+     "quote": "Strong bases, like oven cleaner, can burn skin too.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 140.75,
+     "t1": 147.56,
+     "quote": "And a pH of 7 means neutral, not pure,",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P13",
+   "concept_id": "c2-1",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "pH 7 means the substance is pure.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "pH 7 means neutral, and salt water is also neutral.",
+     "correct": true,
+     "why": "The lecture corrects the idea that pH 7 implies purity."
+    },
+    {
+     "text": "Pure water is the only thing with pH 7.",
+     "correct": false,
+     "why": "The lecture corrects the idea that pH 7 implies purity."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 140.75,
+     "t1": 147.56,
+     "quote": "And a pH of 7 means neutral, not pure,",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 144.11,
+     "t1": 150.11,
+     "quote": "salt water is neutral too.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P14",
+   "concept_id": "c2-2",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "We eat weak acids like citric acid in oranges daily.",
+     "correct": true,
+     "why": "The excerpt states many people think all acids are dangerous, but we consume weak ones."
+    },
+    {
+     "text": "Thinking every acid is dangerous.",
+     "correct": false,
+     "why": "The excerpt states many people think all acids are dangerous, but we consume weak ones."
+    },
+    {
+     "text": "Only acids can burn skin.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 124.23,
+     "t1": 130.67,
+     "quote": "Many people think every acid is dangerous.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 127.64,
+     "t1": 133.64,
+     "quote": "In fact we eat weak acids every day,",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 132.83,
+     "t1": 139.07,
+     "quote": "Another mistake is that only acids burn.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 136.07,
+     "t1": 143.75,
+     "quote": "Strong bases, like oven cleaner, can burn skin too.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 140.75,
+     "t1": 147.56,
+     "quote": "And a pH of 7 means neutral, not pure,",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P15",
+   "concept_id": "c2-2",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Strong bases like oven cleaner can also burn skin.",
+     "correct": true,
+     "why": "The lecture explicitly corrects the belief that only acids cause burns."
+    },
+    {
+     "text": "Only acids can burn skin.",
+     "correct": false,
+     "why": "The lecture explicitly corrects the belief that only acids cause burns."
+    },
+    {
+     "text": "All acids are dangerous.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 124.23,
+     "t1": 130.67,
+     "quote": "Many people think every acid is dangerous.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 127.64,
+     "t1": 133.64,
+     "quote": "In fact we eat weak acids every day,",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 132.83,
+     "t1": 139.07,
+     "quote": "Another mistake is that only acids burn.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 136.07,
+     "t1": 143.75,
+     "quote": "Strong bases, like oven cleaner, can burn skin too.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 140.75,
+     "t1": 147.56,
+     "quote": "And a pH of 7 means neutral, not pure,",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P16",
+   "concept_id": "c2-3",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "pH 7 means the solution is pure water.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "We eat weak acids like citric acid daily.",
+     "correct": true,
+     "why": "The lecture distinguishes between weak and strong acids."
+    },
+    {
+     "text": "All acids are dangerous.",
+     "correct": false,
+     "why": "The lecture distinguishes between weak and strong acids."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 127.64,
+     "t1": 133.64,
+     "quote": "In fact we eat weak acids every day,",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 136.07,
+     "t1": 143.75,
+     "quote": "Strong bases, like oven cleaner, can burn skin too.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P17",
+   "concept_id": "c2-3",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Strong bases, like oven cleaner, can also burn skin.",
+     "correct": true,
+     "why": "Bases are just as dangerous as strong acids."
+    },
+    {
+     "text": "Only acids can burn skin.",
+     "correct": false,
+     "why": "Bases are just as dangerous as strong acids."
+    },
+    {
+     "text": "Soap is an acid because it feels slippery.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 127.64,
+     "t1": 133.64,
+     "quote": "In fact we eat weak acids every day,",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 136.07,
+     "t1": 143.75,
+     "quote": "Strong bases, like oven cleaner, can burn skin too.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "companion": [
+  {
+   "id": "B18",
+   "concept_id": "c2-1",
+   "line": "A pH of 7 means neutral, not pure; salt water is neutral too.",
+   "is_true": true,
+   "explanation": "Clarifying what a pH of 7 actually means regarding purity.",
+   "evidence": [
+    {
+     "t0": 140.75,
+     "t1": 147.56,
+     "quote": "And a pH of 7 means neutral, not pure,",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 144.11,
+     "t1": 150.11,
+     "quote": "salt water is neutral too.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B11",
+   "concept_id": "c1-1",
+   "line": "All acids are dangerous.",
+   "is_true": false,
+   "explanation": "The slide explicitly states that not every acid is dangerous. Not every acid is dangerous.",
+   "evidence": [
+    {
+     "t0": 95.49,
+     "t1": 102.73,
+     "quote": "First, pour a small sample into a test tube.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 99.73,
+     "t1": 106.57,
+     "quote": "Second, add a few drops of universal indicator.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 106.61,
+     "t1": 113.41,
+     "quote": "Fourth, match the color to the pH chart.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 124.94,
+     "t1": 130.94,
+     "quote": "think every acid is dangerous.",
+     "source": "speech",
+     "score": 0.8
+    },
+    {
+     "t0": 141.36,
+     "t1": 147.36,
+     "quote": "pH of 7 means neutral, not",
+     "source": "speech",
+     "score": 0.833
+    }
+   ]
+  },
+  {
+   "id": "B17",
+   "concept_id": "c2-1",
+   "line": "Pure water is the only thing with pH 7.",
+   "is_true": false,
+   "explanation": "The lecture corrects the idea that pH 7 implies purity. pH 7 means neutral, and salt water is also neutral.",
+   "evidence": [
+    {
+     "t0": 140.75,
+     "t1": 147.56,
+     "quote": "And a pH of 7 means neutral, not pure,",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 144.11,
+     "t1": 150.11,
+     "quote": "salt water is neutral too.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "concept_id": "c0-0",
+   "line": "An acid has a pH below 7, a base above 7, and neutral substances are at pH 7.",
+   "is_true": true,
+   "explanation": "Substances sorted into acidic, neutral, or basic groups based on pH.",
+   "evidence": [
+    {
+     "t0": 18.25,
+     "t1": 24.85,
+     "quote": "An acid is a substance with a pH below 7.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 21.85,
+     "t1": 28.49,
+     "quote": "A base is a substance with a pH above 7.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 50.32,
+     "t1": 57.68,
+     "quote": "Pure water and salt water are neutral, with a pH of 7.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 54.68,
+     "t1": 69.19,
+     "quote": "Soap, baking soda, and bleach are basic.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B14",
+   "concept_id": "c1-2",
+   "line": "The stronger the acid, the lower its pH.",
+   "is_true": true,
+   "explanation": "Compare acid strength to its corresponding pH value.",
+   "evidence": [
+    {
+     "t0": 80.43,
+     "t1": 94.65,
+     "quote": "The stronger the acid, the lower its pH.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B10",
+   "concept_id": "c1-0",
+   "line": "Adding acid to a solution makes the pH go down.",
+   "is_true": true,
+   "explanation": "How adding substances changes pH levels.",
+   "evidence": [
+    {
+     "t0": 68.67,
+     "t1": 75.39,
+     "quote": "Adding acid to a solution makes the pH go down.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 75.27,
+     "t1": 83.43,
+     "quote": "Adding water to an acid dilutes it, so its pH rises towards 7.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B19",
+   "concept_id": "c2-2",
+   "line": "Thinking every acid is dangerous.",
+   "is_true": false,
+   "explanation": "The excerpt states many people think all acids are dangerous, but we consume weak ones. We eat weak acids like citric acid in oranges daily.",
+   "evidence": [
+    {
+     "t0": 124.23,
+     "t1": 130.67,
+     "quote": "Many people think every acid is dangerous.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 127.64,
+     "t1": 133.64,
+     "quote": "In fact we eat weak acids every day,",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 132.83,
+     "t1": 139.07,
+     "quote": "Another mistake is that only acids burn.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 136.07,
+     "t1": 143.75,
+     "quote": "Strong bases, like oven cleaner, can burn skin too.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 140.75,
+     "t1": 147.56,
+     "quote": "And a pH of 7 means neutral, not pure,",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B9",
+   "concept_id": "c1-0",
+   "line": "pH 7 means the substance is pure.",
+   "is_true": false,
+   "explanation": "The slide clarifies that pH 7 indicates neutrality, not purity. pH 7 means neutral, not pure.",
+   "evidence": [
+    {
+     "t0": 68.67,
+     "t1": 75.39,
+     "quote": "Adding acid to a solution makes the pH go down.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 75.27,
+     "t1": 83.43,
+     "quote": "Adding water to an acid dilutes it, so its pH rises towards 7.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B7",
+   "concept_id": "c0-3",
+   "line": "An indicator is a type of acid or base.",
+   "is_true": false,
+   "explanation": "The lecture defines an indicator separately from acids and bases. An indicator is a dye that changes colour with pH.",
+   "evidence": [
+    {
+     "t0": 18.55,
+     "t1": 24.55,
+     "quote": "acid is a substance with a pH below",
+     "source": "speech",
+     "score": 0.875
+    },
+    {
+     "t0": 22.17,
+     "t1": 28.17,
+     "quote": "base is a substance with a pH above",
+     "source": "speech",
+     "score": 0.875
+    },
+    {
+     "t0": 16.2,
+     "t1": 39.2,
+     "quote": "Indicator: a dye that changes colour with pH",
+     "source": "slide",
+     "score": 0.875
+    },
+    {
+     "t0": 16.2,
+     "t1": 39.2,
+     "quote": "Neutralisation: acid and base make salt and water",
+     "source": "slide",
+     "score": 0.875
+    }
+   ]
+  },
+  {
+   "id": "B13",
+   "concept_id": "c1-2",
+   "line": "Stronger acid has higher pH.",
+   "is_true": false,
+   "explanation": "The lecture states: 'The stronger the acid, the lower its pH'. Stronger acid has lower pH.",
+   "evidence": [
+    {
+     "t0": 80.43,
+     "t1": 94.65,
+     "quote": "The stronger the acid, the lower its pH.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B3",
+   "concept_id": "c0-1",
+   "line": "Mixing acid and base just creates a new liquid.",
+   "is_true": false,
+   "explanation": "The lecture states neutralization specifically produces salt and water. It causes neutralization, making salt and water.",
+   "evidence": [
+    {
+     "t0": 30.17,
+     "t1": 46.04,
+     "quote": "Neutralization is the reaction of an acid with a base, which makes a salt and water.",
+     "source": "speech",
+     "score": 0.938
+    }
+   ]
+  },
+  {
+   "id": "B5",
+   "concept_id": "c0-2",
+   "line": "Adding more acid makes the solution less acidic.",
+   "is_true": false,
+   "explanation": "The slide text explicitly says 'Add acid: pH goes down'. Adding acid always lowers the pH number.",
+   "evidence": [
+    {
+     "t0": 66.0,
+     "t1": 89.0,
+     "quote": "Add acid: pH goes down",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 66.0,
+     "t1": 89.0,
+     "quote": "Add base: pH goes up",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 66.0,
+     "t1": 89.0,
+     "quote": "Stronger acid: lower pH",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B16",
+   "concept_id": "c2-0",
+   "line": "Many people think every acid is dangerous, but we eat weak acids like citric acid in oranges every day.",
+   "is_true": true,
+   "explanation": "Distinguishing between dangerous and safe acids/bases based on the lecture.",
+   "evidence": [
+    {
+     "t0": 124.23,
+     "t1": 130.67,
+     "quote": "Many people think every acid is dangerous.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 127.67,
+     "t1": 135.83,
+     "quote": "In fact we eat weak acids every day, like the citric acid in oranges.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 132.83,
+     "t1": 139.07,
+     "quote": "Another mistake is that only acids burn.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 136.07,
+     "t1": 143.75,
+     "quote": "Strong bases, like oven cleaner, can burn skin too.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 140.75,
+     "t1": 147.56,
+     "quote": "And a pH of 7 means neutral, not pure,",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B20",
+   "concept_id": "c2-2",
+   "line": "The lecture lists three common mistakes people make about acids and bases.",
+   "is_true": true,
+   "explanation": "Listing the specific misconceptions mentioned in the lecture.",
+   "evidence": [
+    {
+     "t0": 124.23,
+     "t1": 130.67,
+     "quote": "Many people think every acid is dangerous.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 127.64,
+     "t1": 133.64,
+     "quote": "In fact we eat weak acids every day,",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 132.83,
+     "t1": 139.07,
+     "quote": "Another mistake is that only acids burn.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 136.07,
+     "t1": 143.75,
+     "quote": "Strong bases, like oven cleaner, can burn skin too.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 140.75,
+     "t1": 147.56,
+     "quote": "And a pH of 7 means neutral, not pure,",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B8",
+   "concept_id": "c0-3",
+   "line": "Neutralisation is the reaction of an acid with a base, which makes a salt and water.",
+   "is_true": true,
+   "explanation": "Definitions for four key chemistry terms used in the lecture.",
+   "evidence": [
+    {
+     "t0": 18.55,
+     "t1": 24.55,
+     "quote": "acid is a substance with a pH below",
+     "source": "speech",
+     "score": 0.875
+    },
+    {
+     "t0": 22.17,
+     "t1": 28.17,
+     "quote": "base is a substance with a pH above",
+     "source": "speech",
+     "score": 0.875
+    },
+    {
+     "t0": 16.2,
+     "t1": 39.2,
+     "quote": "Indicator: a dye that changes colour with pH",
+     "source": "slide",
+     "score": 0.875
+    },
+    {
+     "t0": 16.2,
+     "t1": 39.2,
+     "quote": "Neutralisation: acid and base make salt and water",
+     "source": "slide",
+     "score": 0.875
+    }
+   ]
+  },
+  {
+   "id": "B4",
+   "concept_id": "c0-1",
+   "line": "Neutralisation is the reaction of an acid with a base, which makes a salt and water.",
+   "is_true": true,
+   "explanation": "The steps of the reaction between an acid and a base.",
+   "evidence": [
+    {
+     "t0": 30.17,
+     "t1": 46.04,
+     "quote": "Neutralization is the reaction of an acid with a base, which makes a salt and water.",
+     "source": "speech",
+     "score": 0.938
+    }
+   ]
+  },
+  {
+   "id": "B6",
+   "concept_id": "c0-2",
+   "line": "Stronger acids have lower pH numbers.",
+   "is_true": true,
+   "explanation": "How adding substances changes the pH level.",
+   "evidence": [
+    {
+     "t0": 66.0,
+     "t1": 89.0,
+     "quote": "Add acid: pH goes down",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 66.0,
+     "t1": 89.0,
+     "quote": "Add base: pH goes up",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 66.0,
+     "t1": 89.0,
+     "quote": "Stronger acid: lower pH",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B21",
+   "concept_id": "c2-3",
+   "line": "All acids are dangerous.",
+   "is_true": false,
+   "explanation": "The lecture distinguishes between weak and strong acids. We eat weak acids like citric acid daily.",
+   "evidence": [
+    {
+     "t0": 127.64,
+     "t1": 133.64,
+     "quote": "In fact we eat weak acids every day,",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 136.07,
+     "t1": 143.75,
+     "quote": "Strong bases, like oven cleaner, can burn skin too.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B15",
+   "concept_id": "c2-0",
+   "line": "All acids are dangerous.",
+   "is_true": false,
+   "explanation": "The lecture clarifies that not every acid is dangerous. We eat weak acids daily, like citric acid in oranges.",
+   "evidence": [
+    {
+     "t0": 124.23,
+     "t1": 130.67,
+     "quote": "Many people think every acid is dangerous.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 127.67,
+     "t1": 135.83,
+     "quote": "In fact we eat weak acids every day, like the citric acid in oranges.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 132.83,
+     "t1": 139.07,
+     "quote": "Another mistake is that only acids burn.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 136.07,
+     "t1": 143.75,
+     "quote": "Strong bases, like oven cleaner, can burn skin too.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 140.75,
+     "t1": 147.56,
+     "quote": "And a pH of 7 means neutral, not pure,",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "concept_id": "c0-0",
+   "line": "Pure water is acidic because it has no flavor.",
+   "is_true": false,
+   "explanation": "The lecture states pure water and salt water are neutral. Pure water is neutral with a pH of 7.",
+   "evidence": [
+    {
+     "t0": 18.25,
+     "t1": 24.85,
+     "quote": "An acid is a substance with a pH below 7.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 21.85,
+     "t1": 28.49,
+     "quote": "A base is a substance with a pH above 7.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 50.32,
+     "t1": 57.68,
+     "quote": "Pure water and salt water are neutral, with a pH of 7.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 54.68,
+     "t1": 69.19,
+     "quote": "Soap, baking soda, and bleach are basic.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B12",
+   "concept_id": "c1-1",
+   "line": "Match the color change to the pH chart to record the pH.",
+   "is_true": true,
+   "explanation": "The correct order to test a substance with an indicator.",
+   "evidence": [
+    {
+     "t0": 95.49,
+     "t1": 102.73,
+     "quote": "First, pour a small sample into a test tube.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 99.73,
+     "t1": 106.57,
+     "quote": "Second, add a few drops of universal indicator.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 106.61,
+     "t1": 113.41,
+     "quote": "Fourth, match the color to the pH chart.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 124.94,
+     "t1": 130.94,
+     "quote": "think every acid is dangerous.",
+     "source": "speech",
+     "score": 0.8
+    },
+    {
+     "t0": 141.36,
+     "t1": 147.36,
+     "quote": "pH of 7 means neutral, not",
+     "source": "speech",
+     "score": 0.833
+    }
+   ]
+  },
+  {
+   "id": "B22",
+   "concept_id": "c2-3",
+   "line": "Weak acids like citric acid are safe to eat; strong bases can burn skin.",
+   "is_true": true,
+   "explanation": "Contrasting acid danger, base burn risk, and neutral pH definitions.",
+   "evidence": [
+    {
+     "t0": 127.64,
+     "t1": 133.64,
+     "quote": "In fact we eat weak acids every day,",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 136.07,
+     "t1": 143.75,
+     "quote": "Strong bases, like oven cleaner, can burn skin too.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "boss": {
+  "name": "The Muddle",
+  "attacks": [
+   {
+    "id": "A1",
+    "concept_id": "c0-0",
+    "attack": "Pure water is acidic because it has no flavor.",
+    "options": [
+     {
+      "text": "Bases can burn too.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "Only acids can burn skin.",
+      "correct": false,
+      "why": "That is another misconception."
+     },
+     {
+      "text": "Pure water is neutral with a pH of 7.",
+      "correct": true,
+      "why": "The lecture states pure water and salt water are neutral."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 18.25,
+      "t1": 24.85,
+      "quote": "An acid is a substance with a pH below 7.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 21.85,
+      "t1": 28.49,
+      "quote": "A base is a substance with a pH above 7.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 50.32,
+      "t1": 57.68,
+      "quote": "Pure water and salt water are neutral, with a pH of 7.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 54.68,
+      "t1": 69.19,
+      "quote": "Soap, baking soda, and bleach are basic.",
+      "source": "speech",
+      "score": 1.0
+     }
+    ]
+   },
+   {
+    "id": "A2",
+    "concept_id": "c0-1",
+    "attack": "Mixing acid and base just creates a new liquid.",
+    "options": [
+     {
+      "text": "pH 7 means neutral, not pure.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "Adding more acid makes the solution less acidic.",
+      "correct": false,
+      "why": "That is another misconception."
+     },
+     {
+      "text": "It causes neutralization, making salt and water.",
+      "correct": true,
+      "why": "The lecture states neutralization specifically produces salt and water."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 30.17,
+      "t1": 46.04,
+      "quote": "Neutralization is the reaction of an acid with a base, which makes a salt and water.",
+      "source": "speech",
+      "score": 0.938
+     }
+    ]
+   },
+   {
+    "id": "A3",
+    "concept_id": "c0-2",
+    "attack": "Adding more acid makes the solution less acidic.",
+    "options": [
+     {
+      "text": "We eat weak acids like citric acid daily.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "An indicator is a type of acid or base.",
+      "correct": false,
+      "why": "That is another misconception."
+     },
+     {
+      "text": "Adding acid always lowers the pH number.",
+      "correct": true,
+      "why": "The slide text explicitly says 'Add acid: pH goes down'."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 66.0,
+      "t1": 89.0,
+      "quote": "Add acid: pH goes down",
+      "source": "slide",
+      "score": 1.0
+     },
+     {
+      "t0": 66.0,
+      "t1": 89.0,
+      "quote": "Add base: pH goes up",
+      "source": "slide",
+      "score": 1.0
+     },
+     {
+      "t0": 66.0,
+      "t1": 89.0,
+      "quote": "Stronger acid: lower pH",
+      "source": "slide",
+      "score": 1.0
+     }
+    ]
+   },
+   {
+    "id": "A4",
+    "concept_id": "c0-3",
+    "attack": "An indicator is a type of acid or base.",
+    "options": [
+     {
+      "text": "Soap is a base with a pH above 7.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "pH 7 means the solution is pure water.",
+      "correct": false,
+      "why": "That is another misconception."
+     },
+     {
+      "text": "An indicator is a dye that changes colour with pH.",
+      "correct": true,
+      "why": "The lecture defines an indicator separately from acids and bases."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 18.55,
+      "t1": 24.55,
+      "quote": "acid is a substance with a pH below",
+      "source": "speech",
+      "score": 0.875
+     },
+     {
+      "t0": 22.17,
+      "t1": 28.17,
+      "quote": "base is a substance with a pH above",
+      "source": "speech",
+      "score": 0.875
+     },
+     {
+      "t0": 16.2,
+      "t1": 39.2,
+      "quote": "Indicator: a dye that changes colour with pH",
+      "source": "slide",
+      "score": 0.875
+     },
+     {
+      "t0": 16.2,
+      "t1": 39.2,
+      "quote": "Neutralisation: acid and base make salt and water",
+      "source": "slide",
+      "score": 0.875
+     }
+    ]
+   },
+   {
+    "id": "A5",
+    "concept_id": "c1-0",
+    "attack": "pH 7 means the substance is pure.",
+    "options": [
+     {
+      "text": "We eat weak acids like citric acid daily.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "All acids are dangerous.",
+      "correct": false,
+      "why": "That is another misconception."
+     },
+     {
+      "text": "pH 7 means neutral, not pure.",
+      "correct": true,
+      "why": "The slide clarifies that pH 7 indicates neutrality, not purity."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 68.67,
+      "t1": 75.39,
+      "quote": "Adding acid to a solution makes the pH go down.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 75.27,
+      "t1": 83.43,
+      "quote": "Adding water to an acid dilutes it, so its pH rises towards 7.",
+      "source": "speech",
+      "score": 1.0
+     }
+    ]
+   },
+   {
+    "id": "A6",
+    "concept_id": "c1-1",
+    "attack": "All acids are dangerous.",
+    "options": [
+     {
+      "text": "Not every acid is dangerous.",
+      "correct": true,
+      "why": "The slide explicitly states that not every acid is dangerous."
+     },
+     {
+      "text": "All acids are dangerous.",
+      "correct": false,
+      "why": "That is another misconception."
+     },
+     {
+      "text": "Strong bases like oven cleaner can also burn skin.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 95.49,
+      "t1": 102.73,
+      "quote": "First, pour a small sample into a test tube.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 99.73,
+      "t1": 106.57,
+      "quote": "Second, add a few drops of universal indicator.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 106.61,
+      "t1": 113.41,
+      "quote": "Fourth, match the color to the pH chart.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 124.94,
+      "t1": 130.94,
+      "quote": "think every acid is dangerous.",
+      "source": "speech",
+      "score": 0.8
+     },
+     {
+      "t0": 141.36,
+      "t1": 147.36,
+      "quote": "pH of 7 means neutral, not",
+      "source": "speech",
+      "score": 0.833
+     }
+    ]
+   }
+  ]
+ },
+ "report": {
+  "concepts_extracted": 12,
+  "concepts_kept": 11,
+  "evidence_matched": 37,
+  "evidence_total": 37,
+  "corrected_by": "qwen3.5:4b (local)",
+  "corrections": 11,
+  "removed": 0,
+  "stage_seconds": {
+   "ingest": 0.9,
+   "transcribe": 36.2,
+   "ocr": 30.7,
+   "extract": 130.0,
+   "correct": 136.9
+  }
+ }
+}

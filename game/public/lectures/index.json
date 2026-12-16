@@ -1,0 +1,32 @@
+[
+ {
+  "id": "acids",
+  "title": "Acids and bases",
+  "levels": 8,
+  "duration": 160.1
+ },
+ {
+  "id": "photosynthesis",
+  "title": "Photosynthesis",
+  "levels": 6,
+  "duration": 236.8
+ },
+ {
+  "id": "printing",
+  "title": "The printing press",
+  "levels": 8,
+  "duration": 219.6
+ },
+ {
+  "id": "rocks",
+  "title": "The rock cycle",
+  "levels": 11,
+  "duration": 209.2
+ },
+ {
+  "id": "space",
+  "title": "Gravity and the solar system",
+  "levels": 8,
+  "duration": 204.9
+ }
+]

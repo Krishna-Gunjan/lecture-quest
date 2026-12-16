@@ -1,0 +1,13 @@
+# Lecture Quest pipeline, Python 3.12. Versions are the ones the checks were run with.
+faster-whisper==1.2.1
+rapidocr-onnxruntime==1.4.4
+numpy==2.5.5
+pillow==13.0.0
+pydantic==2.14.4
+jsonschema==4.26.0
+httpx==0.29.0
+fastapi==0.168.1
+uvicorn==0.57.0
+python-multipart==0.0.34
+# checks
+pytest==9.2.0

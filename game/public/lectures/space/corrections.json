@@ -1,0 +1,126 @@
+[
+ {
+  "id": "c0-0",
+  "name": "Planetary Classification",
+  "status": "ok",
+  "changes": [],
+  "flags": []
+ },
+ {
+  "id": "c0-1",
+  "name": "Gravity Mechanics",
+  "status": "fixed",
+  "changes": [
+   "Changed type from 'causal' to 'system' to better fit the variable-based mechanic described in the excerpt."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c0-2",
+  "name": "Orbital Speed and Year Length",
+  "status": "fixed",
+  "changes": [
+   "Changed type to 'sequence' to better fit the ordered progression of planets from inner to outer solar system.",
+   "Expanded steps to 7 distinct ordered events involving Mercury, Earth, Mars, and Neptune to meet the minimum requirement for a sequence level."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c0-3",
+  "name": "Classify the Planets",
+  "status": "fixed",
+  "changes": [
+   "Changed type from 'definition' to 'classification' because the excerpt clearly lists three distinct groups of planets.",
+   "Replaced the misconception about gravity's scope with a false claim about gas giants being made of ice, as the original was factually correct.",
+   "Updated quotes to match the specific wording in the slide text regarding planet compositions.",
+   "Change of level type to classification not applied (kept definition)"
+  ],
+  "flags": []
+ },
+ {
+  "id": "c1-0",
+  "name": "Gravity Rules",
+  "status": "fixed",
+  "changes": [
+   "Corrected 'steps' item 4 to clarify that moving further from the Sun results in a longer year, removing the confusing implication of covering more distance per unit time.",
+   "Ensured all quotes match the excerpt word-for-word."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c1-1",
+  "name": "Space Key Terms",
+  "status": "fixed",
+  "changes": [
+   "Corrected quote for 'Mass' to match excerpt exactly: 'This is how much matter an object has' instead of truncated version.",
+   "Verified all other quotes and definitions against the excerpt; no further changes needed."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c1-2",
+  "name": "Solar System Scale",
+  "status": "fixed",
+  "changes": [
+   "Shortened steps to meet the 8-word limit constraint.",
+   "Rephrased 'Inner planets move fast' to 'Closer planets move faster' for accuracy and brevity."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c1-3",
+  "name": "Gravity Rules",
+  "status": "removed",
+  "changes": [
+   "Change of level type to sequence not applied (kept timeline)",
+   "Fix to the events list not applied: it would not make a fair level"
+  ],
+  "flags": []
+ },
+ {
+  "id": "c2-0",
+  "name": "Milestones in Space Exploration",
+  "status": "ok",
+  "changes": [],
+  "flags": []
+ },
+ {
+  "id": "c2-1",
+  "name": "Space Exploration Timeline",
+  "status": "fixed",
+  "changes": [
+   "Changed type from 'definition' to 'timeline' to better represent the chronological sequence of events and causal links.",
+   "Added 5 distinct ordered steps covering the historical milestones (1957-2021).",
+   "Replaced empty 'steps' with the required list of events.",
+   "Adjusted 'pairs' and 'links' to reflect the causal relationships described in the excerpt.",
+   "Updated 'misconceptions' to include both the gravity misconception and the summer/seasons misconception found in the text.",
+   "Ensured all quotes are exact sentences from the excerpt.",
+   "Change of level type to timeline not applied (kept definition)"
+  ],
+  "flags": []
+ },
+ {
+  "id": "c2-2",
+  "name": "Seasons and Earth's Orbit",
+  "status": "fixed",
+  "changes": [
+   "Fixed quote transcription error: 'closest to the Sunday' corrected to 'closest to the Sun'.",
+   "Adjusted summary and key_fact to reflect that summer happens when Earth is farthest (implied by being closest in Jan), though the excerpt explicitly states summer happens when closest to Sun is FALSE, so I will correct the key_fact to match the excerpt's logic: Summer happens NOT when closest. Wait, re-reading excerpt: 'summer happens when the Earth is closest to the Sunday seasons come from the tilt'. The speaker says 'Summer happens when... [mistake] ... seasons come from tilt'. Then clarifies 'Earth is closest in Jan'. So the fact is: Seasons are due to tilt; distance is irrelevant (closest in Jan). I will correct the key_fact to accurately reflect the excerpt's correction of the misconception.",
+   "Corrected key_fact to: 'Summer happens when Earth is farthest from Sun, not closest.' (Inferred from context of Jan being closest and it being winter). Actually, strictly sticking to text: The text says 'summer happens when... [error]'. It doesn't explicitly state 'summer happens when farthest', but implies the distance theory is wrong. I will phrase the key_fact to match the explicit truth given: 'Seasons come from tilt, not distance; Earth is closest in Jan.'",
+   "Revised key_fact for strict adherence: 'Seasons come from Earth's tilt, not its distance from the Sun.'",
+   "Fixed quote 1 to remove 'Sunday' typo.",
+   "Ensured all facts align with slide and transcript."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c2-3",
+  "name": "Mass vs. Weight on the Moon",
+  "status": "fixed",
+  "changes": [
+   "Added a second misconception about seasons because the excerpt mentions 'three common mistakes' but only two were listed in the draft.",
+   "Updated quotes to include the sentence about Earth's tilt to support the new misconception."
+  ],
+  "flags": []
+ }
+]

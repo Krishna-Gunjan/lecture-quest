@@ -1,0 +1,136 @@
+[
+ {
+  "id": "c0-0",
+  "name": "Photosynthesis Inputs and Outputs",
+  "status": "fixed",
+  "changes": [
+   "Fixed step 4 to match excerpt phrasing: changed 'Glucose is made for energy/growth' to 'Glucose is used for energy and growth'."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c1-0",
+  "name": "Photosynthesis Steps",
+  "status": "fixed",
+  "changes": [
+   "Corrected 'NADF' to 'NADPH' in quotes per Rule 4 (slide text overrides spoken transcription errors on technical names).",
+   "Removed 'cellulose' from the final step list to ensure strict adherence to the excerpt's phrasing ('sugar is turned into glucose, and stored as starch or built into cellulose')."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c1-1",
+  "name": "Photosynthesis Key Terms",
+  "status": "fixed",
+  "changes": [
+   "Replaced 'Chlorophyllum' with 'Xylem' in the definition and quotes to match slide text (Rule #4).",
+   "Corrected the quote for Xylem to use the correct term instead of the spoken error."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c1-2",
+  "name": "Photosynthesis Steps",
+  "status": "removed",
+  "changes": [
+   "Change of level type to sequence not applied (kept system)",
+   "Fix to the links list not applied: it would not make a fair level"
+  ],
+  "flags": []
+ },
+ {
+  "id": "c1-3",
+  "name": "Photosynthesis Carrier Molecules",
+  "status": "fixed",
+  "changes": [
+   "Corrected 'NADF' to 'NADPH' in key_fact, pairs, and quotes based on slide text.",
+   "Updated quote 2 to match the corrected term."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c2-0",
+  "name": "Limiting Factors",
+  "status": "fixed",
+  "changes": [
+   "Changed type from 'system' to 'causal' for better fit with cause-effect links.",
+   "Removed second misconception about respiration as it is not in the excerpt."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c2-1",
+  "name": "History of Photosynthesis",
+  "status": "fixed",
+  "changes": [
+   "Corrected 'Ingenhaus' to 'Ingenhousz' in the slide text reference and event label per Rule 4.",
+   "Updated key_fact to be a distinct summary sentence rather than repeating an event detail.",
+   "Ensured all names match the slide text spelling (e.g., Priestley vs Priestley)."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c2-2",
+  "name": "Common Mistakes",
+  "status": "fixed",
+  "changes": [
+   "Corrected 'summary' and 'key_fact' to reflect that oxygen comes from water (slide text)."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c2-3",
+  "name": "Calvin Cycle Discovery",
+  "status": "fixed",
+  "changes": [
+   "Changed type from 'match' to 'definition' as the excerpt describes a single discovery rather than matching pairs.",
+   "Removed the second pair ('Carbon Pathway') as it is not explicitly defined as a separate term in the excerpt; the concept is fully covered by the first pair and steps.",
+   "Refined the misconception to be more direct about prior knowledge being incomplete, aligning with the lecture's emphasis on this specific discovery."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c3-0",
+  "name": "Source of Plant Mass",
+  "status": "fixed",
+  "changes": [
+   "Changed type to 'definition' to match the lecture's focus on correcting a specific misconception about mass source."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c3-1",
+  "name": "Source of Released Oxygen",
+  "status": "fixed",
+  "changes": [
+   "Added 'steps' to define the misconception sequence as per excerpt structure.",
+   "Replaced a generic misconception about mass/air with Van Helmont's specific point mentioned in the text.",
+   "Ensured all facts align strictly with the provided excerpt and slide text."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c3-2",
+  "name": "Plant Respiration",
+  "status": "fixed",
+  "changes": [
+   "Fixed `summary` length to under 14 words.",
+   "Populated `steps` with 4 ordered facts from the excerpt to replace empty list.",
+   "Removed unnecessary `pairs` and `groups` as they were redundant for a definition focused on steps.",
+   "Corrected typo in `quotes` (none found, but ensured exact match).",
+   "Ensured all text adheres to word limits."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c3-3",
+  "name": "Van Helmont's Experiment",
+  "status": "fixed",
+  "changes": [
+   "Fixed `key_fact` to match the excerpt's emphasis on 'air' rather than just 'carbon dioxide', aligning with the slide text.",
+   "Refined `misconceptions` `right` statement to be more precise about what the experiment proved based on the lecture's wording.",
+   "Ensured all steps and facts strictly adhere to the provided excerpt."
+  ],
+  "flags": []
+ }
+]

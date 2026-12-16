@@ -1,0 +1,2351 @@
+{
+ "version": 1,
+ "lecture": {
+  "id": "space",
+  "title": "Gravity and the solar system",
+  "duration": 204.9,
+  "video": "video.mp4",
+  "attribution": "Original sample lecture made for Lecture Quest"
+ },
+ "concepts": [
+  {
+   "id": "c0-0",
+   "name": "Planetary Classification",
+   "type": "classification",
+   "summary": "The solar system planets are sorted into three groups based on composition.",
+   "evidence": [
+    {
+     "t0": 26.48,
+     "t1": 35.44,
+     "quote": "Mercury, Venus, Earth, and Mars are rocky planets, with solid surfaces.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 32.44,
+     "t1": 40.92,
+     "quote": "Jupiter and Saturn are gas giants, made mostly of hydrogen and helium.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 37.92,
+     "t1": 55.08,
+     "quote": "Uranus and Neptune are ice giants, with a lot of water, ammonia, and methane ice.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c0-1",
+   "name": "Gravity Mechanics",
+   "type": "system",
+   "summary": "Gravity strength changes based on mass and distance between objects.",
+   "evidence": [
+    {
+     "t0": 51.6,
+     "t1": 74.6,
+     "quote": "More mass: stronger pull",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 51.6,
+     "t1": 74.6,
+     "quote": "More distance: weaker pull",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c0-2",
+   "name": "Orbital Speed and Year Length",
+   "type": "sequence",
+   "summary": "A planet's distance from the Sun determines its orbital speed and year length.",
+   "evidence": [
+    {
+     "t0": 71.31,
+     "t1": 77.31,
+     "quote": "closer to the Sun move faster",
+     "source": "speech",
+     "score": 0.833
+    },
+    {
+     "t0": 51.6,
+     "t1": 74.6,
+     "quote": "Further from the Sun: longer year",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c0-3",
+   "name": "Classify the Planets",
+   "type": "definition",
+   "summary": "Sort planets into three groups based on their composition.",
+   "evidence": [
+    {
+     "t0": 26.48,
+     "t1": 35.44,
+     "quote": "Mercury, Venus, Earth, and Mars are rocky planets, with solid surfaces.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 32.44,
+     "t1": 40.92,
+     "quote": "Jupiter and Saturn are gas giants, made mostly of hydrogen and helium.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 37.92,
+     "t1": 55.08,
+     "quote": "Uranus and Neptune are ice giants, with a lot of water, ammonia, and methane ice.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c1-0",
+   "name": "Gravity Rules",
+   "type": "system",
+   "summary": "How mass and distance affect gravitational pull and orbital speed.",
+   "evidence": [
+    {
+     "t0": 55.8,
+     "t1": 62.96,
+     "quote": "The more mass an object has, the stronger its pull.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 66.72,
+     "t1": 74.24,
+     "quote": "The further apart two objects are, the weaker the pull.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 71.24,
+     "t1": 78.16,
+     "quote": "Planets closer to the Sun move faster in their orbits.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 75.16,
+     "t1": 81.55,
+     "quote": "Planets further away move more slowly and travel further,",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c1-1",
+   "name": "Space Key Terms",
+   "type": "definition",
+   "summary": "Definitions for orbit, mass, weight, and moon.",
+   "evidence": [
+    {
+     "t0": 98.24,
+     "t1": 105.16,
+     "quote": "An orbit is the curved path of one body around another.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 102.16,
+     "t1": 108.28,
+     "quote": "This is how much matter an object has.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 105.18,
+     "t1": 111.18,
+     "quote": "Weight is the pull of gravity on that mass.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 108.08,
+     "t1": 122.15,
+     "quote": "A moon is a natural satellite of a planet.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c1-2",
+   "name": "Solar System Scale",
+   "type": "sequence",
+   "summary": "Comparing year lengths from Mercury to Neptune.",
+   "evidence": [
+    {
+     "t0": 80.44,
+     "t1": 86.68,
+     "quote": "A year on Mercury lasts 88 days.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 83.68,
+     "t1": 99.52,
+     "quote": "A year on Neptune lasts about 165 Earth years.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c2-0",
+   "name": "Milestones in Space Exploration",
+   "type": "sequence",
+   "summary": "Key events in space history from 1957 to 2021.",
+   "evidence": [
+    {
+     "t0": 121.99,
+     "t1": 130.95,
+     "quote": "In 1957, Sputnik 1 became the first satellite to orbit the Earth.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 127.95,
+     "t1": 136.35,
+     "quote": "In 1961, Yuri Gagarin became the first person in space.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 133.35,
+     "t1": 141.75,
+     "quote": "In 1969, Apollo 11 landed the first people on the moon.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c2-1",
+   "name": "Space Exploration Timeline",
+   "type": "definition",
+   "summary": "Chronological milestones and common physics misconceptions.",
+   "evidence": [
+    {
+     "t0": 160.0,
+     "t1": 168.32,
+     "quote": "Astronauts on the space station float, but not because there is no gravity there.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 165.32,
+     "t1": 172.64,
+     "quote": "Gravity at that height is still about nine-tenths as strong as on the ground.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 169.64,
+     "t1": 177.84,
+     "quote": "They float because they are falling around the Earth, together with the station.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 174.44,
+     "t1": 181.27,
+     "quote": "station. Another mistake is that summer happens when the Earth is closest to the",
+     "source": "speech",
+     "score": 0.929
+    },
+    {
+     "t0": 178.54,
+     "t1": 184.68,
+     "quote": "seasons come from the tilt of Earth's axis.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 181.68,
+     "t1": 188.74,
+     "quote": "In fact the Earth is closest to the Sun in early January.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c2-2",
+   "name": "Seasons and Earth's Orbit",
+   "type": "comparison",
+   "summary": "Contrasting distance from Sun with axial tilt.",
+   "evidence": [
+    {
+     "t0": 178.54,
+     "t1": 184.68,
+     "quote": "seasons come from the tilt of Earth's axis.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 181.68,
+     "t1": 188.74,
+     "quote": "In fact the Earth is closest to the Sun in early January.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c2-3",
+   "name": "Mass vs. Weight on the Moon",
+   "type": "system",
+   "summary": "How gravity affects weight but not mass.",
+   "evidence": [
+    {
+     "t0": 186.06,
+     "t1": 194.24,
+     "quote": "on the moon your weight drops to about one-sixth, but your mass stays the same.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 178.54,
+     "t1": 184.68,
+     "quote": "seasons come from the tilt of Earth's axis.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "id": "L1",
+   "concept_id": "c0-0",
+   "title": "Planetary Classification",
+   "brief": "Route each item through the right gate.",
+   "data": {
+    "mechanic": "sort",
+    "bins": [
+     "Rocky planets",
+     "Gas giants",
+     "Ice giants"
+    ],
+    "items": [
+     {
+      "text": "Mercury",
+      "group": "Rocky planets"
+     },
+     {
+      "text": "Venus",
+      "group": "Rocky planets"
+     },
+     {
+      "text": "Earth",
+      "group": "Rocky planets"
+     },
+     {
+      "text": "Mars",
+      "group": "Rocky planets"
+     },
+     {
+      "text": "Jupiter",
+      "group": "Gas giants"
+     },
+     {
+      "text": "Saturn",
+      "group": "Gas giants"
+     },
+     {
+      "text": "Uranus",
+      "group": "Ice giants"
+     },
+     {
+      "text": "Neptune",
+      "group": "Ice giants"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 26.48,
+     "t1": 35.44,
+     "quote": "Mercury, Venus, Earth, and Mars are rocky planets, with solid surfaces.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 32.44,
+     "t1": 40.92,
+     "quote": "Jupiter and Saturn are gas giants, made mostly of hydrogen and helium.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 37.92,
+     "t1": 55.08,
+     "quote": "Uranus and Neptune are ice giants, with a lot of water, ammonia, and methane ice.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L2",
+   "concept_id": "c0-1",
+   "title": "Gravity Mechanics",
+   "brief": "Wire each cause to its effect, and say whether it pushes it up or down.",
+   "data": {
+    "mechanic": "causal",
+    "links": [
+     {
+      "cause": "More mass",
+      "effect": "stronger pull",
+      "direction": "increases"
+     },
+     {
+      "cause": "More distance",
+      "effect": "weaker pull",
+      "direction": "decreases"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 51.6,
+     "t1": 74.6,
+     "quote": "More mass: stronger pull",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 51.6,
+     "t1": 74.6,
+     "quote": "More distance: weaker pull",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L3",
+   "concept_id": "c0-2",
+   "title": "Orbital Speed and Year Length",
+   "brief": "Build the bridge: lay the steps in the order they happen.",
+   "data": {
+    "mechanic": "sequence",
+    "steps": [
+     "Start with Mercury, closest to the Sun.",
+     "Note it has a very fast orbital speed.",
+     "Move to Earth, which is farther out.",
+     "See its orbital speed is slower than Mercury's.",
+     "Go to Mars, even farther from the Sun.",
+     "Observe its year is longer than Earth's.",
+     "End with Neptune, farthest away."
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 71.31,
+     "t1": 77.31,
+     "quote": "closer to the Sun move faster",
+     "source": "speech",
+     "score": 0.833
+    },
+    {
+     "t0": 51.6,
+     "t1": 74.6,
+     "quote": "Further from the Sun: longer year",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L4",
+   "concept_id": "c1-0",
+   "title": "Gravity Rules",
+   "brief": "Wire each cause to its effect, and say whether it pushes it up or down.",
+   "data": {
+    "mechanic": "causal",
+    "links": [
+     {
+      "cause": "More mass",
+      "effect": "stronger pull",
+      "direction": "increases"
+     },
+     {
+      "cause": "More distance",
+      "effect": "weaker pull",
+      "direction": "decreases"
+     },
+     {
+      "cause": "Closer to Sun",
+      "effect": "orbit speed",
+      "direction": "increases"
+     },
+     {
+      "cause": "Further from Sun",
+      "effect": "year length",
+      "direction": "increases"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 55.8,
+     "t1": 62.96,
+     "quote": "The more mass an object has, the stronger its pull.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 66.72,
+     "t1": 74.24,
+     "quote": "The further apart two objects are, the weaker the pull.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 71.24,
+     "t1": 78.16,
+     "quote": "Planets closer to the Sun move faster in their orbits.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 75.16,
+     "t1": 81.55,
+     "quote": "Planets further away move more slowly and travel further,",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L5",
+   "concept_id": "c1-1",
+   "title": "Space Key Terms",
+   "brief": "Each door opens for the meaning of its term.",
+   "data": {
+    "mechanic": "match",
+    "pairs": [
+     {
+      "term": "Orbit",
+      "meaning": "the curved path of one body around another"
+     },
+     {
+      "term": "Mass",
+      "meaning": "how much matter an object has"
+     },
+     {
+      "term": "Weight",
+      "meaning": "the pull of gravity on that mass"
+     },
+     {
+      "term": "Moon",
+      "meaning": "a natural satellite of a planet"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 98.24,
+     "t1": 105.16,
+     "quote": "An orbit is the curved path of one body around another.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 102.16,
+     "t1": 108.28,
+     "quote": "This is how much matter an object has.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 105.18,
+     "t1": 111.18,
+     "quote": "Weight is the pull of gravity on that mass.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 108.08,
+     "t1": 122.15,
+     "quote": "A moon is a natural satellite of a planet.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L6",
+   "concept_id": "c1-2",
+   "title": "Solar System Scale",
+   "brief": "Build the bridge: lay the steps in the order they happen.",
+   "data": {
+    "mechanic": "sequence",
+    "steps": [
+     "Mercury: 88 days",
+     "Closer planets move faster",
+     "Further planets move slower",
+     "Neptune: 165 Earth years"
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 80.44,
+     "t1": 86.68,
+     "quote": "A year on Mercury lasts 88 days.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 83.68,
+     "t1": 99.52,
+     "quote": "A year on Neptune lasts about 165 Earth years.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L7",
+   "concept_id": "c2-0",
+   "title": "Milestones in Space Exploration",
+   "brief": "Build the bridge: lay the steps in the order they happen.",
+   "data": {
+    "mechanic": "sequence",
+    "steps": [
+     "1957: Sputnik 1 becomes first satellite",
+     "1961: Yuri Gagarin is first person in space",
+     "1969: Apollo 11 lands first people on moon",
+     "1990: Hubble Space Telescope is launched",
+     "2021: James Webb Space Telescope is launched"
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 121.99,
+     "t1": 130.95,
+     "quote": "In 1957, Sputnik 1 became the first satellite to orbit the Earth.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 127.95,
+     "t1": 136.35,
+     "quote": "In 1961, Yuri Gagarin became the first person in space.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 133.35,
+     "t1": 141.75,
+     "quote": "In 1969, Apollo 11 landed the first people on the moon.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L8",
+   "concept_id": "c2-3",
+   "title": "Mass vs. Weight on the Moon",
+   "brief": "Wire each cause to its effect, and say whether it pushes it up or down.",
+   "data": {
+    "mechanic": "causal",
+    "links": [
+     {
+      "cause": "Lower gravity on the Moon",
+      "effect": "Weight decreases to one-sixth",
+      "direction": "decreases"
+     },
+     {
+      "cause": "Change in location (Moon)",
+      "effect": "Mass remains constant",
+      "direction": "increases"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 186.06,
+     "t1": 194.24,
+     "quote": "on the moon your weight drops to about one-sixth, but your mass stays the same.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 178.54,
+     "t1": 184.68,
+     "quote": "seasons come from the tilt of Earth's axis.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "probes": [
+  {
+   "id": "P1",
+   "concept_id": "c0-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Mass and weight are the same thing.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "All planets are made of rock and have solid surfaces.",
+     "correct": false,
+     "why": "The lecture states that only Mercury, Venus, Earth, and Mars are rocky."
+    },
+    {
+     "text": "Jupiter and Saturn are gas giants, while Uranus and Neptune are ice giants.",
+     "correct": true,
+     "why": "The lecture states that only Mercury, Venus, Earth, and Mars are rocky."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 26.48,
+     "t1": 35.44,
+     "quote": "Mercury, Venus, Earth, and Mars are rocky planets, with solid surfaces.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 32.44,
+     "t1": 40.92,
+     "quote": "Jupiter and Saturn are gas giants, made mostly of hydrogen and helium.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 37.92,
+     "t1": 55.08,
+     "quote": "Uranus and Neptune are ice giants, with a lot of water, ammonia, and methane ice.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P2",
+   "concept_id": "c0-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Ice giants contain mostly water and rock like terrestrial planets.",
+     "correct": false,
+     "why": "The lecture specifies the composition of Uranus and Neptune as containing these ices."
+    },
+    {
+     "text": "Summer happens because Earth is closest to the Sun.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Ice giants contain a lot of water, ammonia, and methane ice.",
+     "correct": true,
+     "why": "The lecture specifies the composition of Uranus and Neptune as containing these ices."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 26.48,
+     "t1": 35.44,
+     "quote": "Mercury, Venus, Earth, and Mars are rocky planets, with solid surfaces.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 32.44,
+     "t1": 40.92,
+     "quote": "Jupiter and Saturn are gas giants, made mostly of hydrogen and helium.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 37.92,
+     "t1": 55.08,
+     "quote": "Uranus and Neptune are ice giants, with a lot of water, ammonia, and methane ice.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P3",
+   "concept_id": "c0-1",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Gravity gets stronger the farther apart two objects are.",
+     "correct": false,
+     "why": "The slide text explicitly states 'More distance: weaker pull'."
+    },
+    {
+     "text": "Sputnik 1 was the first person in space.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Gravity gets weaker as the distance between objects increases.",
+     "correct": true,
+     "why": "The slide text explicitly states 'More distance: weaker pull'."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 51.6,
+     "t1": 74.6,
+     "quote": "More mass: stronger pull",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 51.6,
+     "t1": 74.6,
+     "quote": "More distance: weaker pull",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P4",
+   "concept_id": "c0-2",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Gas giants are made of ice and water.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Planets further from the Sun orbit faster than those closer.",
+     "correct": false,
+     "why": "The lecture states 'Closer to the Sun: faster orbit'."
+    },
+    {
+     "text": "Planets closer to the Sun have faster orbits.",
+     "correct": true,
+     "why": "The lecture states 'Closer to the Sun: faster orbit'."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 71.31,
+     "t1": 77.31,
+     "quote": "closer to the Sun move faster",
+     "source": "speech",
+     "score": 0.833
+    },
+    {
+     "t0": 51.6,
+     "t1": 74.6,
+     "quote": "Further from the Sun: longer year",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P5",
+   "concept_id": "c0-3",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Gas giants are made of ice and water.",
+     "correct": false,
+     "why": "The excerpt states gas giants are hydrogen/helium while ice giants contain the ice."
+    },
+    {
+     "text": "Gas giants like Jupiter and Saturn are made mostly of hydrogen and helium.",
+     "correct": true,
+     "why": "The excerpt states gas giants are hydrogen/helium while ice giants contain the ice."
+    },
+    {
+     "text": "Planets further from the Sun orbit faster than those closer.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 26.48,
+     "t1": 35.44,
+     "quote": "Mercury, Venus, Earth, and Mars are rocky planets, with solid surfaces.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 32.44,
+     "t1": 40.92,
+     "quote": "Jupiter and Saturn are gas giants, made mostly of hydrogen and helium.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 37.92,
+     "t1": 55.08,
+     "quote": "Uranus and Neptune are ice giants, with a lot of water, ammonia, and methane ice.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P6",
+   "concept_id": "c1-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Heavy planets move faster than light ones.",
+     "correct": false,
+     "why": "The lecture states planets closer to the Sun move faster regardless of their mass."
+    },
+    {
+     "text": "Planets further from the Sun orbit faster than those closer.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Orbital speed depends on distance from the Sun, not the planet's own mass.",
+     "correct": true,
+     "why": "The lecture states planets closer to the Sun move faster regardless of their mass."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 55.8,
+     "t1": 62.96,
+     "quote": "The more mass an object has, the stronger its pull.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 66.72,
+     "t1": 74.24,
+     "quote": "The further apart two objects are, the weaker the pull.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 71.24,
+     "t1": 78.16,
+     "quote": "Planets closer to the Sun move faster in their orbits.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 75.16,
+     "t1": 81.55,
+     "quote": "Planets further away move more slowly and travel further,",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P7",
+   "concept_id": "c1-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Gas giants are made of ice and water.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "A year is the time to complete one full orbit around the Sun.",
+     "correct": true,
+     "why": "The text defines an orbit as the path around another body and links distance to year length."
+    },
+    {
+     "text": "A year is just how long it takes a planet to spin.",
+     "correct": false,
+     "why": "The text defines an orbit as the path around another body and links distance to year length."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 55.8,
+     "t1": 62.96,
+     "quote": "The more mass an object has, the stronger its pull.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 66.72,
+     "t1": 74.24,
+     "quote": "The further apart two objects are, the weaker the pull.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 71.24,
+     "t1": 78.16,
+     "quote": "Planets closer to the Sun move faster in their orbits.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 75.16,
+     "t1": 81.55,
+     "quote": "Planets further away move more slowly and travel further,",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P8",
+   "concept_id": "c1-1",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Mass and weight are the same thing.",
+     "correct": false,
+     "why": "The lecture distinguishes them: 'This is how much matter' vs 'pull of gravity'."
+    },
+    {
+     "text": "Mass is matter; weight is gravity acting on that mass.",
+     "correct": true,
+     "why": "The lecture distinguishes them: 'This is how much matter' vs 'pull of gravity'."
+    },
+    {
+     "text": "Sputnik 1 was the first person in space.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 98.24,
+     "t1": 105.16,
+     "quote": "An orbit is the curved path of one body around another.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 102.16,
+     "t1": 108.28,
+     "quote": "This is how much matter an object has.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 105.18,
+     "t1": 111.18,
+     "quote": "Weight is the pull of gravity on that mass.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 108.08,
+     "t1": 122.15,
+     "quote": "A moon is a natural satellite of a planet.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P9",
+   "concept_id": "c1-2",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "All planets have a year of about 365 days.",
+     "correct": false,
+     "why": "The text contrasts Mercury's 88 days with Neptune's 165 years."
+    },
+    {
+     "text": "Heavy planets move faster than light ones.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Year length varies greatly based on distance from the Sun.",
+     "correct": true,
+     "why": "The text contrasts Mercury's 88 days with Neptune's 165 years."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 80.44,
+     "t1": 86.68,
+     "quote": "A year on Mercury lasts 88 days.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 83.68,
+     "t1": 99.52,
+     "quote": "A year on Neptune lasts about 165 Earth years.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P10",
+   "concept_id": "c2-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Yuri Gagarin was the first person in space in 1961.",
+     "correct": true,
+     "why": "Sputnik 1 was a satellite launched in 1957, before any human flight."
+    },
+    {
+     "text": "Sputnik 1 was the first person in space.",
+     "correct": false,
+     "why": "Sputnik 1 was a satellite launched in 1957, before any human flight."
+    },
+    {
+     "text": "Mass and weight are the same thing.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 121.99,
+     "t1": 130.95,
+     "quote": "In 1957, Sputnik 1 became the first satellite to orbit the Earth.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 127.95,
+     "t1": 136.35,
+     "quote": "In 1961, Yuri Gagarin became the first person in space.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 133.35,
+     "t1": 141.75,
+     "quote": "In 1969, Apollo 11 landed the first people on the moon.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P11",
+   "concept_id": "c2-1",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Heavy planets move faster than light ones.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Gravity at that height is still about nine-tenths as strong.",
+     "correct": true,
+     "why": "They float because they are falling around the Earth together with the station."
+    },
+    {
+     "text": "Astronauts float because there is no gravity.",
+     "correct": false,
+     "why": "They float because they are falling around the Earth together with the station."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 160.0,
+     "t1": 168.32,
+     "quote": "Astronauts on the space station float, but not because there is no gravity there.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 165.32,
+     "t1": 172.64,
+     "quote": "Gravity at that height is still about nine-tenths as strong as on the ground.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 169.64,
+     "t1": 177.84,
+     "quote": "They float because they are falling around the Earth, together with the station.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 174.44,
+     "t1": 181.27,
+     "quote": "station. Another mistake is that summer happens when the Earth is closest to the",
+     "source": "speech",
+     "score": 0.929
+    },
+    {
+     "t0": 178.54,
+     "t1": 184.68,
+     "quote": "seasons come from the tilt of Earth's axis.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 181.68,
+     "t1": 188.74,
+     "quote": "In fact the Earth is closest to the Sun in early January.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P12",
+   "concept_id": "c2-1",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Summer happens when Earth is closest to the Sun.",
+     "correct": false,
+     "why": "Earth is actually closest to the Sun in early January."
+    },
+    {
+     "text": "Summer happens when Earth is closest to the Sun.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Seasons come from the tilt of Earth's axis.",
+     "correct": true,
+     "why": "Earth is actually closest to the Sun in early January."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 160.0,
+     "t1": 168.32,
+     "quote": "Astronauts on the space station float, but not because there is no gravity there.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 165.32,
+     "t1": 172.64,
+     "quote": "Gravity at that height is still about nine-tenths as strong as on the ground.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 169.64,
+     "t1": 177.84,
+     "quote": "They float because they are falling around the Earth, together with the station.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 174.44,
+     "t1": 181.27,
+     "quote": "station. Another mistake is that summer happens when the Earth is closest to the",
+     "source": "speech",
+     "score": 0.929
+    },
+    {
+     "t0": 178.54,
+     "t1": 184.68,
+     "quote": "seasons come from the tilt of Earth's axis.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 181.68,
+     "t1": 188.74,
+     "quote": "In fact the Earth is closest to the Sun in early January.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P13",
+   "concept_id": "c2-2",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Seasons come from the tilt of Earth's axis, not distance.",
+     "correct": true,
+     "why": "Earth is actually closest to the Sun in early January, during Northern Hemisphere winter."
+    },
+    {
+     "text": "Summer happens because Earth is closest to the Sun.",
+     "correct": false,
+     "why": "Earth is actually closest to the Sun in early January, during Northern Hemisphere winter."
+    },
+    {
+     "text": "Heavy planets move faster than light ones.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 178.54,
+     "t1": 184.68,
+     "quote": "seasons come from the tilt of Earth's axis.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 181.68,
+     "t1": 188.74,
+     "quote": "In fact the Earth is closest to the Sun in early January.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P14",
+   "concept_id": "c2-3",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "All planets have a year of about 365 days.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Your mass stays the same regardless of location.",
+     "correct": true,
+     "why": "Only weight changes because gravity is weaker; mass is the amount of matter."
+    },
+    {
+     "text": "Your mass changes when you go to the Moon.",
+     "correct": false,
+     "why": "Only weight changes because gravity is weaker; mass is the amount of matter."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 186.06,
+     "t1": 194.24,
+     "quote": "on the moon your weight drops to about one-sixth, but your mass stays the same.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 178.54,
+     "t1": 184.68,
+     "quote": "seasons come from the tilt of Earth's axis.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P15",
+   "concept_id": "c2-3",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Summer happens because Earth is closest to the Sun.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Seasons come from the tilt of Earth's axis.",
+     "correct": true,
+     "why": "Earth is actually closest to the Sun in early January, not summer."
+    },
+    {
+     "text": "Summer happens when Earth is closest to the Sun.",
+     "correct": false,
+     "why": "Earth is actually closest to the Sun in early January, not summer."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 186.06,
+     "t1": 194.24,
+     "quote": "on the moon your weight drops to about one-sixth, but your mass stays the same.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 178.54,
+     "t1": 184.68,
+     "quote": "seasons come from the tilt of Earth's axis.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "companion": [
+  {
+   "id": "B9",
+   "concept_id": "c1-0",
+   "line": "Heavy planets move faster than light ones.",
+   "is_true": false,
+   "explanation": "The lecture states planets closer to the Sun move faster regardless of their mass. Orbital speed depends on distance from the Sun, not the planet's own mass.",
+   "evidence": [
+    {
+     "t0": 55.8,
+     "t1": 62.96,
+     "quote": "The more mass an object has, the stronger its pull.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 66.72,
+     "t1": 74.24,
+     "quote": "The further apart two objects are, the weaker the pull.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 71.24,
+     "t1": 78.16,
+     "quote": "Planets closer to the Sun move faster in their orbits.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 75.16,
+     "t1": 81.55,
+     "quote": "Planets further away move more slowly and travel further,",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B10",
+   "concept_id": "c1-0",
+   "line": "The more mass an object has, the stronger its pull.",
+   "is_true": true,
+   "explanation": "How mass and distance affect gravitational pull and orbital speed.",
+   "evidence": [
+    {
+     "t0": 55.8,
+     "t1": 62.96,
+     "quote": "The more mass an object has, the stronger its pull.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 66.72,
+     "t1": 74.24,
+     "quote": "The further apart two objects are, the weaker the pull.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 71.24,
+     "t1": 78.16,
+     "quote": "Planets closer to the Sun move faster in their orbits.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 75.16,
+     "t1": 81.55,
+     "quote": "Planets further away move more slowly and travel further,",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B7",
+   "concept_id": "c0-3",
+   "line": "Gas giants are made of ice and water.",
+   "is_true": false,
+   "explanation": "The excerpt states gas giants are hydrogen/helium while ice giants contain the ice. Gas giants like Jupiter and Saturn are made mostly of hydrogen and helium.",
+   "evidence": [
+    {
+     "t0": 26.48,
+     "t1": 35.44,
+     "quote": "Mercury, Venus, Earth, and Mars are rocky planets, with solid surfaces.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 32.44,
+     "t1": 40.92,
+     "quote": "Jupiter and Saturn are gas giants, made mostly of hydrogen and helium.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 37.92,
+     "t1": 55.08,
+     "quote": "Uranus and Neptune are ice giants, with a lot of water, ammonia, and methane ice.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B3",
+   "concept_id": "c0-1",
+   "line": "Gravity gets stronger the farther apart two objects are.",
+   "is_true": false,
+   "explanation": "The slide text explicitly states 'More distance: weaker pull'. Gravity gets weaker as the distance between objects increases.",
+   "evidence": [
+    {
+     "t0": 51.6,
+     "t1": 74.6,
+     "quote": "More mass: stronger pull",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 51.6,
+     "t1": 74.6,
+     "quote": "More distance: weaker pull",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B4",
+   "concept_id": "c0-1",
+   "line": "More mass results in a stronger pull, while more distance results in a weaker pull.",
+   "is_true": true,
+   "explanation": "Gravity strength changes based on mass and distance between objects.",
+   "evidence": [
+    {
+     "t0": 51.6,
+     "t1": 74.6,
+     "quote": "More mass: stronger pull",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 51.6,
+     "t1": 74.6,
+     "quote": "More distance: weaker pull",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B21",
+   "concept_id": "c2-3",
+   "line": "Your mass changes when you go to the Moon.",
+   "is_true": false,
+   "explanation": "Only weight changes because gravity is weaker; mass is the amount of matter. Your mass stays the same regardless of location.",
+   "evidence": [
+    {
+     "t0": 186.06,
+     "t1": 194.24,
+     "quote": "on the moon your weight drops to about one-sixth, but your mass stays the same.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 178.54,
+     "t1": 184.68,
+     "quote": "seasons come from the tilt of Earth's axis.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B6",
+   "concept_id": "c0-2",
+   "line": "Closer to the Sun means a faster orbit, while further away means a longer year.",
+   "is_true": true,
+   "explanation": "A planet's distance from the Sun determines its orbital speed and year length.",
+   "evidence": [
+    {
+     "t0": 71.31,
+     "t1": 77.31,
+     "quote": "closer to the Sun move faster",
+     "source": "speech",
+     "score": 0.833
+    },
+    {
+     "t0": 51.6,
+     "t1": 74.6,
+     "quote": "Further from the Sun: longer year",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B22",
+   "concept_id": "c2-3",
+   "line": "On the moon your weight drops to about one-sixth, but your mass stays the same.",
+   "is_true": true,
+   "explanation": "How gravity affects weight but not mass.",
+   "evidence": [
+    {
+     "t0": 186.06,
+     "t1": 194.24,
+     "quote": "on the moon your weight drops to about one-sixth, but your mass stays the same.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 178.54,
+     "t1": 184.68,
+     "quote": "seasons come from the tilt of Earth's axis.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "concept_id": "c0-0",
+   "line": "All planets are made of rock and have solid surfaces.",
+   "is_true": false,
+   "explanation": "The lecture states that only Mercury, Venus, Earth, and Mars are rocky. Jupiter and Saturn are gas giants, while Uranus and Neptune are ice giants.",
+   "evidence": [
+    {
+     "t0": 26.48,
+     "t1": 35.44,
+     "quote": "Mercury, Venus, Earth, and Mars are rocky planets, with solid surfaces.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 32.44,
+     "t1": 40.92,
+     "quote": "Jupiter and Saturn are gas giants, made mostly of hydrogen and helium.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 37.92,
+     "t1": 55.08,
+     "quote": "Uranus and Neptune are ice giants, with a lot of water, ammonia, and methane ice.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B13",
+   "concept_id": "c1-2",
+   "line": "All planets have a year of about 365 days.",
+   "is_true": false,
+   "explanation": "The text contrasts Mercury's 88 days with Neptune's 165 years. Year length varies greatly based on distance from the Sun.",
+   "evidence": [
+    {
+     "t0": 80.44,
+     "t1": 86.68,
+     "quote": "A year on Mercury lasts 88 days.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 83.68,
+     "t1": 99.52,
+     "quote": "A year on Neptune lasts about 165 Earth years.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B8",
+   "concept_id": "c0-3",
+   "line": "Planets fall into rocky, gas giant, and ice giant categories.",
+   "is_true": true,
+   "explanation": "Sort planets into three groups based on their composition.",
+   "evidence": [
+    {
+     "t0": 26.48,
+     "t1": 35.44,
+     "quote": "Mercury, Venus, Earth, and Mars are rocky planets, with solid surfaces.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 32.44,
+     "t1": 40.92,
+     "quote": "Jupiter and Saturn are gas giants, made mostly of hydrogen and helium.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 37.92,
+     "t1": 55.08,
+     "quote": "Uranus and Neptune are ice giants, with a lot of water, ammonia, and methane ice.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B5",
+   "concept_id": "c0-2",
+   "line": "Planets further from the Sun orbit faster than those closer.",
+   "is_true": false,
+   "explanation": "The lecture states 'Closer to the Sun: faster orbit'. Planets closer to the Sun have faster orbits.",
+   "evidence": [
+    {
+     "t0": 71.31,
+     "t1": 77.31,
+     "quote": "closer to the Sun move faster",
+     "source": "speech",
+     "score": 0.833
+    },
+    {
+     "t0": 51.6,
+     "t1": 74.6,
+     "quote": "Further from the Sun: longer year",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B17",
+   "concept_id": "c2-1",
+   "line": "Astronauts float because there is no gravity.",
+   "is_true": false,
+   "explanation": "They float because they are falling around the Earth together with the station. Gravity at that height is still about nine-tenths as strong.",
+   "evidence": [
+    {
+     "t0": 160.0,
+     "t1": 168.32,
+     "quote": "Astronauts on the space station float, but not because there is no gravity there.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 165.32,
+     "t1": 172.64,
+     "quote": "Gravity at that height is still about nine-tenths as strong as on the ground.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 169.64,
+     "t1": 177.84,
+     "quote": "They float because they are falling around the Earth, together with the station.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 174.44,
+     "t1": 181.27,
+     "quote": "station. Another mistake is that summer happens when the Earth is closest to the",
+     "source": "speech",
+     "score": 0.929
+    },
+    {
+     "t0": 178.54,
+     "t1": 184.68,
+     "quote": "seasons come from the tilt of Earth's axis.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 181.68,
+     "t1": 188.74,
+     "quote": "In fact the Earth is closest to the Sun in early January.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B14",
+   "concept_id": "c1-2",
+   "line": "A year on Mercury lasts 88 days.",
+   "is_true": true,
+   "explanation": "Comparing year lengths from Mercury to Neptune.",
+   "evidence": [
+    {
+     "t0": 80.44,
+     "t1": 86.68,
+     "quote": "A year on Mercury lasts 88 days.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 83.68,
+     "t1": 99.52,
+     "quote": "A year on Neptune lasts about 165 Earth years.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "concept_id": "c0-0",
+   "line": "Mercury, Venus, Earth, and Mars are rocky planets with solid surfaces.",
+   "is_true": true,
+   "explanation": "The solar system planets are sorted into three groups based on composition.",
+   "evidence": [
+    {
+     "t0": 26.48,
+     "t1": 35.44,
+     "quote": "Mercury, Venus, Earth, and Mars are rocky planets, with solid surfaces.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 32.44,
+     "t1": 40.92,
+     "quote": "Jupiter and Saturn are gas giants, made mostly of hydrogen and helium.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 37.92,
+     "t1": 55.08,
+     "quote": "Uranus and Neptune are ice giants, with a lot of water, ammonia, and methane ice.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B15",
+   "concept_id": "c2-0",
+   "line": "Sputnik 1 was the first person in space.",
+   "is_true": false,
+   "explanation": "Sputnik 1 was a satellite launched in 1957, before any human flight. Yuri Gagarin was the first person in space in 1961.",
+   "evidence": [
+    {
+     "t0": 121.99,
+     "t1": 130.95,
+     "quote": "In 1957, Sputnik 1 became the first satellite to orbit the Earth.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 127.95,
+     "t1": 136.35,
+     "quote": "In 1961, Yuri Gagarin became the first person in space.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 133.35,
+     "t1": 141.75,
+     "quote": "In 1969, Apollo 11 landed the first people on the moon.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B16",
+   "concept_id": "c2-0",
+   "line": "Apollo 11 landed the first people on the moon in 1969.",
+   "is_true": true,
+   "explanation": "Key events in space history from 1957 to 2021.",
+   "evidence": [
+    {
+     "t0": 121.99,
+     "t1": 130.95,
+     "quote": "In 1957, Sputnik 1 became the first satellite to orbit the Earth.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 127.95,
+     "t1": 136.35,
+     "quote": "In 1961, Yuri Gagarin became the first person in space.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 133.35,
+     "t1": 141.75,
+     "quote": "In 1969, Apollo 11 landed the first people on the moon.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B12",
+   "concept_id": "c1-1",
+   "line": "Weight is the pull of gravity on that mass.",
+   "is_true": true,
+   "explanation": "Definitions for orbit, mass, weight, and moon.",
+   "evidence": [
+    {
+     "t0": 98.24,
+     "t1": 105.16,
+     "quote": "An orbit is the curved path of one body around another.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 102.16,
+     "t1": 108.28,
+     "quote": "This is how much matter an object has.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 105.18,
+     "t1": 111.18,
+     "quote": "Weight is the pull of gravity on that mass.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 108.08,
+     "t1": 122.15,
+     "quote": "A moon is a natural satellite of a planet.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B20",
+   "concept_id": "c2-2",
+   "line": "Summer happens when the Earth is closest to the Sun in early January, not due to distance.",
+   "is_true": true,
+   "explanation": "Contrasting distance from Sun with axial tilt.",
+   "evidence": [
+    {
+     "t0": 178.54,
+     "t1": 184.68,
+     "quote": "seasons come from the tilt of Earth's axis.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 181.68,
+     "t1": 188.74,
+     "quote": "In fact the Earth is closest to the Sun in early January.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B11",
+   "concept_id": "c1-1",
+   "line": "Mass and weight are the same thing.",
+   "is_true": false,
+   "explanation": "The lecture distinguishes them: 'This is how much matter' vs 'pull of gravity'. Mass is matter; weight is gravity acting on that mass.",
+   "evidence": [
+    {
+     "t0": 98.24,
+     "t1": 105.16,
+     "quote": "An orbit is the curved path of one body around another.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 102.16,
+     "t1": 108.28,
+     "quote": "This is how much matter an object has.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 105.18,
+     "t1": 111.18,
+     "quote": "Weight is the pull of gravity on that mass.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 108.08,
+     "t1": 122.15,
+     "quote": "A moon is a natural satellite of a planet.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B19",
+   "concept_id": "c2-2",
+   "line": "Summer happens because Earth is closest to the Sun.",
+   "is_true": false,
+   "explanation": "Earth is actually closest to the Sun in early January, during Northern Hemisphere winter. Seasons come from the tilt of Earth's axis, not distance.",
+   "evidence": [
+    {
+     "t0": 178.54,
+     "t1": 184.68,
+     "quote": "seasons come from the tilt of Earth's axis.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 181.68,
+     "t1": 188.74,
+     "quote": "In fact the Earth is closest to the Sun in early January.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B18",
+   "concept_id": "c2-1",
+   "line": "Gravity at orbital height is still about nine-tenths as strong as on the ground.",
+   "is_true": true,
+   "explanation": "Chronological milestones and common physics misconceptions.",
+   "evidence": [
+    {
+     "t0": 160.0,
+     "t1": 168.32,
+     "quote": "Astronauts on the space station float, but not because there is no gravity there.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 165.32,
+     "t1": 172.64,
+     "quote": "Gravity at that height is still about nine-tenths as strong as on the ground.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 169.64,
+     "t1": 177.84,
+     "quote": "They float because they are falling around the Earth, together with the station.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 174.44,
+     "t1": 181.27,
+     "quote": "station. Another mistake is that summer happens when the Earth is closest to the",
+     "source": "speech",
+     "score": 0.929
+    },
+    {
+     "t0": 178.54,
+     "t1": 184.68,
+     "quote": "seasons come from the tilt of Earth's axis.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 181.68,
+     "t1": 188.74,
+     "quote": "In fact the Earth is closest to the Sun in early January.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "boss": {
+  "name": "The Muddle",
+  "attacks": [
+   {
+    "id": "A1",
+    "concept_id": "c0-0",
+    "attack": "All planets are made of rock and have solid surfaces.",
+    "options": [
+     {
+      "text": "Planets further from the Sun orbit faster than those closer.",
+      "correct": false,
+      "why": "That is another misconception."
+     },
+     {
+      "text": "Jupiter and Saturn are gas giants, while Uranus and Neptune are ice giants.",
+      "correct": true,
+      "why": "The lecture states that only Mercury, Venus, Earth, and Mars are rocky."
+     },
+     {
+      "text": "Gravity at that height is still about nine-tenths as strong.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 26.48,
+      "t1": 35.44,
+      "quote": "Mercury, Venus, Earth, and Mars are rocky planets, with solid surfaces.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 32.44,
+      "t1": 40.92,
+      "quote": "Jupiter and Saturn are gas giants, made mostly of hydrogen and helium.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 37.92,
+      "t1": 55.08,
+      "quote": "Uranus and Neptune are ice giants, with a lot of water, ammonia, and methane ice.",
+      "source": "speech",
+      "score": 1.0
+     }
+    ]
+   },
+   {
+    "id": "A2",
+    "concept_id": "c0-1",
+    "attack": "Gravity gets stronger the farther apart two objects are.",
+    "options": [
+     {
+      "text": "Mass and weight are the same thing.",
+      "correct": false,
+      "why": "That is another misconception."
+     },
+     {
+      "text": "Gravity gets weaker as the distance between objects increases.",
+      "correct": true,
+      "why": "The slide text explicitly states 'More distance: weaker pull'."
+     },
+     {
+      "text": "Ice giants contain a lot of water, ammonia, and methane ice.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 51.6,
+      "t1": 74.6,
+      "quote": "More mass: stronger pull",
+      "source": "slide",
+      "score": 1.0
+     },
+     {
+      "t0": 51.6,
+      "t1": 74.6,
+      "quote": "More distance: weaker pull",
+      "source": "slide",
+      "score": 1.0
+     }
+    ]
+   },
+   {
+    "id": "A3",
+    "concept_id": "c0-2",
+    "attack": "Planets further from the Sun orbit faster than those closer.",
+    "options": [
+     {
+      "text": "Jupiter and Saturn are gas giants, while Uranus and Neptune are ice giants.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "Planets closer to the Sun have faster orbits.",
+      "correct": true,
+      "why": "The lecture states 'Closer to the Sun: faster orbit'."
+     },
+     {
+      "text": "Summer happens when Earth is closest to the Sun.",
+      "correct": false,
+      "why": "That is another misconception."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 71.31,
+      "t1": 77.31,
+      "quote": "closer to the Sun move faster",
+      "source": "speech",
+      "score": 0.833
+     },
+     {
+      "t0": 51.6,
+      "t1": 74.6,
+      "quote": "Further from the Sun: longer year",
+      "source": "slide",
+      "score": 1.0
+     }
+    ]
+   },
+   {
+    "id": "A4",
+    "concept_id": "c0-3",
+    "attack": "Gas giants are made of ice and water.",
+    "options": [
+     {
+      "text": "Astronauts float because there is no gravity.",
+      "correct": false,
+      "why": "That is another misconception."
+     },
+     {
+      "text": "Gas giants like Jupiter and Saturn are made mostly of hydrogen and helium.",
+      "correct": true,
+      "why": "The excerpt states gas giants are hydrogen/helium while ice giants contain the ice."
+     },
+     {
+      "text": "Gravity at that height is still about nine-tenths as strong.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 26.48,
+      "t1": 35.44,
+      "quote": "Mercury, Venus, Earth, and Mars are rocky planets, with solid surfaces.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 32.44,
+      "t1": 40.92,
+      "quote": "Jupiter and Saturn are gas giants, made mostly of hydrogen and helium.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 37.92,
+      "t1": 55.08,
+      "quote": "Uranus and Neptune are ice giants, with a lot of water, ammonia, and methane ice.",
+      "source": "speech",
+      "score": 1.0
+     }
+    ]
+   },
+   {
+    "id": "A5",
+    "concept_id": "c1-0",
+    "attack": "Heavy planets move faster than light ones.",
+    "options": [
+     {
+      "text": "Orbital speed depends on distance from the Sun, not the planet's own mass.",
+      "correct": true,
+      "why": "The lecture states planets closer to the Sun move faster regardless of their mass."
+     },
+     {
+      "text": "Gravity at that height is still about nine-tenths as strong.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "Ice giants contain mostly water and rock like terrestrial planets.",
+      "correct": false,
+      "why": "That is another misconception."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 55.8,
+      "t1": 62.96,
+      "quote": "The more mass an object has, the stronger its pull.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 66.72,
+      "t1": 74.24,
+      "quote": "The further apart two objects are, the weaker the pull.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 71.24,
+      "t1": 78.16,
+      "quote": "Planets closer to the Sun move faster in their orbits.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 75.16,
+      "t1": 81.55,
+      "quote": "Planets further away move more slowly and travel further,",
+      "source": "speech",
+      "score": 1.0
+     }
+    ]
+   },
+   {
+    "id": "A6",
+    "concept_id": "c1-1",
+    "attack": "Mass and weight are the same thing.",
+    "options": [
+     {
+      "text": "Ice giants contain a lot of water, ammonia, and methane ice.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "Mass is matter; weight is gravity acting on that mass.",
+      "correct": true,
+      "why": "The lecture distinguishes them: 'This is how much matter' vs 'pull of gravity'."
+     },
+     {
+      "text": "Astronauts float because there is no gravity.",
+      "correct": false,
+      "why": "That is another misconception."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 98.24,
+      "t1": 105.16,
+      "quote": "An orbit is the curved path of one body around another.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 102.16,
+      "t1": 108.28,
+      "quote": "This is how much matter an object has.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 105.18,
+      "t1": 111.18,
+      "quote": "Weight is the pull of gravity on that mass.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 108.08,
+      "t1": 122.15,
+      "quote": "A moon is a natural satellite of a planet.",
+      "source": "speech",
+      "score": 1.0
+     }
+    ]
+   }
+  ]
+ },
+ "report": {
+  "concepts_extracted": 12,
+  "concepts_kept": 11,
+  "evidence_matched": 37,
+  "evidence_total": 37,
+  "corrected_by": "qwen3.5:4b (local)",
+  "corrections": 9,
+  "removed": 1,
+  "stage_seconds": {
+   "ingest": 0.5,
+   "transcribe": 47.0,
+   "ocr": 38.1,
+   "extract": 142.2,
+   "correct": 158.3
+  }
+ }
+}

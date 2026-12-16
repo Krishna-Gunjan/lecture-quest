@@ -1,0 +1,131 @@
+[
+ {
+  "id": "c0-0",
+  "name": "Rock Types",
+  "status": "fixed",
+  "changes": [
+   "Updated key_fact to match the excerpt's phrasing exactly.",
+   "Verified all items against both excerpt and slide text."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c0-1",
+  "name": "Rock Formation Terms",
+  "status": "fixed",
+  "changes": [
+   "Updated 'wrong' misconception to be more plausible ('Magma is just hot lava') rather than a tautology.",
+   "Verified quotes match slide text exactly as per rule 4."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c0-2",
+  "name": "Igneous Formation Process",
+  "status": "fixed",
+  "changes": [
+   "Updated Step 1 to include 'Magma or lava' to align with Slide 3/6's distinction between magma (below) and lava (surface), ensuring the terminology matches the lecture slides."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c0-3",
+  "name": "Metamorphic Formation Process",
+  "status": "fixed",
+  "changes": [
+   "Fixed misconception: The original 'wrong' statement was factually true based on the excerpt, so it could not be a misconception. Replaced with a plausible false belief.",
+   "Refined step 1 to explicitly mention 'conditions' as per the excerpt's phrasing.",
+   "Adjusted step 3 wording slightly for clarity while maintaining factual accuracy."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c1-0",
+  "name": "The Rock Cycle Sequence",
+  "status": "fixed",
+  "changes": [
+   "Added 'Erosion carries pieces away' to step 3 to match the excerpt's description of the process.",
+   "Changed step 5 from 'Layers are pressed into sedimentary rock' to 'Layers are pressed and cemented' to fully reflect the excerpt's wording."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c1-1",
+  "name": "Rock Definitions",
+  "status": "fixed",
+  "changes": [
+   "Fixed Sediment definition to include 'sand' as per excerpt.",
+   "Updated Erosion group text to match full excerpt phrasing.",
+   "Added quote for Sediment definition."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c1-2",
+  "name": "Factors Changing Rock",
+  "status": "fixed",
+  "changes": [
+   "Added 'steps' list with 4 items matching the slide's causal rules.",
+   "Updated link effect to match slide text exactly ('Denser, layered rock').",
+   "Added remaining slide quotes to the 'quotes' list."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c1-3",
+  "name": "Erosion Agents",
+  "status": "fixed",
+  "changes": [
+   "Reduced item count from 7 to 3 to ensure every item directly reflects the excerpt's list of agents without adding external examples not supported by the text.",
+   "Adjusted item texts to be more general ('Water flow' instead of 'River flow') to strictly adhere to the excerpt's wording while remaining under the word limit.",
+   "Fix to the groups/items list not applied: it would not make a fair level"
+  ],
+  "flags": []
+ },
+ {
+  "id": "c2-0",
+  "name": "Cooling Rates and Crystal Size",
+  "status": "fixed",
+  "changes": [
+   "Added a second step pair for slow cooling/granite to complete the sequence logic described in the excerpt."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c2-1",
+  "name": "Pressure and Rock Density",
+  "status": "fixed",
+  "changes": [
+   "Added 4 ordered steps to the 'steps' list to better represent the process described in the excerpt.",
+   "Kept the causal links as they accurately reflect the text."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c2-2",
+  "name": "Causes of Rock Change",
+  "status": "fixed",
+  "changes": [
+   "Added three causal links (cooling rates and pressure) to match the excerpt's four causes.",
+   "Updated summary to reflect all four factors mentioned.",
+   "Refined 'why' in misconceptions for clarity.",
+   "Added two more quotes covering time and fossils."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c2-3",
+  "name": "Common Rock Cycle Mistakes",
+  "status": "fixed",
+  "changes": [
+   "Changed `type` to 'classification' to better fit the structure of identifying mistakes.",
+   "Replaced empty `steps` with 6 ordered steps correcting each mistake sequentially.",
+   "Simplified `groups` to match the three distinct errors mentioned in the excerpt.",
+   "Adjusted `items` to list only the incorrect statements that need correction.",
+   "Refined `misconceptions` entries to ensure `wrong` is false and `right` matches the excerpt exactly.",
+   "Added a quote for 'If it melts, it becomes magma instead' to support the melting point.",
+   "Fix to the groups/items list not applied: it would not make a fair level"
+  ],
+  "flags": []
+ }
+]

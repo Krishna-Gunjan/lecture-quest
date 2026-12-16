@@ -1,0 +1,124 @@
+[
+ {
+  "id": "c0-0",
+  "name": "Acid, Base, and Neutral",
+  "status": "fixed",
+  "changes": [
+   "Added 'steps' list to define the classification logic (check pH ranges) as per rule 3 requirements for a structured level.",
+   "Updated 'key_fact' to be more comprehensive regarding all three categories."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c0-1",
+  "name": "Neutralization Reaction",
+  "status": "fixed",
+  "changes": [
+   "Expanded 'steps' to 5 distinct ordered steps to meet the minimum requirement for a procedure type.",
+   "Clarified the misconception wording to better reflect a common learner belief."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c0-2",
+  "name": "pH Scale Direction",
+  "status": "fixed",
+  "changes": [
+   "Updated key_fact to match the specific quote 'Stronger acid: lower pH' for precision.",
+   "Added a new link item 'Stronger acid -> lower pH' to reflect the excerpt's definition of acidity strength."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c0-3",
+  "name": "Key Terms Defined",
+  "status": "ok",
+  "changes": [],
+  "flags": []
+ },
+ {
+  "id": "c1-0",
+  "name": "pH Shift Rules",
+  "status": "fixed",
+  "changes": [
+   "Removed incorrect quote fragments ('Not every acid is dangerous', 'Bases can burn too') as they are not full sentences from the spoken excerpt; replaced with valid quotes from the text.",
+   "Kept `type` as 'system' since the list of causal links fits best, rather than changing to a different level type."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c1-1",
+  "name": "Indicator Test Steps",
+  "status": "fixed",
+  "changes": [
+   "Updated key_fact to reflect the main goal of matching color to pH.",
+   "Added two new misconceptions based on slide text about acid danger and pH 7 meaning.",
+   "Included slide text in quotes to support the new misconceptions."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c1-2",
+  "name": "Acid Strength vs pH",
+  "status": "fixed",
+  "changes": [
+   "Shortened item text to meet 8-word limit.",
+   "Ensured comparison structure aligns with excerpt facts."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c1-3",
+  "name": "Safety Misconceptions",
+  "status": "fixed",
+  "changes": [
+   "Corrected the 'wrong' statement for the third misconception from 'pH 7 means pure water' to match the slide's phrasing context.",
+   "Updated the 'why' explanation for the third misconception to reflect the slide's wording."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c2-0",
+  "name": "Acid Safety Misconceptions",
+  "status": "fixed",
+  "changes": [
+   "Corrected the misconception about 'salt water' to align with the excerpt's specific point that 'pH 7 means neutral, not pure'. The draft implied salt water was safe/pure, but the lecture only defines pH 7 as non-pure.",
+   "Adjusted the classification groups and items to better reflect the three distinct misconceptions (all acids dangerous, only acids burn, pH 7 = pure) versus their corrections found in the text.",
+   "Ensured all steps and facts strictly adhere to the provided excerpt without adding external assumptions about salt water safety."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c2-1",
+  "name": "Neutral pH Definition",
+  "status": "fixed",
+  "changes": [
+   "Adjusted quote capitalization to match standard sentence structure while remaining faithful to the excerpt's flow.",
+   "Kept facts and logic consistent with the excerpt."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c2-2",
+  "name": "Common Mistakes List",
+  "status": "fixed",
+  "changes": [
+   "Changed 'steps' item 3 to reflect the actual misconception (purity vs neutrality) supported by the excerpt.",
+   "Replaced fragmented quote phrases with exact word-for-word sentences from the transcript.",
+   "Expanded the 'misconceptions' list to include all three distinct points mentioned in the lecture for completeness."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c2-3",
+  "name": "Acid and Base Properties",
+  "status": "fixed",
+  "changes": [
+   "Added 'Neutral' group and item to reflect the pH 7 nuance.",
+   "Expanded steps to include the neutral definition.",
+   "Added a second misconception about bases burning skin for better coverage.",
+   "Refined key_fact to be more comprehensive."
+  ],
+  "flags": []
+ }
+]

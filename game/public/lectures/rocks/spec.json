@@ -1,0 +1,2349 @@
+{
+ "version": 1,
+ "lecture": {
+  "id": "rocks",
+  "title": "The rock cycle",
+  "duration": 209.2,
+  "video": "video.mp4",
+  "attribution": "Original sample lecture made for Lecture Quest"
+ },
+ "concepts": [
+  {
+   "id": "c0-0",
+   "name": "Rock Types",
+   "type": "classification",
+   "summary": "Three main categories of rocks with examples.",
+   "evidence": [
+    {
+     "t0": 17.17,
+     "t1": 23.45,
+     "quote": "Every rock belongs to one of three groups.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 16.9,
+     "t1": 39.9,
+     "quote": "Igneous: granite, basalt, obsidian",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 16.9,
+     "t1": 39.9,
+     "quote": "Sedimentary: sandstone, limestone, shale",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 16.9,
+     "t1": 39.9,
+     "quote": "Metamorphic: marble, slate, quartzite",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c0-1",
+   "name": "Rock Formation Terms",
+   "type": "definition",
+   "summary": "Specific terms describing rock formation processes.",
+   "evidence": [
+    {
+     "t0": 54.73,
+     "t1": 60.73,
+     "quote": "Magma is melted rock below the",
+     "source": "speech",
+     "score": 0.833
+    },
+    {
+     "t0": 58.0,
+     "t1": 64.0,
+     "quote": "Lava is melted rock that reaches the",
+     "source": "speech",
+     "score": 0.857
+    }
+   ]
+  },
+  {
+   "id": "c0-2",
+   "name": "Igneous Formation Process",
+   "type": "procedure",
+   "summary": "The steps to form igneous rocks.",
+   "evidence": [
+    {
+     "t0": 20.45,
+     "t1": 27.09,
+     "quote": "Igneous rocks form when melted rock cools and hardens.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c0-3",
+   "name": "Metamorphic Formation Process",
+   "type": "procedure",
+   "summary": "The steps to form metamorphic rocks.",
+   "evidence": [
+    {
+     "t0": 36.81,
+     "t1": 44.29,
+     "quote": "Metamorphic rocks form when heat and pressure change in existing rock.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c1-0",
+   "name": "The Rock Cycle Sequence",
+   "type": "sequence",
+   "summary": "The five main stages of the rock cycle in order.",
+   "evidence": [
+    {
+     "t0": 79.32,
+     "t1": 86.04,
+     "quote": "Now one trip round the rock cycle, in order.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 83.04,
+     "t1": 90.36,
+     "quote": "First, magma cools and hardens into igneous rock.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 105.04,
+     "t1": 113.56,
+     "quote": "Fifth, buried deeper, heat and pressure turn it into metamorphic rock.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c1-1",
+   "name": "Rock Definitions",
+   "type": "definition",
+   "summary": "Terms for different states of rock material.",
+   "evidence": [
+    {
+     "t0": 54.88,
+     "t1": 61.04,
+     "quote": "Magma is melted rock below the surface.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 58.04,
+     "t1": 64.39,
+     "quote": "Lava is melted rock that reaches the surface,",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 63.48,
+     "t1": 70.64,
+     "quote": "Sediment is small pieces of rock, sand, and shell.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c1-2",
+   "name": "Factors Changing Rock",
+   "type": "system",
+   "summary": "How cooling speed and pressure affect rock properties.",
+   "evidence": [
+    {
+     "t0": 123.3,
+     "t1": 146.3,
+     "quote": "Faster cooling: smaller crystals",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 123.3,
+     "t1": 146.3,
+     "quote": "Slower cooling: larger crystals",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 123.3,
+     "t1": 146.3,
+     "quote": "More pressure: denser, layered rock",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 123.3,
+     "t1": 146.3,
+     "quote": "More heat: rock melts into magma",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c1-3",
+   "name": "Erosion Agents",
+   "type": "classification",
+   "summary": "The natural forces that move rock particles.",
+   "evidence": [
+    {
+     "t0": 67.64,
+     "t1": 82.32,
+     "quote": "The erosion is water, wind, and ice carrying rock away.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c2-0",
+   "name": "Cooling Rates and Crystal Size",
+   "type": "sequence",
+   "summary": "How cooling speed affects crystal growth in igneous rocks.",
+   "evidence": [
+    {
+     "t0": 125.96,
+     "t1": 137.04,
+     "quote": "When lava cools quickly at the surface, crystals have little time to grow, so faster cooling gives smaller crystals.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 134.04,
+     "t1": 140.16,
+     "quote": "That is why basalt has tiny crystals.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c2-1",
+   "name": "Pressure and Rock Density",
+   "type": "system",
+   "summary": "How pressure increases rock density and creates layers.",
+   "evidence": [
+    {
+     "t0": 144.42,
+     "t1": 153.16,
+     "quote": "More pressure squeezes a rock, making it denser and often layered, like slate.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c2-2",
+   "name": "Causes of Rock Change",
+   "type": "system",
+   "summary": "Four factors change rocks: cooling speed, pressure, heat, and time.",
+   "evidence": [
+    {
+     "t0": 150.16,
+     "t1": 165.28,
+     "quote": "And enough heat melts a rock completely, turning it back into magma.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 168.4,
+     "t1": 176.48,
+     "quote": "In fact every rock is slowly changing, over millions of years.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 182.08,
+     "t1": 188.68,
+     "quote": "If it melts, it becomes magma instead.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c2-3",
+   "name": "Common Rock Cycle Mistakes",
+   "type": "classification",
+   "summary": "Classify three common mistakes about rock changes.",
+   "evidence": [
+    {
+     "t0": 165.54,
+     "t1": 176.48,
+     "quote": "Many people think rocks never change. In fact every rock is slowly changing, over millions of years.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 173.48,
+     "t1": 185.08,
+     "quote": "Another mistake is that metamorphic rock forms by melting. It does not, the rock stays solid while heat and pressure change it.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 182.08,
+     "t1": 188.68,
+     "quote": "If it melts, it becomes magma instead.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "id": "L1",
+   "concept_id": "c0-0",
+   "title": "Rock Types",
+   "brief": "Route each item through the right gate.",
+   "data": {
+    "mechanic": "sort",
+    "bins": [
+     "Igneous",
+     "Sedimentary",
+     "Metamorphic"
+    ],
+    "items": [
+     {
+      "text": "Granite",
+      "group": "Igneous"
+     },
+     {
+      "text": "Basalt",
+      "group": "Igneous"
+     },
+     {
+      "text": "Obsidian",
+      "group": "Igneous"
+     },
+     {
+      "text": "Sandstone",
+      "group": "Sedimentary"
+     },
+     {
+      "text": "Limestone",
+      "group": "Sedimentary"
+     },
+     {
+      "text": "Shale",
+      "group": "Sedimentary"
+     },
+     {
+      "text": "Marble",
+      "group": "Metamorphic"
+     },
+     {
+      "text": "Slate",
+      "group": "Metamorphic"
+     },
+     {
+      "text": "Quartzite",
+      "group": "Metamorphic"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 17.17,
+     "t1": 23.45,
+     "quote": "Every rock belongs to one of three groups.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 16.9,
+     "t1": 39.9,
+     "quote": "Igneous: granite, basalt, obsidian",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 16.9,
+     "t1": 39.9,
+     "quote": "Sedimentary: sandstone, limestone, shale",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 16.9,
+     "t1": 39.9,
+     "quote": "Metamorphic: marble, slate, quartzite",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L2",
+   "concept_id": "c0-1",
+   "title": "Rock Formation Terms",
+   "brief": "Each door opens for the meaning of its term.",
+   "data": {
+    "mechanic": "match",
+    "pairs": [
+     {
+      "term": "Magma",
+      "meaning": "melted rock below the surface"
+     },
+     {
+      "term": "Lava",
+      "meaning": "melted rock that reaches the surface"
+     },
+     {
+      "term": "Sediment",
+      "meaning": "small pieces of rock, sand and shell"
+     },
+     {
+      "term": "Erosion",
+      "meaning": "water, wind and ice carrying rock away"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 54.73,
+     "t1": 60.73,
+     "quote": "Magma is melted rock below the",
+     "source": "speech",
+     "score": 0.833
+    },
+    {
+     "t0": 58.0,
+     "t1": 64.0,
+     "quote": "Lava is melted rock that reaches the",
+     "source": "speech",
+     "score": 0.857
+    }
+   ]
+  },
+  {
+   "id": "L3",
+   "concept_id": "c0-2",
+   "title": "Igneous Formation Process",
+   "brief": "Build the bridge: lay the steps in the order they happen.",
+   "data": {
+    "mechanic": "sequence",
+    "steps": [
+     "Magma or lava exists below or at the surface",
+     "The melted rock cools down",
+     "The material hardens into solid rock"
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 20.45,
+     "t1": 27.09,
+     "quote": "Igneous rocks form when melted rock cools and hardens.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L4",
+   "concept_id": "c0-3",
+   "title": "Metamorphic Formation Process",
+   "brief": "Build the bridge: lay the steps in the order they happen.",
+   "data": {
+    "mechanic": "sequence",
+    "steps": [
+     "Existing rock is exposed to conditions",
+     "Heat and pressure act on the rock",
+     "The rock transforms into a new type"
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 36.81,
+     "t1": 44.29,
+     "quote": "Metamorphic rocks form when heat and pressure change in existing rock.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L5",
+   "concept_id": "c1-0",
+   "title": "The Rock Cycle Sequence",
+   "brief": "Build the bridge: lay the steps in the order they happen.",
+   "data": {
+    "mechanic": "sequence",
+    "steps": [
+     "Magma cools into igneous rock",
+     "Weathering breaks rock into pieces",
+     "Erosion carries pieces away",
+     "Sediment settles in layers",
+     "Layers are pressed and cemented",
+     "Heat and pressure make metamorphic rock"
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 79.32,
+     "t1": 86.04,
+     "quote": "Now one trip round the rock cycle, in order.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 83.04,
+     "t1": 90.36,
+     "quote": "First, magma cools and hardens into igneous rock.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 105.04,
+     "t1": 113.56,
+     "quote": "Fifth, buried deeper, heat and pressure turn it into metamorphic rock.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L6",
+   "concept_id": "c1-2",
+   "title": "Factors Changing Rock",
+   "brief": "Wire each cause to its effect, and say whether it pushes it up or down.",
+   "data": {
+    "mechanic": "causal",
+    "links": [
+     {
+      "cause": "Faster cooling",
+      "effect": "Smaller crystals",
+      "direction": "increases"
+     },
+     {
+      "cause": "Slower cooling",
+      "effect": "Larger crystals",
+      "direction": "increases"
+     },
+     {
+      "cause": "More pressure",
+      "effect": "Denser, layered rock",
+      "direction": "increases"
+     },
+     {
+      "cause": "More heat",
+      "effect": "Rock melts into magma",
+      "direction": "increases"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 123.3,
+     "t1": 146.3,
+     "quote": "Faster cooling: smaller crystals",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 123.3,
+     "t1": 146.3,
+     "quote": "Slower cooling: larger crystals",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 123.3,
+     "t1": 146.3,
+     "quote": "More pressure: denser, layered rock",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 123.3,
+     "t1": 146.3,
+     "quote": "More heat: rock melts into magma",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L7",
+   "concept_id": "c1-3",
+   "title": "Erosion Agents",
+   "brief": "Route each item through the right gate.",
+   "data": {
+    "mechanic": "sort",
+    "bins": [
+     "Water",
+     "Wind",
+     "Ice"
+    ],
+    "items": [
+     {
+      "text": "River flow",
+      "group": "Water"
+     },
+     {
+      "text": "Ocean waves",
+      "group": "Water"
+     },
+     {
+      "text": "Rainfall runoff",
+      "group": "Water"
+     },
+     {
+      "text": "Blowing sand",
+      "group": "Wind"
+     },
+     {
+      "text": "Dust storms",
+      "group": "Wind"
+     },
+     {
+      "text": "Glacial movement",
+      "group": "Ice"
+     },
+     {
+      "text": "Snow avalanches",
+      "group": "Ice"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 67.64,
+     "t1": 82.32,
+     "quote": "The erosion is water, wind, and ice carrying rock away.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L8",
+   "concept_id": "c2-0",
+   "title": "Cooling Rates and Crystal Size",
+   "brief": "Build the bridge: lay the steps in the order they happen.",
+   "data": {
+    "mechanic": "sequence",
+    "steps": [
+     "Lava cools quickly at the surface",
+     "Crystals have little time to grow",
+     "Result: smaller crystals (e.g., basalt)",
+     "Magma cools slowly underground",
+     "Crystals have more time to grow",
+     "Result: larger crystals (e.g., granite)"
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 125.96,
+     "t1": 137.04,
+     "quote": "When lava cools quickly at the surface, crystals have little time to grow, so faster cooling gives smaller crystals.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 134.04,
+     "t1": 140.16,
+     "quote": "That is why basalt has tiny crystals.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L9",
+   "concept_id": "c2-1",
+   "title": "Pressure and Rock Density",
+   "brief": "Wire each cause to its effect, and say whether it pushes it up or down.",
+   "data": {
+    "mechanic": "causal",
+    "links": [
+     {
+      "cause": "More pressure",
+      "effect": "increases density",
+      "direction": "increases"
+     },
+     {
+      "cause": "Squeezing action",
+      "effect": "creates layered structure",
+      "direction": "increases"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 144.42,
+     "t1": 153.16,
+     "quote": "More pressure squeezes a rock, making it denser and often layered, like slate.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "concept_id": "c2-2",
+   "title": "Causes of Rock Change",
+   "brief": "Wire each cause to its effect, and say whether it pushes it up or down.",
+   "data": {
+    "mechanic": "causal",
+    "links": [
+     {
+      "cause": "Faster cooling",
+      "effect": "smaller crystals form",
+      "direction": "increases"
+     },
+     {
+      "cause": "Slower cooling",
+      "effect": "larger crystals grow",
+      "direction": "decreases"
+     },
+     {
+      "cause": "More pressure",
+      "effect": "rock becomes denser and layered",
+      "direction": "increases"
+     },
+     {
+      "cause": "Enough heat",
+      "effect": "rock melts into magma",
+      "direction": "increases"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 150.16,
+     "t1": 165.28,
+     "quote": "And enough heat melts a rock completely, turning it back into magma.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 168.4,
+     "t1": 176.48,
+     "quote": "In fact every rock is slowly changing, over millions of years.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 182.08,
+     "t1": 188.68,
+     "quote": "If it melts, it becomes magma instead.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L11",
+   "concept_id": "c2-3",
+   "title": "Common Rock Cycle Mistakes",
+   "brief": "Route each item through the right gate.",
+   "data": {
+    "mechanic": "sort",
+    "bins": [
+     "Static Rocks (Wrong)",
+     "Changing Rocks (Right)",
+     "Melting Metamorphic (Wrong)"
+    ],
+    "items": [
+     {
+      "text": "Rocks never change",
+      "group": "Static Rocks (Wrong)"
+     },
+     {
+      "text": "Every rock changes over millions of years",
+      "group": "Changing Rocks (Right)"
+     },
+     {
+      "text": "Metamorphic rock forms by melting",
+      "group": "Melting Metamorphic (Wrong)"
+     },
+     {
+      "text": "Metamorphic rock stays solid during change",
+      "group": "Changing Rocks (Right)"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 165.54,
+     "t1": 176.48,
+     "quote": "Many people think rocks never change. In fact every rock is slowly changing, over millions of years.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 173.48,
+     "t1": 185.08,
+     "quote": "Another mistake is that metamorphic rock forms by melting. It does not, the rock stays solid while heat and pressure change it.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 182.08,
+     "t1": 188.68,
+     "quote": "If it melts, it becomes magma instead.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "probes": [
+  {
+   "id": "P1",
+   "concept_id": "c0-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Lava is found deep underground.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "All rocks with layers are igneous.",
+     "correct": false,
+     "why": "The lecture states sedimentary rocks form from layers of sediment pressed together."
+    },
+    {
+     "text": "Rocks formed from pressed sediment layers are sedimentary.",
+     "correct": true,
+     "why": "The lecture states sedimentary rocks form from layers of sediment pressed together."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 17.17,
+     "t1": 23.45,
+     "quote": "Every rock belongs to one of three groups.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 16.9,
+     "t1": 39.9,
+     "quote": "Igneous: granite, basalt, obsidian",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 16.9,
+     "t1": 39.9,
+     "quote": "Sedimentary: sandstone, limestone, shale",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 16.9,
+     "t1": 39.9,
+     "quote": "Metamorphic: marble, slate, quartzite",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P2",
+   "concept_id": "c0-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Heat and pressure create new rock types instantly.",
+     "correct": false,
+     "why": "Metamorphic rocks form when heat and pressure change in existing rock."
+    },
+    {
+     "text": "Metamorphic rock forms because the rock melted.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Heat and pressure change existing rock into metamorphic rock.",
+     "correct": true,
+     "why": "Metamorphic rocks form when heat and pressure change in existing rock."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 17.17,
+     "t1": 23.45,
+     "quote": "Every rock belongs to one of three groups.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 16.9,
+     "t1": 39.9,
+     "quote": "Igneous: granite, basalt, obsidian",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 16.9,
+     "t1": 39.9,
+     "quote": "Sedimentary: sandstone, limestone, shale",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 16.9,
+     "t1": 39.9,
+     "quote": "Metamorphic: marble, slate, quartzite",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P3",
+   "concept_id": "c0-1",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Magma is just hot lava.",
+     "correct": false,
+     "why": "The lecture distinguishes them by location: magma is underground and lava reaches the surface."
+    },
+    {
+     "text": "Magma is melted rock below the surface, while lava is on the surface.",
+     "correct": true,
+     "why": "The lecture distinguishes them by location: magma is underground and lava reaches the surface."
+    },
+    {
+     "text": "Heat and pressure create new rock types instantly.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 54.73,
+     "t1": 60.73,
+     "quote": "Magma is melted rock below the",
+     "source": "speech",
+     "score": 0.833
+    },
+    {
+     "t0": 58.0,
+     "t1": 64.0,
+     "quote": "Lava is melted rock that reaches the",
+     "source": "speech",
+     "score": 0.857
+    }
+   ]
+  },
+  {
+   "id": "P4",
+   "concept_id": "c0-2",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Igneous rocks form from sediment layers.",
+     "correct": false,
+     "why": "The lecture explicitly states igneous rocks form when melted rock cools and hardens."
+    },
+    {
+     "text": "Magma is just hot lava.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Igneous rocks form from melted rock cooling and hardening.",
+     "correct": true,
+     "why": "The lecture explicitly states igneous rocks form when melted rock cools and hardens."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 20.45,
+     "t1": 27.09,
+     "quote": "Igneous rocks form when melted rock cools and hardens.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P5",
+   "concept_id": "c0-3",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Metamorphic rocks form from melted rock.",
+     "correct": false,
+     "why": "The lecture states metamorphic rocks form when heat and pressure change in existing rock, not melted rock."
+    },
+    {
+     "text": "Metamorphic rocks form from existing rock changed by heat and pressure.",
+     "correct": true,
+     "why": "The lecture states metamorphic rocks form when heat and pressure change in existing rock, not melted rock."
+    },
+    {
+     "text": "High pressure makes rock melt.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 36.81,
+     "t1": 44.29,
+     "quote": "Metamorphic rocks form when heat and pressure change in existing rock.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P6",
+   "concept_id": "c1-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Rocks always have large crystals regardless of cooling speed.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Erosion turns rock into magma.",
+     "correct": false,
+     "why": "The lecture states that melting happens when buried deeper, not through erosion."
+    },
+    {
+     "text": "Heat and pressure turn rock into magma.",
+     "correct": true,
+     "why": "The lecture states that melting happens when buried deeper, not through erosion."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 79.32,
+     "t1": 86.04,
+     "quote": "Now one trip round the rock cycle, in order.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 83.04,
+     "t1": 90.36,
+     "quote": "First, magma cools and hardens into igneous rock.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 105.04,
+     "t1": 113.56,
+     "quote": "Fifth, buried deeper, heat and pressure turn it into metamorphic rock.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P7",
+   "concept_id": "c1-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Lava is melted rock below the surface.",
+     "correct": false,
+     "why": "The text explicitly defines magma as being below the surface and lava as reaching it."
+    },
+    {
+     "text": "High pressure makes rock melt.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Magma is melted rock below the surface.",
+     "correct": true,
+     "why": "The text explicitly defines magma as being below the surface and lava as reaching it."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 79.32,
+     "t1": 86.04,
+     "quote": "Now one trip round the rock cycle, in order.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 83.04,
+     "t1": 90.36,
+     "quote": "First, magma cools and hardens into igneous rock.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 105.04,
+     "t1": 113.56,
+     "quote": "Fifth, buried deeper, heat and pressure turn it into metamorphic rock.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P8",
+   "concept_id": "c1-1",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Lava is found deep underground.",
+     "correct": false,
+     "why": "The lecture distinguishes magma as below the surface and lava as reaching the surface."
+    },
+    {
+     "text": "Magma is found deep underground.",
+     "correct": true,
+     "why": "The lecture distinguishes magma as below the surface and lava as reaching the surface."
+    },
+    {
+     "text": "Igneous rocks form from sediment layers.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 54.88,
+     "t1": 61.04,
+     "quote": "Magma is melted rock below the surface.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 58.04,
+     "t1": 64.39,
+     "quote": "Lava is melted rock that reaches the surface,",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 63.48,
+     "t1": 70.64,
+     "quote": "Sediment is small pieces of rock, sand, and shell.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P9",
+   "concept_id": "c1-2",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "High pressure makes rock melt.",
+     "correct": false,
+     "why": "The slide text links melting specifically to 'More heat', not pressure."
+    },
+    {
+     "text": "High heat makes rock melt.",
+     "correct": true,
+     "why": "The slide text links melting specifically to 'More heat', not pressure."
+    },
+    {
+     "text": "Heat and pressure create new rock types instantly.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 123.3,
+     "t1": 146.3,
+     "quote": "Faster cooling: smaller crystals",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 123.3,
+     "t1": 146.3,
+     "quote": "Slower cooling: larger crystals",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 123.3,
+     "t1": 146.3,
+     "quote": "More pressure: denser, layered rock",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 123.3,
+     "t1": 146.3,
+     "quote": "More heat: rock melts into magma",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P10",
+   "concept_id": "c1-3",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Wind and ice also cause erosion.",
+     "correct": true,
+     "why": "The lecture lists wind and ice alongside water as agents of erosion."
+    },
+    {
+     "text": "Metamorphic rock forms by melting.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Erosion only happens with water.",
+     "correct": false,
+     "why": "The lecture lists wind and ice alongside water as agents of erosion."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 67.64,
+     "t1": 82.32,
+     "quote": "The erosion is water, wind, and ice carrying rock away.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P11",
+   "concept_id": "c2-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Faster cooling results in smaller crystals because there is less time for growth.",
+     "correct": true,
+     "why": "The excerpt states that quick cooling gives smaller crystals, while slow underground cooling allows larger ones."
+    },
+    {
+     "text": "Rocks always have large crystals regardless of cooling speed.",
+     "correct": false,
+     "why": "The excerpt states that quick cooling gives smaller crystals, while slow underground cooling allows larger ones."
+    },
+    {
+     "text": "Magma is just hot lava.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 125.96,
+     "t1": 137.04,
+     "quote": "When lava cools quickly at the surface, crystals have little time to grow, so faster cooling gives smaller crystals.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 134.04,
+     "t1": 140.16,
+     "quote": "That is why basalt has tiny crystals.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P12",
+   "concept_id": "c2-1",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Pressure makes rocks less dense and fluffy.",
+     "correct": false,
+     "why": "The lecture explains that squeezing increases density, exemplified by slate."
+    },
+    {
+     "text": "Pressure squeezes a rock, making it denser and often layered.",
+     "correct": true,
+     "why": "The lecture explains that squeezing increases density, exemplified by slate."
+    },
+    {
+     "text": "Erosion only happens with water.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 144.42,
+     "t1": 153.16,
+     "quote": "More pressure squeezes a rock, making it denser and often layered, like slate.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P13",
+   "concept_id": "c2-2",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Metamorphic rock forms without melting; it stays solid.",
+     "correct": true,
+     "why": "Melting turns rock into magma, not metamorphic rock."
+    },
+    {
+     "text": "Magma is just hot lava.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Metamorphic rock forms because the rock melted.",
+     "correct": false,
+     "why": "Melting turns rock into magma, not metamorphic rock."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 150.16,
+     "t1": 165.28,
+     "quote": "And enough heat melts a rock completely, turning it back into magma.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 168.4,
+     "t1": 176.48,
+     "quote": "In fact every rock is slowly changing, over millions of years.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 182.08,
+     "t1": 188.68,
+     "quote": "If it melts, it becomes magma instead.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P14",
+   "concept_id": "c2-2",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Fossils are found in granite.",
+     "correct": false,
+     "why": "Heat from igneous formation destroys fossils."
+    },
+    {
+     "text": "Fossils are found in sedimentary rock.",
+     "correct": true,
+     "why": "Heat from igneous formation destroys fossils."
+    },
+    {
+     "text": "All rocks with layers are igneous.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 150.16,
+     "t1": 165.28,
+     "quote": "And enough heat melts a rock completely, turning it back into magma.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 168.4,
+     "t1": 176.48,
+     "quote": "In fact every rock is slowly changing, over millions of years.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 182.08,
+     "t1": 188.68,
+     "quote": "If it melts, it becomes magma instead.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P15",
+   "concept_id": "c2-3",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Every rock changes slowly over millions of years.",
+     "correct": true,
+     "why": "The excerpt states that rocks are constantly changing, contradicting the idea they are static."
+    },
+    {
+     "text": "Rocks never change.",
+     "correct": false,
+     "why": "The excerpt states that rocks are constantly changing, contradicting the idea they are static."
+    },
+    {
+     "text": "Erosion turns rock into magma.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 165.54,
+     "t1": 176.48,
+     "quote": "Many people think rocks never change. In fact every rock is slowly changing, over millions of years.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 173.48,
+     "t1": 185.08,
+     "quote": "Another mistake is that metamorphic rock forms by melting. It does not, the rock stays solid while heat and pressure change it.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 182.08,
+     "t1": 188.68,
+     "quote": "If it melts, it becomes magma instead.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P16",
+   "concept_id": "c2-3",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Metamorphic rock stays solid while heat and pressure change it.",
+     "correct": true,
+     "why": "Melting turns rock into magma, not metamorphic rock, according to the lecture."
+    },
+    {
+     "text": "Erosion only happens with water.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Metamorphic rock forms by melting.",
+     "correct": false,
+     "why": "Melting turns rock into magma, not metamorphic rock, according to the lecture."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 165.54,
+     "t1": 176.48,
+     "quote": "Many people think rocks never change. In fact every rock is slowly changing, over millions of years.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 173.48,
+     "t1": 185.08,
+     "quote": "Another mistake is that metamorphic rock forms by melting. It does not, the rock stays solid while heat and pressure change it.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 182.08,
+     "t1": 188.68,
+     "quote": "If it melts, it becomes magma instead.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "companion": [
+  {
+   "id": "B5",
+   "concept_id": "c0-2",
+   "line": "Igneous rocks form from sediment layers.",
+   "is_true": false,
+   "explanation": "The lecture explicitly states igneous rocks form when melted rock cools and hardens. Igneous rocks form from melted rock cooling and hardening.",
+   "evidence": [
+    {
+     "t0": 20.45,
+     "t1": 27.09,
+     "quote": "Igneous rocks form when melted rock cools and hardens.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B7",
+   "concept_id": "c0-3",
+   "line": "Metamorphic rocks form from melted rock.",
+   "is_true": false,
+   "explanation": "The lecture states metamorphic rocks form when heat and pressure change in existing rock, not melted rock. Metamorphic rocks form from existing rock changed by heat and pressure.",
+   "evidence": [
+    {
+     "t0": 36.81,
+     "t1": 44.29,
+     "quote": "Metamorphic rocks form when heat and pressure change in existing rock.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B17",
+   "concept_id": "c2-0",
+   "line": "Rocks always have large crystals regardless of cooling speed.",
+   "is_true": false,
+   "explanation": "The excerpt states that quick cooling gives smaller crystals, while slow underground cooling allows larger ones. Faster cooling results in smaller crystals because there is less time for growth.",
+   "evidence": [
+    {
+     "t0": 125.96,
+     "t1": 137.04,
+     "quote": "When lava cools quickly at the surface, crystals have little time to grow, so faster cooling gives smaller crystals.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 134.04,
+     "t1": 140.16,
+     "quote": "That is why basalt has tiny crystals.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B9",
+   "concept_id": "c1-0",
+   "line": "Erosion turns rock into magma.",
+   "is_true": false,
+   "explanation": "The lecture states that melting happens when buried deeper, not through erosion. Heat and pressure turn rock into magma.",
+   "evidence": [
+    {
+     "t0": 79.32,
+     "t1": 86.04,
+     "quote": "Now one trip round the rock cycle, in order.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 83.04,
+     "t1": 90.36,
+     "quote": "First, magma cools and hardens into igneous rock.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 105.04,
+     "t1": 113.56,
+     "quote": "Fifth, buried deeper, heat and pressure turn it into metamorphic rock.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B14",
+   "concept_id": "c1-2",
+   "line": "Faster cooling results in smaller crystals, while slower cooling creates larger crystals.",
+   "is_true": true,
+   "explanation": "How cooling speed and pressure affect rock properties.",
+   "evidence": [
+    {
+     "t0": 123.3,
+     "t1": 146.3,
+     "quote": "Faster cooling: smaller crystals",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 123.3,
+     "t1": 146.3,
+     "quote": "Slower cooling: larger crystals",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 123.3,
+     "t1": 146.3,
+     "quote": "More pressure: denser, layered rock",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 123.3,
+     "t1": 146.3,
+     "quote": "More heat: rock melts into magma",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B12",
+   "concept_id": "c1-1",
+   "line": "Sediment includes small pieces of rock, sand, and shell.",
+   "is_true": true,
+   "explanation": "Terms for different states of rock material.",
+   "evidence": [
+    {
+     "t0": 54.88,
+     "t1": 61.04,
+     "quote": "Magma is melted rock below the surface.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 58.04,
+     "t1": 64.39,
+     "quote": "Lava is melted rock that reaches the surface,",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 63.48,
+     "t1": 70.64,
+     "quote": "Sediment is small pieces of rock, sand, and shell.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B4",
+   "concept_id": "c0-1",
+   "line": "Magma is melted rock below the surface while lava is melted rock that reaches the surface.",
+   "is_true": true,
+   "explanation": "Specific terms describing rock formation processes.",
+   "evidence": [
+    {
+     "t0": 54.73,
+     "t1": 60.73,
+     "quote": "Magma is melted rock below the",
+     "source": "speech",
+     "score": 0.833
+    },
+    {
+     "t0": 58.0,
+     "t1": 64.0,
+     "quote": "Lava is melted rock that reaches the",
+     "source": "speech",
+     "score": 0.857
+    }
+   ]
+  },
+  {
+   "id": "B20",
+   "concept_id": "c2-1",
+   "line": "More pressure squeezes a rock, making it denser and often layered, like slate.",
+   "is_true": true,
+   "explanation": "How pressure increases rock density and creates layers.",
+   "evidence": [
+    {
+     "t0": 144.42,
+     "t1": 153.16,
+     "quote": "More pressure squeezes a rock, making it denser and often layered, like slate.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B21",
+   "concept_id": "c2-2",
+   "line": "Metamorphic rock forms because the rock melted.",
+   "is_true": false,
+   "explanation": "Melting turns rock into magma, not metamorphic rock. Metamorphic rock forms without melting; it stays solid.",
+   "evidence": [
+    {
+     "t0": 150.16,
+     "t1": 165.28,
+     "quote": "And enough heat melts a rock completely, turning it back into magma.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 168.4,
+     "t1": 176.48,
+     "quote": "In fact every rock is slowly changing, over millions of years.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 182.08,
+     "t1": 188.68,
+     "quote": "If it melts, it becomes magma instead.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B24",
+   "concept_id": "c2-3",
+   "line": "Many people think rocks never change.",
+   "is_true": true,
+   "explanation": "Classify three common mistakes about rock changes.",
+   "evidence": [
+    {
+     "t0": 165.54,
+     "t1": 176.48,
+     "quote": "Many people think rocks never change. In fact every rock is slowly changing, over millions of years.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 173.48,
+     "t1": 185.08,
+     "quote": "Another mistake is that metamorphic rock forms by melting. It does not, the rock stays solid while heat and pressure change it.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 182.08,
+     "t1": 188.68,
+     "quote": "If it melts, it becomes magma instead.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B8",
+   "concept_id": "c0-3",
+   "line": "Metamorphic rocks form when heat and pressure change in existing rock.",
+   "is_true": true,
+   "explanation": "The steps to form metamorphic rocks.",
+   "evidence": [
+    {
+     "t0": 36.81,
+     "t1": 44.29,
+     "quote": "Metamorphic rocks form when heat and pressure change in existing rock.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "concept_id": "c0-0",
+   "line": "All rocks with layers are igneous.",
+   "is_true": false,
+   "explanation": "The lecture states sedimentary rocks form from layers of sediment pressed together. Rocks formed from pressed sediment layers are sedimentary.",
+   "evidence": [
+    {
+     "t0": 17.17,
+     "t1": 23.45,
+     "quote": "Every rock belongs to one of three groups.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 16.9,
+     "t1": 39.9,
+     "quote": "Igneous: granite, basalt, obsidian",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 16.9,
+     "t1": 39.9,
+     "quote": "Sedimentary: sandstone, limestone, shale",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 16.9,
+     "t1": 39.9,
+     "quote": "Metamorphic: marble, slate, quartzite",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B6",
+   "concept_id": "c0-2",
+   "line": "Igneous rocks form when melted rock cools and hardens.",
+   "is_true": true,
+   "explanation": "The steps to form igneous rocks.",
+   "evidence": [
+    {
+     "t0": 20.45,
+     "t1": 27.09,
+     "quote": "Igneous rocks form when melted rock cools and hardens.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B11",
+   "concept_id": "c1-1",
+   "line": "Lava is found deep underground.",
+   "is_true": false,
+   "explanation": "The lecture distinguishes magma as below the surface and lava as reaching the surface. Magma is found deep underground.",
+   "evidence": [
+    {
+     "t0": 54.88,
+     "t1": 61.04,
+     "quote": "Magma is melted rock below the surface.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 58.04,
+     "t1": 64.39,
+     "quote": "Lava is melted rock that reaches the surface,",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 63.48,
+     "t1": 70.64,
+     "quote": "Sediment is small pieces of rock, sand, and shell.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B18",
+   "concept_id": "c2-0",
+   "line": "When lava cools quickly at the surface, crystals have little time to grow, so faster cooling gives smaller crystals.",
+   "is_true": true,
+   "explanation": "How cooling speed affects crystal growth in igneous rocks.",
+   "evidence": [
+    {
+     "t0": 125.96,
+     "t1": 137.04,
+     "quote": "When lava cools quickly at the surface, crystals have little time to grow, so faster cooling gives smaller crystals.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 134.04,
+     "t1": 140.16,
+     "quote": "That is why basalt has tiny crystals.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B13",
+   "concept_id": "c1-2",
+   "line": "High pressure makes rock melt.",
+   "is_true": false,
+   "explanation": "The slide text links melting specifically to 'More heat', not pressure. High heat makes rock melt.",
+   "evidence": [
+    {
+     "t0": 123.3,
+     "t1": 146.3,
+     "quote": "Faster cooling: smaller crystals",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 123.3,
+     "t1": 146.3,
+     "quote": "Slower cooling: larger crystals",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 123.3,
+     "t1": 146.3,
+     "quote": "More pressure: denser, layered rock",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 123.3,
+     "t1": 146.3,
+     "quote": "More heat: rock melts into magma",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B19",
+   "concept_id": "c2-1",
+   "line": "Pressure makes rocks less dense and fluffy.",
+   "is_true": false,
+   "explanation": "The lecture explains that squeezing increases density, exemplified by slate. Pressure squeezes a rock, making it denser and often layered.",
+   "evidence": [
+    {
+     "t0": 144.42,
+     "t1": 153.16,
+     "quote": "More pressure squeezes a rock, making it denser and often layered, like slate.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B15",
+   "concept_id": "c1-3",
+   "line": "Erosion only happens with water.",
+   "is_true": false,
+   "explanation": "The lecture lists wind and ice alongside water as agents of erosion. Wind and ice also cause erosion.",
+   "evidence": [
+    {
+     "t0": 67.64,
+     "t1": 82.32,
+     "quote": "The erosion is water, wind, and ice carrying rock away.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B10",
+   "concept_id": "c1-0",
+   "line": "First, magma cools and hardens into igneous rock.",
+   "is_true": true,
+   "explanation": "The five main stages of the rock cycle in order.",
+   "evidence": [
+    {
+     "t0": 79.32,
+     "t1": 86.04,
+     "quote": "Now one trip round the rock cycle, in order.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 83.04,
+     "t1": 90.36,
+     "quote": "First, magma cools and hardens into igneous rock.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 105.04,
+     "t1": 113.56,
+     "quote": "Fifth, buried deeper, heat and pressure turn it into metamorphic rock.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "concept_id": "c0-0",
+   "line": "Every rock belongs to one of three groups: igneous, sedimentary, or metamorphic.",
+   "is_true": true,
+   "explanation": "Three main categories of rocks with examples.",
+   "evidence": [
+    {
+     "t0": 17.17,
+     "t1": 23.45,
+     "quote": "Every rock belongs to one of three groups.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 16.9,
+     "t1": 39.9,
+     "quote": "Igneous: granite, basalt, obsidian",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 16.9,
+     "t1": 39.9,
+     "quote": "Sedimentary: sandstone, limestone, shale",
+     "source": "slide",
+     "score": 1.0
+    },
+    {
+     "t0": 16.9,
+     "t1": 39.9,
+     "quote": "Metamorphic: marble, slate, quartzite",
+     "source": "slide",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B3",
+   "concept_id": "c0-1",
+   "line": "Magma is just hot lava.",
+   "is_true": false,
+   "explanation": "The lecture distinguishes them by location: magma is underground and lava reaches the surface. Magma is melted rock below the surface, while lava is on the surface.",
+   "evidence": [
+    {
+     "t0": 54.73,
+     "t1": 60.73,
+     "quote": "Magma is melted rock below the",
+     "source": "speech",
+     "score": 0.833
+    },
+    {
+     "t0": 58.0,
+     "t1": 64.0,
+     "quote": "Lava is melted rock that reaches the",
+     "source": "speech",
+     "score": 0.857
+    }
+   ]
+  },
+  {
+   "id": "B22",
+   "concept_id": "c2-2",
+   "line": "Rocks change due to cooling, pressure, heat, and time, not because they are static.",
+   "is_true": true,
+   "explanation": "Four factors change rocks: cooling speed, pressure, heat, and time.",
+   "evidence": [
+    {
+     "t0": 150.16,
+     "t1": 165.28,
+     "quote": "And enough heat melts a rock completely, turning it back into magma.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 168.4,
+     "t1": 176.48,
+     "quote": "In fact every rock is slowly changing, over millions of years.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 182.08,
+     "t1": 188.68,
+     "quote": "If it melts, it becomes magma instead.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B23",
+   "concept_id": "c2-3",
+   "line": "Rocks never change.",
+   "is_true": false,
+   "explanation": "The excerpt states that rocks are constantly changing, contradicting the idea they are static. Every rock changes slowly over millions of years.",
+   "evidence": [
+    {
+     "t0": 165.54,
+     "t1": 176.48,
+     "quote": "Many people think rocks never change. In fact every rock is slowly changing, over millions of years.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 173.48,
+     "t1": 185.08,
+     "quote": "Another mistake is that metamorphic rock forms by melting. It does not, the rock stays solid while heat and pressure change it.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 182.08,
+     "t1": 188.68,
+     "quote": "If it melts, it becomes magma instead.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B16",
+   "concept_id": "c1-3",
+   "line": "Erosion is water, wind, and ice carrying rock away.",
+   "is_true": true,
+   "explanation": "The natural forces that move rock particles.",
+   "evidence": [
+    {
+     "t0": 67.64,
+     "t1": 82.32,
+     "quote": "The erosion is water, wind, and ice carrying rock away.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "boss": {
+  "name": "The Muddle",
+  "attacks": [
+   {
+    "id": "A1",
+    "concept_id": "c0-0",
+    "attack": "All rocks with layers are igneous.",
+    "options": [
+     {
+      "text": "Rocks always have large crystals regardless of cooling speed.",
+      "correct": false,
+      "why": "That is another misconception."
+     },
+     {
+      "text": "Metamorphic rock stays solid while heat and pressure change it.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "Rocks formed from pressed sediment layers are sedimentary.",
+      "correct": true,
+      "why": "The lecture states sedimentary rocks form from layers of sediment pressed together."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 17.17,
+      "t1": 23.45,
+      "quote": "Every rock belongs to one of three groups.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 16.9,
+      "t1": 39.9,
+      "quote": "Igneous: granite, basalt, obsidian",
+      "source": "slide",
+      "score": 1.0
+     },
+     {
+      "t0": 16.9,
+      "t1": 39.9,
+      "quote": "Sedimentary: sandstone, limestone, shale",
+      "source": "slide",
+      "score": 1.0
+     },
+     {
+      "t0": 16.9,
+      "t1": 39.9,
+      "quote": "Metamorphic: marble, slate, quartzite",
+      "source": "slide",
+      "score": 1.0
+     }
+    ]
+   },
+   {
+    "id": "A2",
+    "concept_id": "c0-1",
+    "attack": "Magma is just hot lava.",
+    "options": [
+     {
+      "text": "Magma is melted rock below the surface, while lava is on the surface.",
+      "correct": true,
+      "why": "The lecture distinguishes them by location: magma is underground and lava reaches the surface."
+     },
+     {
+      "text": "Igneous rocks form from sediment layers.",
+      "correct": false,
+      "why": "That is another misconception."
+     },
+     {
+      "text": "Heat and pressure change existing rock into metamorphic rock.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 54.73,
+      "t1": 60.73,
+      "quote": "Magma is melted rock below the",
+      "source": "speech",
+      "score": 0.833
+     },
+     {
+      "t0": 58.0,
+      "t1": 64.0,
+      "quote": "Lava is melted rock that reaches the",
+      "source": "speech",
+      "score": 0.857
+     }
+    ]
+   },
+   {
+    "id": "A3",
+    "concept_id": "c0-2",
+    "attack": "Igneous rocks form from sediment layers.",
+    "options": [
+     {
+      "text": "Every rock changes slowly over millions of years.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "Igneous rocks form from melted rock cooling and hardening.",
+      "correct": true,
+      "why": "The lecture explicitly states igneous rocks form when melted rock cools and hardens."
+     },
+     {
+      "text": "Heat and pressure create new rock types instantly.",
+      "correct": false,
+      "why": "That is another misconception."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 20.45,
+      "t1": 27.09,
+      "quote": "Igneous rocks form when melted rock cools and hardens.",
+      "source": "speech",
+      "score": 1.0
+     }
+    ]
+   },
+   {
+    "id": "A4",
+    "concept_id": "c0-3",
+    "attack": "Metamorphic rocks form from melted rock.",
+    "options": [
+     {
+      "text": "Fossils are found in sedimentary rock.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "Heat and pressure create new rock types instantly.",
+      "correct": false,
+      "why": "That is another misconception."
+     },
+     {
+      "text": "Metamorphic rocks form from existing rock changed by heat and pressure.",
+      "correct": true,
+      "why": "The lecture states metamorphic rocks form when heat and pressure change in existing rock, not melted rock."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 36.81,
+      "t1": 44.29,
+      "quote": "Metamorphic rocks form when heat and pressure change in existing rock.",
+      "source": "speech",
+      "score": 1.0
+     }
+    ]
+   },
+   {
+    "id": "A5",
+    "concept_id": "c1-0",
+    "attack": "Erosion turns rock into magma.",
+    "options": [
+     {
+      "text": "Pressure squeezes a rock, making it denser and often layered.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "Heat and pressure turn rock into magma.",
+      "correct": true,
+      "why": "The lecture states that melting happens when buried deeper, not through erosion."
+     },
+     {
+      "text": "Metamorphic rocks form from melted rock.",
+      "correct": false,
+      "why": "That is another misconception."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 79.32,
+      "t1": 86.04,
+      "quote": "Now one trip round the rock cycle, in order.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 83.04,
+      "t1": 90.36,
+      "quote": "First, magma cools and hardens into igneous rock.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 105.04,
+      "t1": 113.56,
+      "quote": "Fifth, buried deeper, heat and pressure turn it into metamorphic rock.",
+      "source": "speech",
+      "score": 1.0
+     }
+    ]
+   },
+   {
+    "id": "A6",
+    "concept_id": "c1-1",
+    "attack": "Lava is found deep underground.",
+    "options": [
+     {
+      "text": "Metamorphic rock forms without melting; it stays solid.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "Magma is found deep underground.",
+      "correct": true,
+      "why": "The lecture distinguishes magma as below the surface and lava as reaching the surface."
+     },
+     {
+      "text": "Igneous rocks form from sediment layers.",
+      "correct": false,
+      "why": "That is another misconception."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 54.88,
+      "t1": 61.04,
+      "quote": "Magma is melted rock below the surface.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 58.04,
+      "t1": 64.39,
+      "quote": "Lava is melted rock that reaches the surface,",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 63.48,
+      "t1": 70.64,
+      "quote": "Sediment is small pieces of rock, sand, and shell.",
+      "source": "speech",
+      "score": 1.0
+     }
+    ]
+   }
+  ]
+ },
+ "report": {
+  "concepts_extracted": 12,
+  "concepts_kept": 12,
+  "evidence_matched": 28,
+  "evidence_total": 28,
+  "corrected_by": "qwen3.5:4b (local)",
+  "corrections": 12,
+  "removed": 0,
+  "stage_seconds": {
+   "ingest": 0.5,
+   "transcribe": 26.3,
+   "ocr": 26.3,
+   "extract": 137.5,
+   "correct": 138.3
+  }
+ }
+}

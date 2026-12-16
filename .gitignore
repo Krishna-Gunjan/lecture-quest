@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+# Node
+node_modules/
+game/dist/
+game/test-results/
+# Pipeline working files (audio, frames, transcripts) and uploads
+work/
+uploads/
+# Built lecture videos are large; specs are kept. The samples' videos are kept so the games'
+# lecture clips work straight after cloning (each is the same file as samples/<id>.mp4).
+game/public/lectures/*/video.*
+!game/public/lectures/photosynthesis/video.mp4
+!game/public/lectures/rocks/video.mp4
+!game/public/lectures/space/video.mp4
+!game/public/lectures/printing/video.mp4
+!game/public/lectures/acids/video.mp4
+# Secrets never go in the repo
+.env
+.env.*

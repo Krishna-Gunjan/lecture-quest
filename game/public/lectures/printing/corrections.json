@@ -1,0 +1,92 @@
+[
+ {
+  "id": "c0-0",
+  "name": "Timeline of Printing Press History",
+  "status": "fixed",
+  "changes": [
+   "Updated 'steps' and 'events' to include 'Strasbourg' for the 1605 newspaper event to match the excerpt exactly.",
+   "Refined the misconception to explicitly state Caxton did not invent the press, correcting the implication that he was the originator."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c0-1",
+  "name": "Steps of How the Press Worked",
+  "status": "fixed",
+  "changes": [
+   "Shortened steps to fit the 8-word limit.",
+   "Added the missing quote for step 5."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c1-0",
+  "name": "Printing Press Steps",
+  "status": "fixed",
+  "changes": [
+   "Updated the 'why' explanation for the second misconception to rely solely on the excerpt text ('The excerpt states...') rather than adding external reasoning about ink absorption.",
+   "Verified that the 'wrong' statement in the second misconception is a plausible false belief (dry paper) and the 'right' statement matches the excerpt exactly."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c1-1",
+  "name": "Effects of Printing Growth",
+  "status": "fixed",
+  "changes": [
+   "Added 5 ordered steps from the excerpt describing the mechanical process of the printing press, as the 'steps' list was empty and the excerpt explicitly details them.",
+   "Corrected the link 'Copying means faster' to 'Faster copying' to match the slide text exactly (Rule 4).",
+   "Ensured all item texts are under 8 words and meanings/quotes are concise."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c1-2",
+  "name": "Key Printing Terms",
+  "status": "fixed",
+  "changes": [
+   "Removed 'Pamphlet' and 'Literacy' from quotes as they are slide definitions not found word-for-word in the excerpt.",
+   "Adjusted key_fact to strictly reflect the excerpt's definition of movable type."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c1-3",
+  "name": "Shift from Hand to Machine",
+  "status": "fixed",
+  "changes": [
+   "Adjusted the second claim to match the excerpt's specific phrasing about 'copying' spreading ideas.",
+   "Refined the first claim to be more precise based on the text."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c2-0",
+  "name": "Key Terms",
+  "status": "fixed",
+  "changes": [
+   "Corrected misconception item 2: The original 'wrong' statement ('Printing began in Europe immediately') was factually true based on the excerpt, making it a false misconception. Swapped the logic so that 'Printing began in China centuries earlier' is the correct fact and 'Printing began in Europe immediately' is the misconception."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c2-1",
+  "name": "Claims About Impact",
+  "status": "fixed",
+  "changes": [
+   "Shortened claim and support text to fit 14-word limit.",
+   "Verified 'Reformation' capitalization matches slide and excerpt."
+  ],
+  "flags": []
+ },
+ {
+  "id": "c3-0",
+  "name": "History of Printing Origins",
+  "status": "fixed",
+  "changes": [
+   "Corrected the name of the inventor of movable type from 'Shen' to 'Bi Sheng' in the steps list to match the slide text and ensure consistency with the misconception correction.",
+   "Slightly refined the 'why' explanation for the second misconception to be more direct about the origin location."
+  ],
+  "flags": []
+ }
+]

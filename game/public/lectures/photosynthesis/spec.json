@@ -1,0 +1,2082 @@
+{
+ "version": 1,
+ "lecture": {
+  "id": "photosynthesis",
+  "title": "Photosynthesis",
+  "duration": 236.8,
+  "video": "video.mp4",
+  "attribution": "Original sample lecture made for Lecture Quest (Windows built-in voice)"
+ },
+ "concepts": [
+  {
+   "id": "c0-0",
+   "name": "Photosynthesis Inputs and Outputs",
+   "type": "system",
+   "summary": "The relationship between inputs consumed and outputs produced in photosynthesis.",
+   "evidence": [
+    {
+     "t0": 20.78,
+     "t1": 28.02,
+     "quote": "Photosynthesis takes in carbon dioxide, water and light energy.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 25.02,
+     "t1": 31.1,
+     "quote": "It gives out glucose and oxygen.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 28.1,
+     "t1": 35.54,
+     "quote": "Carbon dioxide enters the leaf through tiny pores called stomata.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 32.54,
+     "t1": 38.78,
+     "quote": "Water travels up from the roots through the xylem.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c1-0",
+   "name": "Photosynthesis Steps",
+   "type": "sequence",
+   "summary": "The five stages of photosynthesis in order.",
+   "evidence": [
+    {
+     "t0": 85.16,
+     "t1": 91.76,
+     "quote": "First, chlorophyll absorbs light energy.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 88.76,
+     "t1": 98.12,
+     "quote": "Second, that energy is used to split water molecules, which releases oxygen.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 94.59,
+     "t1": 103.25,
+     "quote": "oxygen. Third, the energy is stored in carrier molecules called ATP and",
+     "source": "speech",
+     "score": 0.917
+    },
+    {
+     "t0": 100.72,
+     "t1": 111.16,
+     "quote": "Fourth, in the Calvin cycle, the plant uses ATP and NADF to fix carbon dioxide into sugar.",
+     "source": "speech",
+     "score": 0.941
+    }
+   ]
+  },
+  {
+   "id": "c1-1",
+   "name": "Photosynthesis Key Terms",
+   "type": "classification",
+   "summary": "Definitions of four essential terms related to photosynthesis.",
+   "evidence": [
+    {
+     "t0": 59.74,
+     "t1": 66.18,
+     "quote": "Chlorophyll is the green pigment that absorbs light.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 63.18,
+     "t1": 69.66,
+     "quote": "Stomata are the pores in the leaf that let gases in and out.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 66.66,
+     "t1": 74.22,
+     "quote": "A chloroplast is the organelle where photosynthesis happens.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 75.61,
+     "t1": 85.64,
+     "quote": "tubes that carry water up from the roots.",
+     "source": "speech",
+     "score": 0.875
+    }
+   ]
+  },
+  {
+   "id": "c1-3",
+   "name": "Photosynthesis Carrier Molecules",
+   "type": "definition",
+   "summary": "The specific molecules that store energy during photosynthesis.",
+   "evidence": [
+    {
+     "t0": 94.59,
+     "t1": 103.25,
+     "quote": "oxygen. Third, the energy is stored in carrier molecules called ATP and",
+     "source": "speech",
+     "score": 0.917
+    },
+    {
+     "t0": 100.72,
+     "t1": 111.16,
+     "quote": "Fourth, in the Calvin cycle, the plant uses ATP and NADF to fix carbon dioxide into sugar.",
+     "source": "speech",
+     "score": 0.941
+    }
+   ]
+  },
+  {
+   "id": "c2-0",
+   "name": "Limiting Factors",
+   "type": "system",
+   "summary": "How different environmental factors affect the rate of photosynthesis.",
+   "evidence": [
+    {
+     "t0": 126.84,
+     "t1": 134.68,
+     "quote": "More light increases the rate, until something else becomes limiting.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 135.36,
+     "t1": 146.76,
+     "quote": "Warmer temperatures increase the rate up to an optimum, but above about 40 degrees Celsius the enzymes are damaged and the rate decreases.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c2-1",
+   "name": "History of Photosynthesis",
+   "type": "timeline",
+   "summary": "Key experiments that revealed how photosynthesis works.",
+   "evidence": [
+    {
+     "t0": 158.18,
+     "t1": 168.58,
+     "quote": "In the 1640s, Jan van Helmont grew a willow tree in a pot and found that the soil barely lost any weight.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 172.54,
+     "t1": 181.46,
+     "quote": "In 1779, Jan Ingenhaus showed that plants only do this in light.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c2-2",
+   "name": "Common Mistakes",
+   "type": "classification",
+   "summary": "Three specific wrong beliefs about photosynthesis and their corrections.",
+   "evidence": [
+    {
+     "t0": 158.18,
+     "t1": 168.58,
+     "quote": "In the 1640s, Jan van Helmont grew a willow tree in a pot and found that the soil barely lost any weight.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 191.9,
+     "t1": 214.9,
+     "quote": "Oxygen comes from water, not carbon dioxide",
+     "source": "slide",
+     "score": 0.857
+    }
+   ]
+  },
+  {
+   "id": "c2-3",
+   "name": "Calvin Cycle Discovery",
+   "type": "definition",
+   "summary": "What Melvin Calvin discovered about carbon in the 1950s.",
+   "evidence": [
+    {
+     "t0": 178.46,
+     "t1": 195.17,
+     "quote": "In the 1950s, Melvin Calvin traced the path of carbon through the Calvin cycle.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c3-0",
+   "name": "Source of Plant Mass",
+   "type": "definition",
+   "summary": "Correcting the misconception about where plant mass originates.",
+   "evidence": [
+    {
+     "t0": 195.33,
+     "t1": 201.89,
+     "quote": "Many people think plants get their mass from the soil.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 198.89,
+     "t1": 209.37,
+     "quote": "Van Helmont's experiment showed this is wrong, most of a plant's mass comes from carbon dioxide in the air.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c3-1",
+   "name": "Source of Released Oxygen",
+   "type": "definition",
+   "summary": "Identifying the true source of oxygen released during photosynthesis.",
+   "evidence": [
+    {
+     "t0": 206.37,
+     "t1": 214.41,
+     "quote": "Another mistake is that the oxygen plants release comes from carbon dioxide.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 211.41,
+     "t1": 218.37,
+     "quote": "In fact, the oxygen comes from splitting water.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c3-2",
+   "name": "Plant Respiration",
+   "type": "definition",
+   "summary": "Plants respire day and night, like animals.",
+   "evidence": [
+    {
+     "t0": 215.37,
+     "t1": 226.57,
+     "quote": "And plants do not only photosynthesis. They also respire, day and night, just like animals.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "c3-3",
+   "name": "Van Helmont's Experiment",
+   "type": "sequence",
+   "summary": "The logical steps of Van Helmont's famous mass experiment.",
+   "evidence": [
+    {
+     "t0": 198.89,
+     "t1": 209.37,
+     "quote": "Van Helmont's experiment showed this is wrong, most of a plant's mass comes from carbon dioxide in the air.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "id": "L1",
+   "concept_id": "c0-0",
+   "title": "Photosynthesis Inputs and Outputs",
+   "brief": "Wire each cause to its effect, and say whether it pushes it up or down.",
+   "data": {
+    "mechanic": "causal",
+    "links": [
+     {
+      "cause": "Light energy",
+      "effect": "Glucose",
+      "direction": "increases"
+     },
+     {
+      "cause": "Carbon dioxide",
+      "effect": "Glucose",
+      "direction": "increases"
+     },
+     {
+      "cause": "Water",
+      "effect": "Glucose",
+      "direction": "increases"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 20.78,
+     "t1": 28.02,
+     "quote": "Photosynthesis takes in carbon dioxide, water and light energy.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 25.02,
+     "t1": 31.1,
+     "quote": "It gives out glucose and oxygen.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 28.1,
+     "t1": 35.54,
+     "quote": "Carbon dioxide enters the leaf through tiny pores called stomata.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 32.54,
+     "t1": 38.78,
+     "quote": "Water travels up from the roots through the xylem.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L2",
+   "concept_id": "c1-0",
+   "title": "Photosynthesis Steps",
+   "brief": "Build the bridge: lay the steps in the order they happen.",
+   "data": {
+    "mechanic": "sequence",
+    "steps": [
+     "Chlorophyll absorbs light energy",
+     "Energy splits water, releasing oxygen",
+     "Energy stored in ATP and NADPH",
+     "Calvin cycle fixes carbon dioxide into sugar",
+     "Sugar becomes glucose, starch, or cellulose"
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 85.16,
+     "t1": 91.76,
+     "quote": "First, chlorophyll absorbs light energy.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 88.76,
+     "t1": 98.12,
+     "quote": "Second, that energy is used to split water molecules, which releases oxygen.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 94.59,
+     "t1": 103.25,
+     "quote": "oxygen. Third, the energy is stored in carrier molecules called ATP and",
+     "source": "speech",
+     "score": 0.917
+    },
+    {
+     "t0": 100.72,
+     "t1": 111.16,
+     "quote": "Fourth, in the Calvin cycle, the plant uses ATP and NADF to fix carbon dioxide into sugar.",
+     "source": "speech",
+     "score": 0.941
+    }
+   ]
+  },
+  {
+   "id": "L3",
+   "concept_id": "c1-1",
+   "title": "Photosynthesis Key Terms",
+   "brief": "Route each item through the right gate.",
+   "data": {
+    "mechanic": "sort",
+    "bins": [
+     "Chlorophyll",
+     "Stomata",
+     "Chloroplast",
+     "Xylem"
+    ],
+    "items": [
+     {
+      "text": "Green pigment that absorbs light",
+      "group": "Chlorophyll"
+     },
+     {
+      "text": "Pores in the leaf for gas exchange",
+      "group": "Stomata"
+     },
+     {
+      "text": "Organelle where photosynthesis happens",
+      "group": "Chloroplast"
+     },
+     {
+      "text": "Tubes carrying water up from roots",
+      "group": "Xylem"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 59.74,
+     "t1": 66.18,
+     "quote": "Chlorophyll is the green pigment that absorbs light.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 63.18,
+     "t1": 69.66,
+     "quote": "Stomata are the pores in the leaf that let gases in and out.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 66.66,
+     "t1": 74.22,
+     "quote": "A chloroplast is the organelle where photosynthesis happens.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 75.61,
+     "t1": 85.64,
+     "quote": "tubes that carry water up from the roots.",
+     "source": "speech",
+     "score": 0.875
+    }
+   ]
+  },
+  {
+   "id": "L4",
+   "concept_id": "c2-0",
+   "title": "Limiting Factors",
+   "brief": "Wire each cause to its effect, and say whether it pushes it up or down.",
+   "data": {
+    "mechanic": "causal",
+    "links": [
+     {
+      "cause": "More light",
+      "effect": "rate goes up",
+      "direction": "increases"
+     },
+     {
+      "cause": "More carbon dioxide",
+      "effect": "rate goes up",
+      "direction": "increases"
+     },
+     {
+      "cause": "Warmer temperatures (above 40°C)",
+      "effect": "enzymes damaged, rate decreases",
+      "direction": "decreases"
+     },
+     {
+      "cause": "Shortage of water",
+      "effect": "stomata close, rate goes down",
+      "direction": "decreases"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 126.84,
+     "t1": 134.68,
+     "quote": "More light increases the rate, until something else becomes limiting.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 135.36,
+     "t1": 146.76,
+     "quote": "Warmer temperatures increase the rate up to an optimum, but above about 40 degrees Celsius the enzymes are damaged and the rate decreases.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L5",
+   "concept_id": "c2-1",
+   "title": "History of Photosynthesis",
+   "brief": "Set the stones on the river in time order.",
+   "data": {
+    "mechanic": "timeline",
+    "events": [
+     {
+      "label": "Van Helmont's willow tree",
+      "when": "1640s"
+     },
+     {
+      "label": "Priestley, plants restore air",
+      "when": "1771"
+     },
+     {
+      "label": "Ingenhousz, only in light",
+      "when": "1779"
+     },
+     {
+      "label": "Calvin traces carbon",
+      "when": "1950s"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 158.18,
+     "t1": 168.58,
+     "quote": "In the 1640s, Jan van Helmont grew a willow tree in a pot and found that the soil barely lost any weight.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 172.54,
+     "t1": 181.46,
+     "quote": "In 1779, Jan Ingenhaus showed that plants only do this in light.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "L6",
+   "concept_id": "c3-3",
+   "title": "Van Helmont's Experiment",
+   "brief": "Build the bridge: lay the steps in the order they happen.",
+   "data": {
+    "mechanic": "sequence",
+    "steps": [
+     "Many people think plants get their mass from the soil.",
+     "Van Helmont conducted an experiment to test this belief.",
+     "The experiment showed the common belief was wrong.",
+     "Conclusion: Most mass comes from the air."
+    ]
+   },
+   "evidence": [
+    {
+     "t0": 198.89,
+     "t1": 209.37,
+     "quote": "Van Helmont's experiment showed this is wrong, most of a plant's mass comes from carbon dioxide in the air.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "probes": [
+  {
+   "id": "P1",
+   "concept_id": "c0-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Plants get their mass from the soil.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Plants make food using only sunlight.",
+     "correct": false,
+     "why": "The lecture states photosynthesis takes in carbon dioxide, water and light energy."
+    },
+    {
+     "text": "Plants also need carbon dioxide and water to make food.",
+     "correct": true,
+     "why": "The lecture states photosynthesis takes in carbon dioxide, water and light energy."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 20.78,
+     "t1": 28.02,
+     "quote": "Photosynthesis takes in carbon dioxide, water and light energy.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 25.02,
+     "t1": 31.1,
+     "quote": "It gives out glucose and oxygen.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 28.1,
+     "t1": 35.54,
+     "quote": "Carbon dioxide enters the leaf through tiny pores called stomata.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 32.54,
+     "t1": 38.78,
+     "quote": "Water travels up from the roots through the xylem.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P2",
+   "concept_id": "c0-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Oxygen is used by the plant for growth.",
+     "correct": false,
+     "why": "The text says oxygen is released into the air, while glucose is used for energy and growth."
+    },
+    {
+     "text": "Plants gain most of their weight by absorbing nutrients from the ground.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Oxygen is released into the air as a product.",
+     "correct": true,
+     "why": "The text says oxygen is released into the air, while glucose is used for energy and growth."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 20.78,
+     "t1": 28.02,
+     "quote": "Photosynthesis takes in carbon dioxide, water and light energy.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 25.02,
+     "t1": 31.1,
+     "quote": "It gives out glucose and oxygen.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 28.1,
+     "t1": 35.54,
+     "quote": "Carbon dioxide enters the leaf through tiny pores called stomata.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 32.54,
+     "t1": 38.78,
+     "quote": "Water travels up from the roots through the xylem.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P3",
+   "concept_id": "c1-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Photosynthesis happens in the mitochondria.",
+     "correct": false,
+     "why": "The lecture states: 'A chloroplast is the organelle where photosynthesis happens.'"
+    },
+    {
+     "text": "Scientists knew exactly how carbon moves before the 1950s.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "It happens in the chloroplast, an organelle inside plant cells.",
+     "correct": true,
+     "why": "The lecture states: 'A chloroplast is the organelle where photosynthesis happens.'"
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 85.16,
+     "t1": 91.76,
+     "quote": "First, chlorophyll absorbs light energy.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 88.76,
+     "t1": 98.12,
+     "quote": "Second, that energy is used to split water molecules, which releases oxygen.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 94.59,
+     "t1": 103.25,
+     "quote": "oxygen. Third, the energy is stored in carrier molecules called ATP and",
+     "source": "speech",
+     "score": 0.917
+    },
+    {
+     "t0": 100.72,
+     "t1": 111.16,
+     "quote": "Fourth, in the Calvin cycle, the plant uses ATP and NADF to fix carbon dioxide into sugar.",
+     "source": "speech",
+     "score": 0.941
+    }
+   ]
+  },
+  {
+   "id": "P4",
+   "concept_id": "c1-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Plants make food using only sunlight.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Oxygen is used up during the process.",
+     "correct": false,
+     "why": "The text says splitting water 'releases oxygen'."
+    },
+    {
+     "text": "Splitting water releases oxygen as a byproduct.",
+     "correct": true,
+     "why": "The text says splitting water 'releases oxygen'."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 85.16,
+     "t1": 91.76,
+     "quote": "First, chlorophyll absorbs light energy.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 88.76,
+     "t1": 98.12,
+     "quote": "Second, that energy is used to split water molecules, which releases oxygen.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 94.59,
+     "t1": 103.25,
+     "quote": "oxygen. Third, the energy is stored in carrier molecules called ATP and",
+     "source": "speech",
+     "score": 0.917
+    },
+    {
+     "t0": 100.72,
+     "t1": 111.16,
+     "quote": "Fourth, in the Calvin cycle, the plant uses ATP and NADF to fix carbon dioxide into sugar.",
+     "source": "speech",
+     "score": 0.941
+    }
+   ]
+  },
+  {
+   "id": "P5",
+   "concept_id": "c1-1",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Oxygen comes from carbon dioxide.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "It is a green pigment inside the leaf.",
+     "correct": true,
+     "why": "The lecture defines it as 'the green pigment that absorbs light'."
+    },
+    {
+     "text": "Chlorophyll is a gas.",
+     "correct": false,
+     "why": "The lecture defines it as 'the green pigment that absorbs light'."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 59.74,
+     "t1": 66.18,
+     "quote": "Chlorophyll is the green pigment that absorbs light.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 63.18,
+     "t1": 69.66,
+     "quote": "Stomata are the pores in the leaf that let gases in and out.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 66.66,
+     "t1": 74.22,
+     "quote": "A chloroplast is the organelle where photosynthesis happens.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 75.61,
+     "t1": 85.64,
+     "quote": "tubes that carry water up from the roots.",
+     "source": "speech",
+     "score": 0.875
+    }
+   ]
+  },
+  {
+   "id": "P6",
+   "concept_id": "c1-3",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "The plant stores all energy as sugar immediately.",
+     "correct": false,
+     "why": "The lecture states energy is 'stored in carrier molecules called ATP and NADPH'."
+    },
+    {
+     "text": "Energy is first stored in ATP and NADPH before making sugar.",
+     "correct": true,
+     "why": "The lecture states energy is 'stored in carrier molecules called ATP and NADPH'."
+    },
+    {
+     "text": "Scientists knew exactly how carbon moves before the 1950s.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 94.59,
+     "t1": 103.25,
+     "quote": "oxygen. Third, the energy is stored in carrier molecules called ATP and",
+     "source": "speech",
+     "score": 0.917
+    },
+    {
+     "t0": 100.72,
+     "t1": 111.16,
+     "quote": "Fourth, in the Calvin cycle, the plant uses ATP and NADF to fix carbon dioxide into sugar.",
+     "source": "speech",
+     "score": 0.941
+    }
+   ]
+  },
+  {
+   "id": "P7",
+   "concept_id": "c2-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Warmer temperatures always increase the rate of photosynthesis.",
+     "correct": false,
+     "why": "The lecture states that while warmth helps up to an optimum, heat above 40 degrees Celsius damages enzymes."
+    },
+    {
+     "text": "Oxygen is used up during the process.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Above 40°C, enzymes are damaged and the rate decreases.",
+     "correct": true,
+     "why": "The lecture states that while warmth helps up to an optimum, heat above 40 degrees Celsius damages enzymes."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 126.84,
+     "t1": 134.68,
+     "quote": "More light increases the rate, until something else becomes limiting.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 135.36,
+     "t1": 146.76,
+     "quote": "Warmer temperatures increase the rate up to an optimum, but above about 40 degrees Celsius the enzymes are damaged and the rate decreases.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P8",
+   "concept_id": "c2-1",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Plants respire only during the day.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Mass comes from the air, not the soil.",
+     "correct": true,
+     "why": "Van Helmont found the soil barely lost weight while the tree grew."
+    },
+    {
+     "text": "Plants get their mass from the soil.",
+     "correct": false,
+     "why": "Van Helmont found the soil barely lost weight while the tree grew."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 158.18,
+     "t1": 168.58,
+     "quote": "In the 1640s, Jan van Helmont grew a willow tree in a pot and found that the soil barely lost any weight.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 172.54,
+     "t1": 181.46,
+     "quote": "In 1779, Jan Ingenhaus showed that plants only do this in light.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P9",
+   "concept_id": "c2-2",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Mass comes from the air, not the soil",
+     "correct": false,
+     "why": "The excerpt states the soil barely lost weight while the plant grew."
+    },
+    {
+     "text": "The plant stores all energy as sugar immediately.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Mass comes from the soil (as shown by van Helmont's willow tree experiment).",
+     "correct": true,
+     "why": "The excerpt states the soil barely lost weight while the plant grew."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 158.18,
+     "t1": 168.58,
+     "quote": "In the 1640s, Jan van Helmont grew a willow tree in a pot and found that the soil barely lost any weight.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 191.9,
+     "t1": 214.9,
+     "quote": "Oxygen comes from water, not carbon dioxide",
+     "source": "slide",
+     "score": 0.857
+    }
+   ]
+  },
+  {
+   "id": "P10",
+   "concept_id": "c2-2",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Oxygen comes from carbon dioxide.",
+     "correct": false,
+     "why": "The slide text explicitly lists 'Oxygen comes from water' as a common mistake to avoid."
+    },
+    {
+     "text": "Plants gain most of their weight by absorbing nutrients from the ground.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Oxygen comes from water, not carbon dioxide.",
+     "correct": true,
+     "why": "The slide text explicitly lists 'Oxygen comes from water' as a common mistake to avoid."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 158.18,
+     "t1": 168.58,
+     "quote": "In the 1640s, Jan van Helmont grew a willow tree in a pot and found that the soil barely lost any weight.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 191.9,
+     "t1": 214.9,
+     "quote": "Oxygen comes from water, not carbon dioxide",
+     "source": "slide",
+     "score": 0.857
+    }
+   ]
+  },
+  {
+   "id": "P11",
+   "concept_id": "c2-3",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Melvin Calvin traced the path of carbon through the Calvin cycle in the 1950s.",
+     "correct": true,
+     "why": "The lecture highlights this discovery, implying the mechanism was unknown previously."
+    },
+    {
+     "text": "Plants get their mass from soil, so they must process air for growth.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Scientists knew exactly how carbon moves before the 1950s.",
+     "correct": false,
+     "why": "The lecture highlights this discovery, implying the mechanism was unknown previously."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 178.46,
+     "t1": 195.17,
+     "quote": "In the 1950s, Melvin Calvin traced the path of carbon through the Calvin cycle.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P12",
+   "concept_id": "c3-0",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Plants gain most of their weight by absorbing nutrients from the ground.",
+     "correct": false,
+     "why": "The lecture states that Van Helmont proved soil is not the primary source of mass."
+    },
+    {
+     "text": "Chlorophyll is a gas.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Most mass comes from carbon dioxide in the air, as shown by Van Helmont's experiment.",
+     "correct": true,
+     "why": "The lecture states that Van Helmont proved soil is not the primary source of mass."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 195.33,
+     "t1": 201.89,
+     "quote": "Many people think plants get their mass from the soil.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 198.89,
+     "t1": 209.37,
+     "quote": "Van Helmont's experiment showed this is wrong, most of a plant's mass comes from carbon dioxide in the air.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P13",
+   "concept_id": "c3-1",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Most plant mass comes from carbon dioxide in the air, not soil.",
+     "correct": true,
+     "why": "Van Helmont's experiment proved soil does not provide most of a plant's mass."
+    },
+    {
+     "text": "Oxygen comes from carbon dioxide.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "Plants get their mass from soil, so they must process air for growth.",
+     "correct": false,
+     "why": "Van Helmont's experiment proved soil does not provide most of a plant's mass."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 206.37,
+     "t1": 214.41,
+     "quote": "Another mistake is that the oxygen plants release comes from carbon dioxide.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 211.41,
+     "t1": 218.37,
+     "quote": "In fact, the oxygen comes from splitting water.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P14",
+   "concept_id": "c3-2",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Plants stop breathing at night.",
+     "correct": false,
+     "why": "The excerpt states plants do not only photosynthesize; they also respire continuously."
+    },
+    {
+     "text": "Plants respire day and night, just like animals.",
+     "correct": true,
+     "why": "The excerpt states plants do not only photosynthesize; they also respire continuously."
+    },
+    {
+     "text": "Chlorophyll is a gas.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 215.37,
+     "t1": 226.57,
+     "quote": "And plants do not only photosynthesis. They also respire, day and night, just like animals.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "P15",
+   "concept_id": "c3-3",
+   "prompt": "Which of these is true?",
+   "options": [
+    {
+     "text": "Plants gain most of their weight by absorbing nutrients from the ground.",
+     "correct": false,
+     "why": "That is a different misconception, and it is also false."
+    },
+    {
+     "text": "His experiment proved mass comes from the air, not soil.",
+     "correct": true,
+     "why": "The lecture explicitly states Van Helmont's experiment showed the belief that mass comes from soil is wrong."
+    },
+    {
+     "text": "Van Helmont proved plants grow by absorbing soil nutrients.",
+     "correct": false,
+     "why": "The lecture explicitly states Van Helmont's experiment showed the belief that mass comes from soil is wrong."
+    }
+   ],
+   "evidence": [
+    {
+     "t0": 198.89,
+     "t1": 209.37,
+     "quote": "Van Helmont's experiment showed this is wrong, most of a plant's mass comes from carbon dioxide in the air.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "companion": [
+  {
+   "id": "B9",
+   "concept_id": "c2-0",
+   "line": "Warmer temperatures always increase the rate of photosynthesis.",
+   "is_true": false,
+   "explanation": "The lecture states that while warmth helps up to an optimum, heat above 40 degrees Celsius damages enzymes. Above 40°C, enzymes are damaged and the rate decreases.",
+   "evidence": [
+    {
+     "t0": 126.84,
+     "t1": 134.68,
+     "quote": "More light increases the rate, until something else becomes limiting.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 135.36,
+     "t1": 146.76,
+     "quote": "Warmer temperatures increase the rate up to an optimum, but above about 40 degrees Celsius the enzymes are damaged and the rate decreases.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B10",
+   "concept_id": "c2-0",
+   "line": "More light increases the rate, until something else becomes limiting.",
+   "is_true": true,
+   "explanation": "How different environmental factors affect the rate of photosynthesis.",
+   "evidence": [
+    {
+     "t0": 126.84,
+     "t1": 134.68,
+     "quote": "More light increases the rate, until something else becomes limiting.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 135.36,
+     "t1": 146.76,
+     "quote": "Warmer temperatures increase the rate up to an optimum, but above about 40 degrees Celsius the enzymes are damaged and the rate decreases.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B7",
+   "concept_id": "c1-3",
+   "line": "The plant stores all energy as sugar immediately.",
+   "is_true": false,
+   "explanation": "The lecture states energy is 'stored in carrier molecules called ATP and NADPH'. Energy is first stored in ATP and NADPH before making sugar.",
+   "evidence": [
+    {
+     "t0": 94.59,
+     "t1": 103.25,
+     "quote": "oxygen. Third, the energy is stored in carrier molecules called ATP and",
+     "source": "speech",
+     "score": 0.917
+    },
+    {
+     "t0": 100.72,
+     "t1": 111.16,
+     "quote": "Fourth, in the Calvin cycle, the plant uses ATP and NADF to fix carbon dioxide into sugar.",
+     "source": "speech",
+     "score": 0.941
+    }
+   ]
+  },
+  {
+   "id": "B23",
+   "concept_id": "c3-3",
+   "line": "Van Helmont proved plants grow by absorbing soil nutrients.",
+   "is_true": false,
+   "explanation": "The lecture explicitly states Van Helmont's experiment showed the belief that mass comes from soil is wrong. His experiment proved mass comes from the air, not soil.",
+   "evidence": [
+    {
+     "t0": 198.89,
+     "t1": 209.37,
+     "quote": "Van Helmont's experiment showed this is wrong, most of a plant's mass comes from carbon dioxide in the air.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B4",
+   "concept_id": "c1-0",
+   "line": "First, chlorophyll absorbs light energy.",
+   "is_true": true,
+   "explanation": "The five stages of photosynthesis in order.",
+   "evidence": [
+    {
+     "t0": 85.16,
+     "t1": 91.76,
+     "quote": "First, chlorophyll absorbs light energy.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 88.76,
+     "t1": 98.12,
+     "quote": "Second, that energy is used to split water molecules, which releases oxygen.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 94.59,
+     "t1": 103.25,
+     "quote": "oxygen. Third, the energy is stored in carrier molecules called ATP and",
+     "source": "speech",
+     "score": 0.917
+    },
+    {
+     "t0": 100.72,
+     "t1": 111.16,
+     "quote": "Fourth, in the Calvin cycle, the plant uses ATP and NADF to fix carbon dioxide into sugar.",
+     "source": "speech",
+     "score": 0.941
+    }
+   ]
+  },
+  {
+   "id": "B21",
+   "concept_id": "c3-2",
+   "line": "Plants stop breathing at night.",
+   "is_true": false,
+   "explanation": "The excerpt states plants do not only photosynthesize; they also respire continuously. Plants respire day and night, just like animals.",
+   "evidence": [
+    {
+     "t0": 215.37,
+     "t1": 226.57,
+     "quote": "And plants do not only photosynthesis. They also respire, day and night, just like animals.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B6",
+   "concept_id": "c1-1",
+   "line": "Stomata are the pores in the leaf that let gases in and out.",
+   "is_true": true,
+   "explanation": "Definitions of four essential terms related to photosynthesis.",
+   "evidence": [
+    {
+     "t0": 59.74,
+     "t1": 66.18,
+     "quote": "Chlorophyll is the green pigment that absorbs light.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 63.18,
+     "t1": 69.66,
+     "quote": "Stomata are the pores in the leaf that let gases in and out.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 66.66,
+     "t1": 74.22,
+     "quote": "A chloroplast is the organelle where photosynthesis happens.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 75.61,
+     "t1": 85.64,
+     "quote": "tubes that carry water up from the roots.",
+     "source": "speech",
+     "score": 0.875
+    }
+   ]
+  },
+  {
+   "id": "B24",
+   "concept_id": "c3-3",
+   "line": "Most of a plant's mass comes from the air, not the soil.",
+   "is_true": true,
+   "explanation": "The logical steps of Van Helmont's famous mass experiment.",
+   "evidence": [
+    {
+     "t0": 198.89,
+     "t1": 209.37,
+     "quote": "Van Helmont's experiment showed this is wrong, most of a plant's mass comes from carbon dioxide in the air.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "concept_id": "c0-0",
+   "line": "Plants make food using only sunlight.",
+   "is_true": false,
+   "explanation": "The lecture states photosynthesis takes in carbon dioxide, water and light energy. Plants also need carbon dioxide and water to make food.",
+   "evidence": [
+    {
+     "t0": 20.78,
+     "t1": 28.02,
+     "quote": "Photosynthesis takes in carbon dioxide, water and light energy.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 25.02,
+     "t1": 31.1,
+     "quote": "It gives out glucose and oxygen.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 28.1,
+     "t1": 35.54,
+     "quote": "Carbon dioxide enters the leaf through tiny pores called stomata.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 32.54,
+     "t1": 38.78,
+     "quote": "Water travels up from the roots through the xylem.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B13",
+   "concept_id": "c2-2",
+   "line": "Mass comes from the air, not the soil",
+   "is_true": false,
+   "explanation": "The excerpt states the soil barely lost weight while the plant grew. Mass comes from the soil (as shown by van Helmont's willow tree experiment).",
+   "evidence": [
+    {
+     "t0": 158.18,
+     "t1": 168.58,
+     "quote": "In the 1640s, Jan van Helmont grew a willow tree in a pot and found that the soil barely lost any weight.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 191.9,
+     "t1": 214.9,
+     "quote": "Oxygen comes from water, not carbon dioxide",
+     "source": "slide",
+     "score": 0.857
+    }
+   ]
+  },
+  {
+   "id": "B8",
+   "concept_id": "c1-3",
+   "line": "Energy is stored in carrier molecules called ATP and NADPH.",
+   "is_true": true,
+   "explanation": "The specific molecules that store energy during photosynthesis.",
+   "evidence": [
+    {
+     "t0": 94.59,
+     "t1": 103.25,
+     "quote": "oxygen. Third, the energy is stored in carrier molecules called ATP and",
+     "source": "speech",
+     "score": 0.917
+    },
+    {
+     "t0": 100.72,
+     "t1": 111.16,
+     "quote": "Fourth, in the Calvin cycle, the plant uses ATP and NADF to fix carbon dioxide into sugar.",
+     "source": "speech",
+     "score": 0.941
+    }
+   ]
+  },
+  {
+   "id": "B5",
+   "concept_id": "c1-1",
+   "line": "Chlorophyll is a gas.",
+   "is_true": false,
+   "explanation": "The lecture defines it as 'the green pigment that absorbs light'. It is a green pigment inside the leaf.",
+   "evidence": [
+    {
+     "t0": 59.74,
+     "t1": 66.18,
+     "quote": "Chlorophyll is the green pigment that absorbs light.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 63.18,
+     "t1": 69.66,
+     "quote": "Stomata are the pores in the leaf that let gases in and out.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 66.66,
+     "t1": 74.22,
+     "quote": "A chloroplast is the organelle where photosynthesis happens.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 75.61,
+     "t1": 85.64,
+     "quote": "tubes that carry water up from the roots.",
+     "source": "speech",
+     "score": 0.875
+    }
+   ]
+  },
+  {
+   "id": "B17",
+   "concept_id": "c3-0",
+   "line": "Plants gain most of their weight by absorbing nutrients from the ground.",
+   "is_true": false,
+   "explanation": "The lecture states that Van Helmont proved soil is not the primary source of mass. Most mass comes from carbon dioxide in the air, as shown by Van Helmont's experiment.",
+   "evidence": [
+    {
+     "t0": 195.33,
+     "t1": 201.89,
+     "quote": "Many people think plants get their mass from the soil.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 198.89,
+     "t1": 209.37,
+     "quote": "Van Helmont's experiment showed this is wrong, most of a plant's mass comes from carbon dioxide in the air.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B14",
+   "concept_id": "c2-2",
+   "line": "Oxygen comes from water, not carbon dioxide.",
+   "is_true": true,
+   "explanation": "Three specific wrong beliefs about photosynthesis and their corrections.",
+   "evidence": [
+    {
+     "t0": 158.18,
+     "t1": 168.58,
+     "quote": "In the 1640s, Jan van Helmont grew a willow tree in a pot and found that the soil barely lost any weight.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 191.9,
+     "t1": 214.9,
+     "quote": "Oxygen comes from water, not carbon dioxide",
+     "source": "slide",
+     "score": 0.857
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "concept_id": "c0-0",
+   "line": "Photosynthesis takes in carbon dioxide, water and light energy.",
+   "is_true": true,
+   "explanation": "The relationship between inputs consumed and outputs produced in photosynthesis.",
+   "evidence": [
+    {
+     "t0": 20.78,
+     "t1": 28.02,
+     "quote": "Photosynthesis takes in carbon dioxide, water and light energy.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 25.02,
+     "t1": 31.1,
+     "quote": "It gives out glucose and oxygen.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 28.1,
+     "t1": 35.54,
+     "quote": "Carbon dioxide enters the leaf through tiny pores called stomata.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 32.54,
+     "t1": 38.78,
+     "quote": "Water travels up from the roots through the xylem.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B15",
+   "concept_id": "c2-3",
+   "line": "Scientists knew exactly how carbon moves before the 1950s.",
+   "is_true": false,
+   "explanation": "The lecture highlights this discovery, implying the mechanism was unknown previously. Melvin Calvin traced the path of carbon through the Calvin cycle in the 1950s.",
+   "evidence": [
+    {
+     "t0": 178.46,
+     "t1": 195.17,
+     "quote": "In the 1950s, Melvin Calvin traced the path of carbon through the Calvin cycle.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B16",
+   "concept_id": "c2-3",
+   "line": "Melvin Calvin traced the path of carbon through the Calvin cycle.",
+   "is_true": true,
+   "explanation": "What Melvin Calvin discovered about carbon in the 1950s.",
+   "evidence": [
+    {
+     "t0": 178.46,
+     "t1": 195.17,
+     "quote": "In the 1950s, Melvin Calvin traced the path of carbon through the Calvin cycle.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B12",
+   "concept_id": "c2-1",
+   "line": "These experiments progressively uncovered the role of light, air, and carbon in plant growth.",
+   "is_true": true,
+   "explanation": "Key experiments that revealed how photosynthesis works.",
+   "evidence": [
+    {
+     "t0": 158.18,
+     "t1": 168.58,
+     "quote": "In the 1640s, Jan van Helmont grew a willow tree in a pot and found that the soil barely lost any weight.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 172.54,
+     "t1": 181.46,
+     "quote": "In 1779, Jan Ingenhaus showed that plants only do this in light.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B20",
+   "concept_id": "c3-1",
+   "line": "The oxygen plants release comes from splitting water.",
+   "is_true": true,
+   "explanation": "Identifying the true source of oxygen released during photosynthesis.",
+   "evidence": [
+    {
+     "t0": 206.37,
+     "t1": 214.41,
+     "quote": "Another mistake is that the oxygen plants release comes from carbon dioxide.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 211.41,
+     "t1": 218.37,
+     "quote": "In fact, the oxygen comes from splitting water.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B11",
+   "concept_id": "c2-1",
+   "line": "Plants get their mass from the soil.",
+   "is_true": false,
+   "explanation": "Van Helmont found the soil barely lost weight while the tree grew. Mass comes from the air, not the soil.",
+   "evidence": [
+    {
+     "t0": 158.18,
+     "t1": 168.58,
+     "quote": "In the 1640s, Jan van Helmont grew a willow tree in a pot and found that the soil barely lost any weight.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 172.54,
+     "t1": 181.46,
+     "quote": "In 1779, Jan Ingenhaus showed that plants only do this in light.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B19",
+   "concept_id": "c3-1",
+   "line": "Plants get their mass from soil, so they must process air for growth.",
+   "is_true": false,
+   "explanation": "Van Helmont's experiment proved soil does not provide most of a plant's mass. Most plant mass comes from carbon dioxide in the air, not soil.",
+   "evidence": [
+    {
+     "t0": 206.37,
+     "t1": 214.41,
+     "quote": "Another mistake is that the oxygen plants release comes from carbon dioxide.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 211.41,
+     "t1": 218.37,
+     "quote": "In fact, the oxygen comes from splitting water.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B18",
+   "concept_id": "c3-0",
+   "line": "Most of a plant's mass comes from carbon dioxide in the air.",
+   "is_true": true,
+   "explanation": "Correcting the misconception about where plant mass originates.",
+   "evidence": [
+    {
+     "t0": 195.33,
+     "t1": 201.89,
+     "quote": "Many people think plants get their mass from the soil.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 198.89,
+     "t1": 209.37,
+     "quote": "Van Helmont's experiment showed this is wrong, most of a plant's mass comes from carbon dioxide in the air.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "id": "B3",
+   "concept_id": "c1-0",
+   "line": "Photosynthesis happens in the mitochondria.",
+   "is_true": false,
+   "explanation": "The lecture states: 'A chloroplast is the organelle where photosynthesis happens.' It happens in the chloroplast, an organelle inside plant cells.",
+   "evidence": [
+    {
+     "t0": 85.16,
+     "t1": 91.76,
+     "quote": "First, chlorophyll absorbs light energy.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 88.76,
+     "t1": 98.12,
+     "quote": "Second, that energy is used to split water molecules, which releases oxygen.",
+     "source": "speech",
+     "score": 1.0
+    },
+    {
+     "t0": 94.59,
+     "t1": 103.25,
+     "quote": "oxygen. Third, the energy is stored in carrier molecules called ATP and",
+     "source": "speech",
+     "score": 0.917
+    },
+    {
+     "t0": 100.72,
+     "t1": 111.16,
+     "quote": "Fourth, in the Calvin cycle, the plant uses ATP and NADF to fix carbon dioxide into sugar.",
+     "source": "speech",
+     "score": 0.941
+    }
+   ]
+  },
+  {
+   "id": "B22",
+   "concept_id": "c3-2",
+   "line": "Plants also respire, day and night, just like animals.",
+   "is_true": true,
+   "explanation": "Plants respire day and night, like animals.",
+   "evidence": [
+    {
+     "t0": 215.37,
+     "t1": 226.57,
+     "quote": "And plants do not only photosynthesis. They also respire, day and night, just like animals.",
+     "source": "speech",
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "boss": {
+  "name": "The Muddle",
+  "attacks": [
+   {
+    "id": "A1",
+    "concept_id": "c0-0",
+    "attack": "Plants make food using only sunlight.",
+    "options": [
+     {
+      "text": "Plants respire only during the day.",
+      "correct": false,
+      "why": "That is another misconception."
+     },
+     {
+      "text": "His experiment proved mass comes from the air, not soil.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "Plants also need carbon dioxide and water to make food.",
+      "correct": true,
+      "why": "The lecture states photosynthesis takes in carbon dioxide, water and light energy."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 20.78,
+      "t1": 28.02,
+      "quote": "Photosynthesis takes in carbon dioxide, water and light energy.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 25.02,
+      "t1": 31.1,
+      "quote": "It gives out glucose and oxygen.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 28.1,
+      "t1": 35.54,
+      "quote": "Carbon dioxide enters the leaf through tiny pores called stomata.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 32.54,
+      "t1": 38.78,
+      "quote": "Water travels up from the roots through the xylem.",
+      "source": "speech",
+      "score": 1.0
+     }
+    ]
+   },
+   {
+    "id": "A2",
+    "concept_id": "c1-0",
+    "attack": "Photosynthesis happens in the mitochondria.",
+    "options": [
+     {
+      "text": "Mass comes from the soil (as shown by van Helmont's willow tree experiment).",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "Oxygen is used by the plant for growth.",
+      "correct": false,
+      "why": "That is another misconception."
+     },
+     {
+      "text": "It happens in the chloroplast, an organelle inside plant cells.",
+      "correct": true,
+      "why": "The lecture states: 'A chloroplast is the organelle where photosynthesis happens.'"
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 85.16,
+      "t1": 91.76,
+      "quote": "First, chlorophyll absorbs light energy.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 88.76,
+      "t1": 98.12,
+      "quote": "Second, that energy is used to split water molecules, which releases oxygen.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 94.59,
+      "t1": 103.25,
+      "quote": "oxygen. Third, the energy is stored in carrier molecules called ATP and",
+      "source": "speech",
+      "score": 0.917
+     },
+     {
+      "t0": 100.72,
+      "t1": 111.16,
+      "quote": "Fourth, in the Calvin cycle, the plant uses ATP and NADF to fix carbon dioxide into sugar.",
+      "source": "speech",
+      "score": 0.941
+     }
+    ]
+   },
+   {
+    "id": "A3",
+    "concept_id": "c1-1",
+    "attack": "Chlorophyll is a gas.",
+    "options": [
+     {
+      "text": "Plants respire day and night, just like animals.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "Plants respire only during the day.",
+      "correct": false,
+      "why": "That is another misconception."
+     },
+     {
+      "text": "It is a green pigment inside the leaf.",
+      "correct": true,
+      "why": "The lecture defines it as 'the green pigment that absorbs light'."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 59.74,
+      "t1": 66.18,
+      "quote": "Chlorophyll is the green pigment that absorbs light.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 63.18,
+      "t1": 69.66,
+      "quote": "Stomata are the pores in the leaf that let gases in and out.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 66.66,
+      "t1": 74.22,
+      "quote": "A chloroplast is the organelle where photosynthesis happens.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 75.61,
+      "t1": 85.64,
+      "quote": "tubes that carry water up from the roots.",
+      "source": "speech",
+      "score": 0.875
+     }
+    ]
+   },
+   {
+    "id": "A4",
+    "concept_id": "c1-3",
+    "attack": "The plant stores all energy as sugar immediately.",
+    "options": [
+     {
+      "text": "Plants respire only during the day.",
+      "correct": false,
+      "why": "That is another misconception."
+     },
+     {
+      "text": "Energy is first stored in ATP and NADPH before making sugar.",
+      "correct": true,
+      "why": "The lecture states energy is 'stored in carrier molecules called ATP and NADPH'."
+     },
+     {
+      "text": "Plants respire day and night.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 94.59,
+      "t1": 103.25,
+      "quote": "oxygen. Third, the energy is stored in carrier molecules called ATP and",
+      "source": "speech",
+      "score": 0.917
+     },
+     {
+      "t0": 100.72,
+      "t1": 111.16,
+      "quote": "Fourth, in the Calvin cycle, the plant uses ATP and NADF to fix carbon dioxide into sugar.",
+      "source": "speech",
+      "score": 0.941
+     }
+    ]
+   },
+   {
+    "id": "A5",
+    "concept_id": "c2-0",
+    "attack": "Warmer temperatures always increase the rate of photosynthesis.",
+    "options": [
+     {
+      "text": "It is a green pigment inside the leaf.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "Plants get their mass from the soil.",
+      "correct": false,
+      "why": "That is another misconception."
+     },
+     {
+      "text": "Above 40°C, enzymes are damaged and the rate decreases.",
+      "correct": true,
+      "why": "The lecture states that while warmth helps up to an optimum, heat above 40 degrees Celsius damages enzymes."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 126.84,
+      "t1": 134.68,
+      "quote": "More light increases the rate, until something else becomes limiting.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 135.36,
+      "t1": 146.76,
+      "quote": "Warmer temperatures increase the rate up to an optimum, but above about 40 degrees Celsius the enzymes are damaged and the rate decreases.",
+      "source": "speech",
+      "score": 1.0
+     }
+    ]
+   },
+   {
+    "id": "A6",
+    "concept_id": "c2-1",
+    "attack": "Plants get their mass from the soil.",
+    "options": [
+     {
+      "text": "Oxygen is released into the air as a product.",
+      "correct": false,
+      "why": "True, but it does not answer this claim."
+     },
+     {
+      "text": "Mass comes from the air, not the soil.",
+      "correct": true,
+      "why": "Van Helmont found the soil barely lost weight while the tree grew."
+     },
+     {
+      "text": "Plants respire only during the day.",
+      "correct": false,
+      "why": "That is another misconception."
+     }
+    ],
+    "evidence": [
+     {
+      "t0": 158.18,
+      "t1": 168.58,
+      "quote": "In the 1640s, Jan van Helmont grew a willow tree in a pot and found that the soil barely lost any weight.",
+      "source": "speech",
+      "score": 1.0
+     },
+     {
+      "t0": 172.54,
+      "t1": 181.46,
+      "quote": "In 1779, Jan Ingenhaus showed that plants only do this in light.",
+      "source": "speech",
+      "score": 1.0
+     }
+    ]
+   }
+  ]
+ },
+ "report": {
+  "concepts_extracted": 13,
+  "concepts_kept": 12,
+  "evidence_matched": 31,
+  "evidence_total": 32,
+  "corrected_by": "qwen3.5:4b (local)",
+  "corrections": 12,
+  "removed": 1,
+  "stage_seconds": {
+   "correct": 359.4
+  }
+ }
+}

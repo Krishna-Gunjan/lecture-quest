@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%231f2b2a%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%229%22 fill=%22none%22 stroke=%22%23f2d16b%22 stroke-width=%223%22/%3E%3C/svg%3E">
+<title>Lecture Quest</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #18211f; overflow: hidden; }
+  #stage { width: 100vw; height: 100vh; }
+  canvas { display: block; touch-action: none; }
+  #review-link { display: none; }
+  body.on-map #review-link:not([hidden]) {
+    display: block; position: fixed; left: 18px; bottom: 18px; z-index: 5;
+    font: 13px "Segoe UI", system-ui, sans-serif; color: #8fa39b; text-decoration: underline; text-underline-offset: 3px;
+  }
+  #review-link:hover, #review-link:focus-visible { color: #e8ece2; }
+  /* The lecture replay ("memory shard") over the game. */
+  #clip {
+    position: fixed; inset: 0; z-index: 10; display: grid; place-items: center;
+    background: rgb(12 18 17 / 0.82);
+  }
+  .clip-box {
+    width: min(860px, 92vw); padding: 18px; border: 3px solid #7fd3e0; background: #18211f;
+    font: 16px "Segoe UI", system-ui, sans-serif; color: #e8ece2;
+  }
+  .clip-box video { width: 100%; max-height: 60vh; background: #000; display: block; }
+  .clip-quote { margin: 14px 0 6px; font-size: 18px; line-height: 1.45; color: #7fd3e0; }
+  .clip-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; color: #8fa39b; font-size: 14px; }
+  .clip-close {
+    font: inherit; font-size: 15px; color: #f2d16b; background: transparent; border: 2px solid #f2d16b;
+    padding: 8px 16px; cursor: pointer;
+  }
+  .clip-close:hover, .clip-close:focus-visible { color: #e8ece2; border-color: #e8ece2; outline: none; }
+  #turn { display: none; }
+  @media (orientation: portrait) and (max-width: 760px) {
+    #turn { display: grid; place-items: center; position: fixed; inset: 0; z-index: 20; padding: 32px; text-align: center;
+            background: #18211f; color: #e8ece2; font: 22px "Segoe Print", cursive; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<div id="turn">Turn your phone sideways to play.<br>The board is wide, like the one in a lecture hall.</div>
+<a id="review-link" href="review.html" hidden>Teacher review: every fact and its lecture moment</a>
+<script type="module" src="./src/main.ts"></script>
+</body>
+</html>
