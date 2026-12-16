@@ -239,9 +239,10 @@ export function bindKey(scene: Phaser.Scene, key: string, owner: Phaser.GameObje
 export const KEY_NAME: Record<string, string> = { ENTER: 'Enter', ESC: 'Esc', SPACE: 'Space', LEFT: '←', RIGHT: '→', UP: '↑', DOWN: '↓' };
 
 /** A pill button. `primary` fills it with its colour. Pass `key` (e.g. 'ENTER') to also
- * trigger it from the keyboard; the key is shown on the button. */
+ * trigger it from the keyboard; the key is shown on the button. A disabled button still answers
+ * a click or its key: it shakes, and `whyDisabled` (if given) says what is missing. */
 export function button(scene: Phaser.Scene, x: number, y: number, label: string, onClick: () => void,
-                       opts: { color?: number; width?: number; size?: number; key?: string; primary?: boolean; icon?: IconKind } = {}): Button {
+                       opts: { color?: number; width?: number; size?: number; key?: string; primary?: boolean; icon?: IconKind; whyDisabled?: () => string | null } = {}): Button {
   const color = opts.color ?? C.yellow;
   const size = opts.size ?? 18;
   const primary = opts.primary ?? false;
@@ -290,8 +291,17 @@ export function button(scene: Phaser.Scene, x: number, y: number, label: string,
   hit.on('pointerover', () => { hover = true; draw(); });
   hit.on('pointerout', () => { hover = false; box.setScale(1); draw(); });
   hit.on('pointerdown', () => enabled && box.setScale(0.97));
-  hit.on('pointerup', () => { box.setScale(1); if (enabled) onClick(); });
-  if (opts.key) bindKey(scene, opts.key, box, () => { if (enabled && box.visible) onClick(); });
+  let shaking = false;   // one shake at a time, so repeated presses cannot walk the button sideways
+  const refuse = () => {
+    if (shaking) return;
+    shaking = true;
+    scene.time.delayedCall(450, () => { shaking = false; });
+    shake(scene, box);
+    const why = opts.whyDisabled?.();
+    if (why) toast(scene, Math.min(Math.max(box.x, 200), W - 200), box.y - 44, why, C.chalk);   // kept on the board
+  };
+  hit.on('pointerup', () => { box.setScale(1); if (enabled) onClick(); else refuse(); });
+  if (opts.key) bindKey(scene, opts.key, box, () => { if (!box.visible) return; if (enabled) onClick(); else refuse(); });
   box.setEnabled = (on: boolean) => { enabled = on; draw(); return box; };
   box.setLabel = (s: string) => { t.setText(s); return box; };
   box.setSize(w, h);

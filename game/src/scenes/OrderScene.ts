@@ -77,7 +77,15 @@ export class OrderScene extends LevelScene {
         },
       });
     });
-    this.testBtn = this.action(this.river ? 'Cross the river' : 'Test the bridge', () => this.test(), { key: 'ENTER' });
+    this.testBtn = this.action(this.river ? 'Cross the river' : 'Test the bridge', () => this.test(), {
+      key: 'ENTER',
+      whyDisabled: () => {
+        const left = this.slots.filter(x => x.card < 0).length;
+        if (!left || this.done) return null;
+        const what = this.river ? (left === 1 ? 'stone' : 'stones') : (left === 1 ? 'plank' : 'planks');
+        return `${this.river ? 'Set' : 'Lay'} ${left} more ${what} first`;
+      },
+    });
     this.testBtn.setEnabled(false);
   }
 

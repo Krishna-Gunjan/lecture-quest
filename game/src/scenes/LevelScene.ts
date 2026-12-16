@@ -49,7 +49,8 @@ export abstract class LevelScene extends Phaser.Scene {
     };
     // Footer, right to left: leave, replay, hint, switch game.
     const other = otherGame(this.level.data.mechanic, this.kind);
-    this.hintBtn = button(this, 0, H - 50, 'Hint', () => this.useHint(), { color: C.yellow, size: 15, key: 'H', icon: 'bulb' });
+    this.hintBtn = button(this, 0, H - 50, 'Hint', () => this.useHint(), { color: C.yellow, size: 15, key: 'H', icon: 'bulb',
+      whyDisabled: () => this.done ? null : 'No hints left: catch one of Pip\'s mistakes to earn one' });
     rowRight([
       button(this, 0, H - 50, backLabel(), () => this.leave(), { color: C.dim, size: 15, key: 'ESC' }),
       watchButton(this, 0, H - 50, this.level.evidence),
@@ -71,8 +72,8 @@ export abstract class LevelScene extends Phaser.Scene {
   abstract autoSolve(): void;
 
   /** A main action button, laid out left to right in the footer. */
-  protected action(label: string, onClick: () => void, opts: { key?: string; primary?: boolean; color?: number } = {}): Button {
-    const b = button(this, 0, H - 50, label, onClick, { size: 17, primary: opts.primary ?? true, key: opts.key, color: opts.color });
+  protected action(label: string, onClick: () => void, opts: { key?: string; primary?: boolean; color?: number; whyDisabled?: () => string | null } = {}): Button {
+    const b = button(this, 0, H - 50, label, onClick, { size: 17, primary: opts.primary ?? true, key: opts.key, color: opts.color, whyDisabled: opts.whyDisabled });
     b.setX(this.actionX + b.width / 2);
     this.actionX += b.width + 12;
     return b;
